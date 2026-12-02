@@ -31,21 +31,46 @@ def get_authenticated_service():
 
     creds = None
 
-    # Load existing token
-    if TOKEN_FILE.exists():
+    # CI / headless: accept OAuth as GitHub Secrets (no local files, no browser).
+    #   YOUTUBE_TOKEN          = full token.json contents (incl. refresh_token)
+    #   YOUTUBE_CLIENT_ID      = OAuth client id
+    #   YOUTUBE_CLIENT_SECRET  = OAuth client secret
+    token_json = os.environ.get("YOUTUBE_TOKEN", "").strip()
+    env_client_id = os.environ.get("YOUTUBE_CLIENT_ID", "").strip()
+    env_client_secret = os.environ.get("YOUTUBE_CLIENT_SECRET", "").strip()
+    headless = bool(token_json) or (env_client_id and env_client_secret)
+
+    if token_json:
+        try:
+            info = json.loads(token_json)
+            if env_client_id: info.setdefault("client_id", env_client_id)
+            if env_client_secret: info.setdefault("client_secret", env_client_secret)
+            creds = Credentials.from_authorized_user_info(info, SCOPES)
+        except (ValueError, KeyError):
+            creds = None
+    elif TOKEN_FILE.exists():
         creds = Credentials.from_authorized_user_file(str(TOKEN_FILE), SCOPES)
 
     # Refresh or get new credentials
     if not creds or not creds.valid:
         if creds and creds.expired and creds.refresh_token:
             creds.refresh(Request())
+        elif headless:
+            raise RuntimeError(
+                "Headless/CI auth: no valid credentials. Provide YOUTUBE_TOKEN (full token.json "
+                "with refresh_token) plus YOUTUBE_CLIENT_ID and YOUTUBE_CLIENT_SECRET; local "
+                "browser OAuth cannot run on CI."
+            )
         else:
             flow = InstalledAppFlow.from_client_secrets_file(str(CLIENT_SECRET), SCOPES)
             creds = flow.run_local_server(port=8090, open_browser=True)
 
-        # Save token for future use
-        with open(TOKEN_FILE, "w") as f:
-            f.write(creds.to_json())
+        # Save token for future use (skip on read-only CI filesystems is fine)
+        try:
+            with open(TOKEN_FILE, "w") as f:
+                f.write(creds.to_json())
+        except OSError:
+            pass
 
     return build("youtube", "v3", credentials=creds)
 
