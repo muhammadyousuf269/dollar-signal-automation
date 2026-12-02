@@ -43,11 +43,13 @@ jobs:
         with: { python-version: '3.11' }
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
-      - uses: ffmpeg/actions/setup-ffmpeg@v4
+      - uses: FedericoCarboni/setup-ffmpeg@v3
       - run: pip install kokoro-onnx soundfile espeakng-loader google-auth google-auth-oauthlib google-api-python-client httplib2
       - run: npx --yes playwright@latest install --with-deps chromium
       - uses: actions/download-artifact@v4
-        with: { name: daily-jobs, path: ${{ runner.temp }}/daily-jobs }
+        with:
+          name: daily-jobs
+          path: ${{ runner.temp }}/daily-jobs
       # NOTE (honest): `scripts/daily-pipeline.mjs` orchestrates the recovered toolchain
       # per job; it has NOT been executed on a real runner yet. Render resolution flag
       # and thumbnail/upload wiring are marked [VERIFY]. See scripts/README.md.
