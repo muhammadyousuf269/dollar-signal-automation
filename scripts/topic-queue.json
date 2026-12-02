@@ -1,0 +1,13 @@
+{
+  "note": "Topic queue for daily automated jobs. slugs must be unique; factKeys reference keys in verified-facts.json. Generator marks used slugs in _used-topics.json.",
+  "topics": [
+    { "slug": "2026-401k", "title": "Max your 2026 401(k)", "factKeys": ["401k_employee_deferral", "catchup_50_plus", "super_catchup_60_63", "total_60_63"] },
+    { "slug": "2026-hsa", "title": "Use your 2026 HSA", "factKeys": ["hsa_family", "hsa_self", "hsa_age_55"] },
+    { "slug": "2026-fsa", "title": "Spend down your health FSA", "factKeys": ["fsa_health", "fsa_carryover"] },
+    { "slug": "2026-loss-harvest", "title": "Tax-loss harvesting rules", "factKeys": ["capital_loss_offset", "wash_sale_days"] },
+    { "slug": "2026-qcd", "title": "Qualified charitable distributions", "factKeys": ["qcd_limit", "rmd_age"] },
+    { "slug": "2026-roth", "title": "Roth conversion basics", "factKeys": ["total_60_63", "capital_loss_offset"] },
+    { "slug": "2026-safe-harbor", "title": "Estimated-tax safe harbor", "factKeys": ["safe_harbor_pct", "safe_harbor_prior_pct", "safe_harbor_prior_high_agi", "safe_harbor_agi_threshold"] },
+    { "slug": "2026-rmd", "title": "Required minimum distributions", "factKeys": ["rmd_age", "rmd_penalty_pct", "corrected_rmd_penalty_pct"] }
+  ]
+}

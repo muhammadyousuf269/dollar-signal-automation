@@ -1,0 +1,33 @@
+{
+  "title": "Spend down your health FSA",
+  "kind": "short",
+  "disclaimer": "For educational and informational purposes only. This is not financial advice. Always consult a qualified financial advisor before making investment decisions.",
+  "segments": [
+    {
+      "id": "s00",
+      "kind": "open",
+      "kicker": "DOLLARSIGNAL",
+      "headline": "Spend down your health FSA",
+      "vo": "Spend down your health FSA"
+    },
+    {
+      "id": "s01",
+      "kind": "move",
+      "kicker": "KEY FACT",
+      "headline": "Health FSA 2026",
+      "stat": {
+        "value": "3400",
+        "suffix": "",
+        "label": "HEALTH FSA 2026"
+      },
+      "vo": "Health FSA 2026."
+    },
+    {
+      "id": "s02",
+      "kind": "outro",
+      "kicker": "FOLLOW",
+      "headline": "Verified 2026",
+      "vo": "For educational and informational purposes only. This is not financial advice. Always consult a qualified financial advisor before making investment decisions."
+    }
+  ]
+}

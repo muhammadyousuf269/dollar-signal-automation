@@ -1,0 +1,29 @@
+{
+  "note": "VERIFIED 2026 figures. The automated script generator may ONLY use numbers/statements listed here. Nothing else numeric may appear. Source: IRS 2026 inflation-adjusted limits.",
+  "figures": {
+    "401k_employee_deferral": { "value": 24500, "label": "401(k) employee deferral 2026" },
+    "catchup_50_plus": { "value": 8000, "label": "Catch-up age 50+" },
+    "super_catchup_60_63": { "value": 11250, "label": "Super catch-up ages 60-63" },
+    "total_60_63": { "value": 35750, "label": "Total deferral ages 60-63 2026" },
+    "hsa_family": { "value": 8750, "label": "HSA family 2026" },
+    "hsa_self": { "value": 4400, "label": "HSA self-only 2026" },
+    "hsa_age_55": { "value": 1000, "label": "HSA extra age 55+" },
+    "fsa_health": { "value": 3400, "label": "Health FSA 2026" },
+    "fsa_carryover": { "value": 680, "label": "Health FSA carryover cap 2026" },
+    "fsa_dependent_care": { "value": 7500, "label": "Dependent-care FSA 2026" },
+    "capital_loss_offset": { "value": 3000, "label": "Capital-loss deduction vs ordinary income" },
+    "capital_loss_offset_mfs": { "value": 1500, "label": "Capital-loss offset Married Filing Separately" },
+    "qcd_limit": { "value": 111000, "label": "QCD 2026 from age 70 1/2" },
+    "rmd_age": { "value": 73, "label": "RMD starting age" },
+    "safe_harbor_pct": { "value": 90, "label": "Safe harbor: 90% of current-year tax" },
+    "safe_harbor_prior_pct": { "value": 100, "label": "Safe harbor: 100% of prior-year tax" },
+    "safe_harbor_prior_high_agi": { "value": 110, "label": "Safe harbor: 110% if prior AGI over $150k" },
+    "safe_harbor_agi_threshold": { "value": 150000, "label": "High-AGI threshold for 110% safe harbor" },
+    "charitable_charity_pct": { "value": 60, "label": "Charitable limit vs AGI (cash) 60%" },
+    "wash_sale_days": { "value": 30, "label": "Wash-sale window days (before & after)" },
+    "rmd_penalty_pct": { "value": 25, "label": "Missed RMD penalty 25%" },
+    "corrected_rmd_penalty_pct": { "value": 10, "label": "Corrected missed RMD penalty 10%" }
+  },
+  "allowed_years": [2025, 2026],
+  "disclaimer": "For educational and informational purposes only. This is not financial advice. Always consult a qualified financial advisor before making investment decisions."
+}

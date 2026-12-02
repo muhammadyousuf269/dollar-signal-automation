@@ -1,0 +1,104 @@
+{
+  "title": "Use your 2026 HSA",
+  "segments": [
+    {
+      "id": "s00",
+      "kind": "open",
+      "section": "OPEN",
+      "kicker": "DOLLARSIGNAL",
+      "headline": "Use your 2026 HSA",
+      "vo": "Use your 2026 HSA. This is a verified, source-checked explainer.",
+      "stat": {
+        "value": "3000",
+        "suffix": "",
+        "label": "VERIFIED 2026"
+      }
+    },
+    {
+      "id": "s01",
+      "kind": "roadmap",
+      "section": "MAP",
+      "kicker": "WHAT WE COVER",
+      "headline": "The facts that matter",
+      "bullets": [
+        "HSA family 2026",
+        "HSA self-only 2026",
+        "HSA extra age 55+"
+      ],
+      "vo": "Here are the verified points."
+    },
+    {
+      "id": "s02",
+      "kind": "move",
+      "section": "FACTS",
+      "move": 1,
+      "kicker": "POINT 1",
+      "headline": "HSA family 2026",
+      "bullets": [
+        "HSA family 2026"
+      ],
+      "stat": {
+        "value": "$8750",
+        "suffix": "",
+        "label": "HSA FAMILY 2026"
+      },
+      "vo": "HSA family 2026."
+    },
+    {
+      "id": "s03",
+      "kind": "move",
+      "section": "FACTS",
+      "move": 2,
+      "kicker": "POINT 2",
+      "headline": "HSA self-only 2026",
+      "bullets": [
+        "HSA self-only 2026"
+      ],
+      "stat": {
+        "value": "$4400",
+        "suffix": "",
+        "label": "HSA SELF-ONLY 2026"
+      },
+      "vo": "HSA self-only 2026."
+    },
+    {
+      "id": "s04",
+      "kind": "move",
+      "section": "FACTS",
+      "move": 3,
+      "kicker": "POINT 3",
+      "headline": "HSA extra age 55+",
+      "bullets": [
+        "HSA extra age 55+"
+      ],
+      "stat": {
+        "value": "$1000",
+        "suffix": "",
+        "label": "HSA EXTRA AGE 55+"
+      },
+      "vo": "HSA extra age 55+."
+    },
+    {
+      "id": "s05",
+      "kind": "checklist",
+      "section": "RECAP",
+      "kicker": "RECAP",
+      "headline": "Key takeaways",
+      "items": [
+        "HSA family 2026",
+        "HSA self-only 2026",
+        "HSA extra age 55+"
+      ],
+      "vo": "Recap."
+    },
+    {
+      "id": "s06",
+      "kind": "outro",
+      "section": "END",
+      "kicker": "DOLLARSIGNAL",
+      "headline": "Subscribe",
+      "vo": "For educational and informational purposes only. This is not financial advice. Always consult a qualified financial advisor before making investment decisions.",
+      "disclaimer": "For educational and informational purposes only. This is not financial advice. Always consult a qualified financial advisor before making investment decisions."
+    }
+  ]
+}

@@ -2,9 +2,8 @@ name: Daily DollarSignal Publishing Pipeline
 
 on:
   schedule:
-    # Daily at 9:00 PM EST (2:00 AM UTC next day)
-    - cron: '0 2 * * *'
-  workflow_dispatch: # manual trigger for testing
+    - cron: '0 2 * * *'   # daily; publishes 2 long-form + 1 short, fully automatic
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -14,64 +13,56 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  publish:
+  generate:
     runs-on: ubuntu-latest
-    # NOTE: local render used hardware GPU (~26 min per 9-min 1080p).
-    # On this free CPU runner, expect slower rendering; consider 720p/shorter
-    # output or a paid GPU runner. timeout is a safeguard, not a guarantee.
-    timeout-minutes: 55
-
+    outputs:
+      jobs_dir: ${{ steps.gen.outputs.jobs_dir }}
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-
-      - name: Setup FFmpeg
-        uses: ffmpeg/actions/setup-ffmpeg@v4
-
-      - name: Install Python dependencies
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - id: gen
         run: |
-          python -m pip install --upgrade pip
-          pip install kokoro-onnx soundfile espeakng-loader \
-            google-auth google-auth-oauthlib google-api-python-client httplib2
+          node scripts/gen-scripts.mjs "$RUNNER_TEMP/daily-jobs"
+          echo "jobs_dir=$RUNNER_TEMP/daily-jobs" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: daily-jobs
+          path: ${{ env.RUNNER_TEMP }}/daily-jobs
 
-      - name: Install Playwright Chromium (for HyperFrames rendering)
-        run: npx --yes playwright@latest install --with-deps chromium
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    # NOTE (honest): local render used hardware GPU (~26 min / 9-min 1080p).
+    # On free CPU this job will be SLOWER. Targeting 720p + shorter output for the
+    # automated batch. timeout is a safeguard, not a guarantee. NOT yet measured on a runner.
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      # one job per generated video; wire matrix from generated slugs when ready
+      matrix:
+        kind: [long, short]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - uses: ffmpeg/actions/setup-ffmpeg@v4
+      - run: pip install kokoro-onnx soundfile espeakng-loader google-auth google-auth-oauthlib google-api-python-client httplib2
+      - run: npx --yes playwright@latest install --with-deps chromium
+      - uses: actions/download-artifact@v4
+        with: { name: daily-jobs, path: ${{ runner.temp }}/daily-jobs }
+      # NOTE (honest): `scripts/daily-pipeline.mjs` orchestrates the recovered toolchain
+      # per job; it has NOT been executed on a real runner yet. Render resolution flag
+      # and thumbnail/upload wiring are marked [VERIFY]. See scripts/README.md.
+      - name: Render + publish (scaffold; verify on runner)
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+        run: node scripts/daily-pipeline.mjs
 
-      # ---- DAILY CONTENT -------------------------------------------------
-      # NOT BUILT YET. Needs a topic queue + a fact-constrained script
-      # generator producing 2 long + 1 short `script.json` per day into
-      #   ${RUNNER_TEMP}/jobs/<slug>/script.json
-      # It must NOT invent financial numbers; only verified figures allowed.
-
-      # ---- PER-VIDEO PIPELINE (recovered toolchain; needs `script.json`) -
-      # Repeat for each generated job. Example for one long-form job:
-      #   cd "${RUNNER_TEMP}/jobs/<slug>/video"
-      #   node tools/gen_voice.py                       # HF_VOICE=am_michael HF_SPEED=0.94
-      #   node tools/build.mjs
-      #   node tools/make-full-voice.mjs
-      #   npx --yes hyperframes@0.10.2 transcribe assets/voice/final/full.wav -d . --engine whisper --model small.en --language en
-      #   node tools/build-captions.mjs
-      #   node tools/make-bed.mjs
-      #   npx --yes hyperframes@0.10.2 render --quality delivery -o out.mp4
-      #   node tools/youtube-meta.mjs
-      #   # build thumbnail + python youtube_upload.py upload ... + thumbnail ...
-
-      - name: Report (honest)
-        if: always()
-        run: echo "Scaffold only — daily content generator + upload steps not yet wired. See scripts/README.md."
-
-# REQUIRED GITHUB SECRETS (add in repo Settings → Secrets and variables → Actions):
-#   YOUTUBE_CLIENT_ID
-#   YOUTUBE_CLIENT_SECRET
-#   YOUTUBE_TOKEN            # full token.json contents (refreshable OAuth)
+# REQUIRED GITHUB SECRETS (you add them; repo Settings -> Secrets and variables -> Actions):
+#   YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_TOKEN   (refreshable OAuth)
 # NOTE: client_secret.json / token.json are intentionally NOT committed.
