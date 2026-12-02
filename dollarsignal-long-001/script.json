@@ -1,0 +1,251 @@
+{
+  "title": "12 Year-End Tax Moves That Cut Your 2026 Bill",
+  "segments": [
+    {
+      "id": "s00",
+      "kind": "open",
+      "section": "OPEN",
+      "kicker": "YEAR-END TAX PLAYBOOK",
+      "headline": "31 days to change what you owe",
+      "bullets": ["12 moves, in order", "2026 numbers", "Before December 31"],
+      "stat": { "value": "31", "suffix": "", "label": "DAYS LEFT IN THE TAX YEAR" },
+      "vo": "There are thirty one days left in the tax year. Not business days. Not paychecks. Thirty one days. And a handful of decisions made before December thirty first can still change what you owe. Here are twelve of them, in the order that matters."
+    },
+    {
+      "id": "s01",
+      "kind": "roadmap",
+      "section": "ROADMAP",
+      "kicker": "TWELVE MOVES",
+      "headline": "Five groups. One deadline.",
+      "bullets": ["Retirement", "Health", "Investments", "Giving", "Housekeeping"],
+      "stat": { "value": "12", "suffix": "", "label": "MOVES BEFORE DECEMBER 31" },
+      "vo": "Five groups. Retirement, health, investments, giving, and housekeeping. Each move takes minutes to start, and most of them can be finished online. Stay to the end, because move twelve is the one people forget until it costs them a penalty."
+    },
+    {
+      "id": "s02",
+      "kind": "move",
+      "section": "RETIREMENT",
+      "move": 1,
+      "kicker": "MOVE 01",
+      "headline": "Max out the 401(k)",
+      "bullets": ["Pre-tax or Roth deferral", "The match is free money", "Payroll deadline, not Dec 31"],
+      "stat": { "value": "24,500", "prefix": "$", "label": "2026 EMPLOYEE LIMIT" },
+      "vo": "Move one. Max out your 401k. The employee contribution limit for twenty twenty six is twenty four thousand five hundred dollars. Every dollar goes in before tax, so a dollar contributed at a twenty two percent marginal rate costs you about seventy eight cents of take home pay. And if your plan offers a match, anything less than the full match is a pay cut you chose."
+    },
+    {
+      "id": "s03",
+      "kind": "move",
+      "section": "RETIREMENT",
+      "move": 2,
+      "kicker": "MOVE 02",
+      "headline": "The super catch-up window",
+      "bullets": ["Ages 60 to 63 only", "Closes at 64", "Roth catch-up may be required"],
+      "stat": { "value": "35,750", "prefix": "$", "label": "TOTAL FOR AGES 60-63" },
+      "vo": "Move two. If you were born between nineteen sixty two and nineteen sixty five, you get the super catch-up. For ages sixty to sixty three, the catch-up jumps to eleven thousand two hundred fifty dollars, on top of the twenty four thousand five hundred base. That is thirty five thousand seven hundred fifty in total for twenty twenty six. It is the largest single year retirement window you will ever get, and it closes at sixty four."
+    },
+    {
+      "id": "s04",
+      "kind": "move",
+      "section": "RETIREMENT",
+      "move": 3,
+      "kicker": "MOVE 03",
+      "headline": "Fill the bracket with a Roth conversion",
+      "bullets": ["No income limit on conversions", "Convert to the bracket edge", "Rate is locked in permanently"],
+      "stat": { "value": "TOP OF", "suffix": "BRACKET", "label": "CONVERT UP TO" },
+      "vo": "Move three. Fill up your tax bracket with a Roth conversion. If this year came in light, because of a layoff, a sabbatical, or a business loss, your marginal rate may be lower than it will be in retirement. Converting traditional dollars now, up to the top of your current bracket, locks in that lower rate permanently. Do the math on the bracket edge, not on a round number."
+    },
+    {
+      "id": "s05",
+      "kind": "bumper",
+      "section": "HEALTH",
+      "headline": "Health accounts",
+      "sub": "Two moves, and one of them expires in weeks.",
+      "vo": "Group two. Health accounts. Two moves, and one of them expires in weeks."
+    },
+    {
+      "id": "s06",
+      "kind": "move",
+      "section": "HEALTH",
+      "move": 4,
+      "kicker": "MOVE 04",
+      "headline": "Fund the HSA",
+      "bullets": ["Deductible in, tax-free growth", "Tax-free out for medical", "No required distributions"],
+      "stat": { "value": "8,750", "prefix": "$", "label": "2026 FAMILY LIMIT" },
+      "vo": "Move four. Fund the HSA, if you are on a high deductible health plan. It is the only account that is tax deductible going in, tax free while it grows, and tax free coming out for medical costs, with no required distributions. The twenty twenty six family limit is eight thousand seven hundred fifty dollars, four thousand four hundred for self only coverage, plus a thousand if you are fifty five or older. And you can invest the balance instead of leaving it in cash."
+    },
+    {
+      "id": "s07",
+      "kind": "move",
+      "section": "HEALTH",
+      "move": 5,
+      "kicker": "MOVE 05",
+      "headline": "Spend down the FSA",
+      "bullets": ["Limit: $3,400", "Carryover cap: $680", "Grace period is not carryover"],
+      "stat": { "value": "3,400", "prefix": "$", "label": "2026 HEALTH FSA LIMIT" },
+      "vo": "Move five. Spend down the health FSA. The twenty twenty six limit is three thousand four hundred dollars, and most plans let you carry over up to six hundred eighty. Everything above that is use it or lose it. Book the dental work, the glasses, the prescriptions, and check whether your plan has a grace period, because a grace period and a carryover are not the same thing. Dependent care FSA money expires too, and that limit is seven thousand five hundred."
+    },
+    {
+      "id": "s08",
+      "kind": "bumper",
+      "section": "INVESTMENTS",
+      "headline": "Losses and gains",
+      "sub": "This is where the code pays you for being organized.",
+      "vo": "Group three. Losses and gains. This is where the tax code pays you for being organized."
+    },
+    {
+      "id": "s09",
+      "kind": "move",
+      "section": "INVESTMENTS",
+      "move": 6,
+      "kicker": "MOVE 06",
+      "headline": "Harvest the losers",
+      "bullets": ["Offsets gains dollar for dollar", "Then $3,000 of income", "Carries forward indefinitely"],
+      "stat": { "value": "3,000", "prefix": "$", "label": "ORDINARY INCOME OFFSET" },
+      "vo": "Move six. Harvest your losers. Sell investments sitting below your cost basis, and those losses first offset capital gains dollar for dollar. Anything left over offsets up to three thousand dollars of ordinary income, one thousand five hundred if you are married filing separately, and the remainder carries forward indefinitely. In a thirty two percent bracket, three thousand of losses is roughly nine hundred sixty dollars of tax you do not pay this year."
+    },
+    {
+      "id": "s10",
+      "kind": "timeline",
+      "section": "INVESTMENTS",
+      "move": 7,
+      "kicker": "MOVE 07",
+      "headline": "Respect the wash sale rule",
+      "bullets": ["30 days before", "30 days after", "Substantially identical counts"],
+      "stat": { "value": "30", "suffix": "DAYS", "label": "NO REBUY WINDOW" },
+      "vo": "Move seven. Respect the wash sale rule. If you buy the same security, or something substantially identical, thirty days before or after the sale, the loss is disallowed and added to the new cost basis. You do not lose it, you defer it, but your December harvest does nothing. Park the money in a similar but not identical fund, or wait thirty one days."
+    },
+    {
+      "id": "s11",
+      "kind": "move",
+      "section": "INVESTMENTS",
+      "move": 8,
+      "kicker": "MOVE 08",
+      "headline": "Use the zero percent gains bracket",
+      "bullets": ["Long-term gains only", "Gap years are gold", "Resets your cost basis"],
+      "stat": { "value": "0", "suffix": "%", "label": "LONG-TERM CAPITAL GAINS" },
+      "vo": "Move eight. Use the zero percent capital gains bracket. If your taxable income lands low enough, long term gains are taxed at zero. A gap year, a first year of retirement, or a year with large deductions can be the cheapest moment you will ever have to reset the cost basis on a position you plan to hold for decades. You pay zero now, and you owe less later."
+    },
+    {
+      "id": "s12",
+      "kind": "bumper",
+      "section": "GIVING",
+      "headline": "Giving",
+      "sub": "Same dollars. Better timing.",
+      "vo": "Group four. Giving. Same dollars, better timing."
+    },
+    {
+      "id": "s13",
+      "kind": "move",
+      "section": "GIVING",
+      "move": 9,
+      "kicker": "MOVE 09",
+      "headline": "Bunch giving through a donor-advised fund",
+      "bullets": ["One deduction, many years of grants", "Cash: up to 60% of AGI", "Stock: up to 30%, no capital gains"],
+      "stat": { "value": "60", "suffix": "%", "label": "OF AGI, CASH GIFTS" },
+      "vo": "Move nine. Bunch your charitable giving through a donor advised fund. Instead of a medium sized gift every year that never clears the standard deduction, put several years of giving into the fund in one year, take the deduction once, and grant the money out over time. Cash gifts to a public charity can be deducted up to sixty percent of adjusted gross income, and appreciated stock up to thirty percent, which also avoids the capital gains."
+    },
+    {
+      "id": "s14",
+      "kind": "move",
+      "section": "GIVING",
+      "move": 10,
+      "kicker": "MOVE 10",
+      "headline": "Give from the IRA with a QCD",
+      "bullets": ["Age 70 and a half plus", "Counts toward the RMD", "Lowers income, not just deductions"],
+      "stat": { "value": "111,000", "prefix": "$", "label": "QCD LIMIT, 2026" },
+      "vo": "Move ten. If you are seventy and a half or older, give directly from your IRA. A qualified charitable distribution goes straight to the charity, never touches your taxable income, and counts toward your required distribution. The twenty twenty six limit is one hundred eleven thousand dollars per person. For anyone near an income cliff, a QCD is usually better than a deduction, because it lowers income instead of itemizing against it."
+    },
+    {
+      "id": "s15",
+      "kind": "bumper",
+      "section": "HOUSEKEEPING",
+      "headline": "Housekeeping",
+      "sub": "The boring moves that prevent the expensive mistakes.",
+      "vo": "Group five. Housekeeping. The boring moves that prevent the expensive mistakes."
+    },
+    {
+      "id": "s16",
+      "kind": "move",
+      "section": "HOUSEKEEPING",
+      "move": 11,
+      "kicker": "MOVE 11",
+      "headline": "Check the estimate and the safe harbor",
+      "bullets": ["90% of this year's tax", "100% of last year's", "110% if income was high"],
+      "stat": { "value": "110", "suffix": "%", "label": "HIGH-INCOME SAFE HARBOR" },
+      "vo": "Move eleven. Check your estimated tax. Underpayment penalties are calculated on the shortfall, not on intent. The safe harbor is ninety percent of this year's tax, or one hundred percent of last year's, and one hundred ten percent if your prior year income was above one hundred fifty thousand. If a bonus or a big gain landed in the fourth quarter, an annualized installment method can shrink the penalty."
+    },
+    {
+      "id": "s17",
+      "kind": "move",
+      "section": "HOUSEKEEPING",
+      "move": 12,
+      "kicker": "MOVE 12",
+      "headline": "Take the RMD and fix the beneficiaries",
+      "bullets": ["RMD age is 73", "25% penalty if missed", "A stale form beats your will"],
+      "stat": { "value": "73", "suffix": "", "label": "RMD START AGE" },
+      "vo": "Move twelve. Required minimum distributions. If you turned seventy three, the first distribution year has started, and the penalty for missing one is twenty five percent of the amount you should have taken, or ten if corrected quickly. Take it, withhold from it, and check the beneficiary forms on every account. A stale beneficiary form overrides your will, and it is the single most common estate mistake in retirement accounts."
+    },
+    {
+      "id": "s20",
+      "kind": "note",
+      "section": "PRIORITIES",
+      "kicker": "IF TIME IS SHORT",
+      "headline": "If you can only do three",
+      "bullets": ["Fund the employer match first", "Then the HSA", "Then harvest one loss"],
+      "stat": { "value": "3", "suffix": "", "label": "MOVES THAT MOVE THE MOST" },
+      "vo": "If you only have time for three, do these. First, contribute at least up to the employer match, because it is an immediate return that no market can promise. Second, fund the HSA if you are eligible, because it is the only triple tax advantage you get. Third, harvest one losing position, because it is a ten minute trade that turns a paper loss into a real deduction."
+    },
+    {
+      "id": "s21",
+      "kind": "note",
+      "section": "PITFALLS",
+      "kicker": "AVOID THESE",
+      "headline": "Two mistakes that undo it",
+      "bullets": ["Rebuying inside 30 days", "Converting past the bracket edge"],
+      "stat": { "value": "2", "suffix": "", "label": "MISTAKES THAT COST THE MOST" },
+      "vo": "Two mistakes undo most of this work. The first is buying the same fund back inside thirty days, which disallows the loss you just harvested. The second is converting to Roth past the top of your bracket, or forgetting that a conversion is taxable in the year you make it, and pushing yourself into a higher rate or over an income cliff. Check the number before you click."
+    },
+    {
+      "id": "s22",
+      "kind": "note",
+      "section": "NEXT YEAR",
+      "kicker": "JANUARY 2",
+      "headline": "Reset it in the new year",
+      "bullets": ["New limits take effect", "Reset deferrals and estimates", "Keep the loss carryforward"],
+      "stat": { "value": "01/02", "suffix": "", "label": "THE DAY TO RESET" },
+      "vo": "And on January second, do one more thing. The new limits take effect, so reset your paycheck deferral and your estimated payments to the new numbers. Keep a record of any loss carryforward, because it survives into next year even though your memory of it will not. And if you changed employers, confirm the old plan was actually rolled over, not stranded."
+    },
+    {
+      "id": "s18",
+      "kind": "checklist",
+      "section": "CHECKLIST",
+      "kicker": "THE 12-MOVE CHECKLIST",
+      "headline": "Five weeks. Twelve moves.",
+      "items": [
+        "Max the 401(k)",
+        "Claim the catch-up",
+        "Convert to the bracket edge",
+        "Fund the HSA",
+        "Spend the FSA",
+        "Harvest losses",
+        "Avoid the wash sale",
+        "Use the 0% gains bracket",
+        "Bunch the giving",
+        "Run a QCD",
+        "Check the safe harbor",
+        "Take the RMD"
+      ],
+      "vo": "The checklist. Max the 401k, claim the catch-up, convert to the top of the bracket, fund the HSA, spend the FSA, harvest losses, avoid the wash sale, use the zero percent gains bracket, bunch the giving, run a QCD, check the safe harbor, and take the RMD. Twelve moves. Five weeks. Most of them are one phone call or one login."
+    },
+    {
+      "id": "s19",
+      "kind": "outro",
+      "section": "OUTRO",
+      "kicker": "DollarSignal",
+      "headline": "Pick two. Do them this week.",
+      "bullets": ["Follow for more money moves that work"],
+      "disclaimer": "For educational purposes only. Not financial advice. Consult a qualified advisor about your own situation.",
+      "vo": "Nothing here is financial advice, and none of it is worth doing without checking your own numbers, your plan rules, and your bracket. But the calendar is not waiting. Pick the two moves that apply to you, and do them this week. Follow for more money moves that actually work."
+    }
+  ]
+}

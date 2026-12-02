@@ -1,0 +1,58 @@
+[
+  {
+    "date": "2026-12-01",
+    "slug": "dollarsignal-short-001",
+    "topic": "5 Year-End Money Moves Before December 31",
+    "format": "youtube_short",
+    "duration_seconds": 48,
+    "status": "published_public",
+    "video_id": "Tk1ixSAiJPQ",
+    "url": "https://www.youtube.com/watch?v=Tk1ixSAiJPQ",
+    "title": "5 Year-End Money Moves Before December 31 #Shorts",
+    "project_dir": "dollarsignal-short-001",
+    "script": "dollarsignal-short-001/SCRIPT.md",
+    "video_file": "dollarsignal-short-001/video/dollarsignal-short-001-v3.mp4",
+    "keywords": [
+      "year end tax moves",
+      "401k 2026 limit",
+      "tax loss harvesting",
+      "HSA 2026 limit",
+      "FSA use it or lose it",
+      "donor advised fund"
+    ],
+    "approval": "not_required",
+    "notes": "Motion rewritten to hard-cut style, seam wipe narrowed to a 240px bar so cuts stay legible, all checks clean, 2026 IRS figures verified. Privacy flipped from unlisted to public after upload per new publishing rule. Custom thumbnail generated (9:16 crop-safe) and set via thumbnails.set."
+  },
+  {
+    "date": "2026-12-01",
+    "slug": "dollarsignal-long-001",
+    "topic": "12 Year-End Tax Moves That Cut Your 2026 Bill",
+    "format": "youtube_long",
+    "duration_seconds": 535,
+    "status": "published_public",
+    "video_id": "AgEJKsLVGqY",
+    "url": "https://www.youtube.com/watch?v=AgEJKsLVGqY",
+    "title": "12 Year-End Tax Moves That Cut Your 2026 Bill",
+    "project_dir": "dollarsignal-long-001",
+    "script": "dollarsignal-long-001/script.json",
+    "video_file": "dollarsignal-long-001/video/dollarsignal-long-001-loud.mp4",
+    "keywords": [
+      "year end tax moves",
+      "2026 tax planning",
+      "401k 2026 limit",
+      "super catch-up 60 to 63",
+      "Roth conversion",
+      "HSA 2026 limit",
+      "FSA carryover",
+      "tax loss harvesting",
+      "wash sale rule",
+      "zero percent capital gains",
+      "donor advised fund",
+      "QCD 2026 limit",
+      "estimated tax safe harbor",
+      "RMD age 73"
+    ],
+    "approval": "not_required",
+    "notes": "Long-form follow-up to the 48s Short. 23 scenes, 1920x1080 30fps, 8m55s. Kokoro am_michael narration at 0.94x, whisper-timed captions, crossfade-looped music bed, -15.5 LUFS. Motion: per-scene camera drift, masked headline reveals, one distinct animated chart per move, 12-move progress rail, gold shutter cuts, full-bleed gold section panels. All 2026 IRS figures verified. Custom thumbnail (12 / TAX MOVES / BEFORE DEC 31 + 401k stat card) set via thumbnails.set."
+  }
+]

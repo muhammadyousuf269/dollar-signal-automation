@@ -1,68 +1,47 @@
-# OS-specific files
+# OS
 .DS_Store
 Thumbs.db
 
-# OS-specific files
-.DS_Store
-.Spotlight-V100
-.Spotlight-V100
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
 
-# OS-specific directories
-.DS_Store
-.Spotlight-V100
-.Spotlight-V100
+# Node
+node_modules/
+npm-debug.log*
 
-# OS-specific files
-._*
-.Spotlight-V100
-.Spotlight-V100
+# Secrets
+client_secret.json
+client_secret.json.json
+token.json
+PUT_CLIENT_SECRET_HERE.txt
 
-# OS-specific directories
-._*
-.Spotlight-V100
-.Spotlight-V100
+# Generated media
+*.mp4
+*.wav
+*.mp3
+*.onnx
+*.bin
+*.pkl
+*.mp4check/
+.mp4check/
 
-# OS-specific files
-._*
-.Spotlight-V100
-.Spotlight-V100
+# HyperFrames artifacts
+.hyperframes/
+hyperframes.lock.json
 
-# OS-specific directories
-._*
-.Spotlight-V100
-.Spotlight-V100
+# Recovery scratch (not part of the project)
+recovered/
+recovery-blobs/
+recovery-report.txt
+recover.cjs
+recover-map.cjs
+recover-fix.cjs
+recovery-scaffold/
 
-# OS-specific files
-._*
-.Spotlight-V100
-.Spotlight-V100
-
-# OS-specific directories
-._*
-.Spotlight-V100
-.Spotlight-V100
-
-# OS-specific files
-._*
-.Spotlight-V100
-.Spotlight-V100
-
-# OS-specific directories
-._*
-.Spotlight-V100
-.Spotlight-V100
-
-# OS-specific files
-._*
-.Spotlight-V100
-.Spotlight-V100
-
-# OS-specific directories
-._*
-.Spotlight-V100
-.Spotlight-V100
-
-# OS-specific files
-._*
-.Spotlight-V100
-.Spotlight-V100
+# Logs / temp
+*.log
+render-log.txt
+tools/.tts-tmp/
+tts-log.txt

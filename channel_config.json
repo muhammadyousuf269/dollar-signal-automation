@@ -1,0 +1,61 @@
+{
+  "channel": {
+    "name": "DollarSignal",
+    "niche": "Personal Finance, Investing, Wealth Building, Credit Cards, Passive Income, AI-Powered Money Management",
+    "target_audience": "United States",
+    "language": "American English",
+    "tone": "Educational, engaging, slightly dramatic, curiosity-driven, professional",
+    "style": "Faceless channel - no on-camera presenter"
+  },
+  "branding": {
+    "primary_color": "#0A1628",
+    "secondary_color": "#D4AF37",
+    "accent_color": "#1A2A4A",
+    "text_color": "#FFFFFF",
+    "font_title": "Inter Bold",
+    "font_body": "Inter Regular",
+    "color_scheme": "Dark navy and gold, premium modern financial brand"
+  },
+  "content_schedule": {
+    "daily_short": {
+      "enabled": true,
+      "duration_range": "30-60 seconds",
+      "format": "9:16 vertical",
+      "resolution": "1080x1920",
+      "time": "9:00 PM EST"
+    },
+    "weekly_longform": {
+      "enabled": true,
+      "count": "2-3 per week",
+      "duration_range": "8-15 minutes",
+      "format": "16:9 landscape",
+      "resolution": "1920x1080",
+      "days": ["Monday", "Wednesday", "Friday"]
+    }
+  },
+  "production": {
+    "voiceover": "Natural-sounding American English AI voiceover",
+    "captions": "Synchronized captions, always on",
+    "music": "Background music - professional, finance/corporate genre",
+    "visuals": "Motion graphics, data visualizations, stock footage, relevant imagery",
+    "thumbnails": "Custom 1280x720 thumbnail for every upload (JPEG under 2 MB). Shorts must keep all reading text inside the 9:16 centre crop (x 437-842 of 1280)."
+  },
+  "upload": {
+    "default_privacy": "public",
+    "require_approval": false,
+    "set_thumbnail": true,
+    "category_id": "22",
+    "default_language": "en",
+    "made_for_kids": false
+  },
+  "compliance": {
+    "no_financial_guarantees": true,
+    "no_misleading_claims": true,
+    "advertiser_friendly": true,
+    "include_disclaimers": true,
+    "disclaimer_text": "This content is for educational and informational purposes only. It is not financial advice. Always consult a qualified financial advisor before making investment decisions."
+  },
+  "topic_tracker_path": "topic_history.json",
+  "credentials_path": "client_secret.json",
+  "token_path": "token.json"
+}

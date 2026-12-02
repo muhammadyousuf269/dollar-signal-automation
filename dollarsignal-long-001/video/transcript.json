@@ -1,0 +1,7268 @@
+[
+  {
+    "text": "There",
+    "start": 0.47,
+    "end": 0.49,
+    "id": "w0"
+  },
+  {
+    "text": "are",
+    "start": 0.49,
+    "end": 0.73,
+    "id": "w1"
+  },
+  {
+    "text": "31",
+    "start": 0.92,
+    "end": 1.31,
+    "id": "w2"
+  },
+  {
+    "text": "days",
+    "start": 1.31,
+    "end": 1.68,
+    "id": "w3"
+  },
+  {
+    "text": "left",
+    "start": 1.68,
+    "end": 1.95,
+    "id": "w4"
+  },
+  {
+    "text": "in",
+    "start": 2.07,
+    "end": 2.23,
+    "id": "w5"
+  },
+  {
+    "text": "the",
+    "start": 2.23,
+    "end": 2.51,
+    "id": "w6"
+  },
+  {
+    "text": "tax",
+    "start": 2.51,
+    "end": 2.77,
+    "id": "w7"
+  },
+  {
+    "text": "year,",
+    "start": 2.82,
+    "end": 3.38,
+    "id": "w8"
+  },
+  {
+    "text": "not",
+    "start": 3.63,
+    "end": 3.66,
+    "id": "w9"
+  },
+  {
+    "text": "business",
+    "start": 3.66,
+    "end": 4.37,
+    "id": "w10"
+  },
+  {
+    "text": "days,",
+    "start": 4.46,
+    "end": 4.91,
+    "id": "w11"
+  },
+  {
+    "text": "not",
+    "start": 4.91,
+    "end": 5.32,
+    "id": "w12"
+  },
+  {
+    "text": "paychecks,",
+    "start": 5.32,
+    "end": 6.4,
+    "id": "w13"
+  },
+  {
+    "text": "31",
+    "start": 6.88,
+    "end": 7.38,
+    "id": "w14"
+  },
+  {
+    "text": "days,",
+    "start": 7.38,
+    "end": 8.19,
+    "id": "w15"
+  },
+  {
+    "text": "and",
+    "start": 8.38,
+    "end": 8.48,
+    "id": "w16"
+  },
+  {
+    "text": "a",
+    "start": 8.48,
+    "end": 8.56,
+    "id": "w17"
+  },
+  {
+    "text": "handful",
+    "start": 8.97,
+    "end": 9.13,
+    "id": "w18"
+  },
+  {
+    "text": "of",
+    "start": 9.13,
+    "end": 9.2,
+    "id": "w19"
+  },
+  {
+    "text": "decisions",
+    "start": 9.4,
+    "end": 10.02,
+    "id": "w20"
+  },
+  {
+    "text": "made",
+    "start": 10.02,
+    "end": 10.34,
+    "id": "w21"
+  },
+  {
+    "text": "before",
+    "start": 10.34,
+    "end": 10.77,
+    "id": "w22"
+  },
+  {
+    "text": "December",
+    "start": 10.83,
+    "end": 11.47,
+    "id": "w23"
+  },
+  {
+    "text": "31st",
+    "start": 11.47,
+    "end": 12.11,
+    "id": "w24"
+  },
+  {
+    "text": "can",
+    "start": 12.11,
+    "end": 12.33,
+    "id": "w25"
+  },
+  {
+    "text": "still",
+    "start": 12.37,
+    "end": 12.75,
+    "id": "w26"
+  },
+  {
+    "text": "change",
+    "start": 12.75,
+    "end": 13.12,
+    "id": "w27"
+  },
+  {
+    "text": "what",
+    "start": 13.22,
+    "end": 13.39,
+    "id": "w28"
+  },
+  {
+    "text": "you",
+    "start": 13.39,
+    "end": 13.8,
+    "id": "w29"
+  },
+  {
+    "text": "owe.",
+    "start": 13.8,
+    "end": 14.33,
+    "id": "w30"
+  },
+  {
+    "text": "Here",
+    "start": 14.33,
+    "end": 14.85,
+    "id": "w31"
+  },
+  {
+    "text": "are",
+    "start": 14.85,
+    "end": 15.06,
+    "id": "w32"
+  },
+  {
+    "text": "12",
+    "start": 15.06,
+    "end": 15.67,
+    "id": "w33"
+  },
+  {
+    "text": "of",
+    "start": 15.67,
+    "end": 15.87,
+    "id": "w34"
+  },
+  {
+    "text": "them",
+    "start": 15.87,
+    "end": 16.27,
+    "id": "w35"
+  },
+  {
+    "text": "in",
+    "start": 16.27,
+    "end": 16.47,
+    "id": "w36"
+  },
+  {
+    "text": "the",
+    "start": 16.47,
+    "end": 16.77,
+    "id": "w37"
+  },
+  {
+    "text": "order",
+    "start": 16.77,
+    "end": 17.28,
+    "id": "w38"
+  },
+  {
+    "text": "that",
+    "start": 17.28,
+    "end": 17.45,
+    "id": "w39"
+  },
+  {
+    "text": "matters.",
+    "start": 17.99,
+    "end": 18.73,
+    "id": "w40"
+  },
+  {
+    "text": "Five",
+    "start": 19.07,
+    "end": 19.08,
+    "id": "w41"
+  },
+  {
+    "text": "groups,",
+    "start": 19.25,
+    "end": 19.71,
+    "id": "w42"
+  },
+  {
+    "text": "retirement,",
+    "start": 19.71,
+    "end": 20.65,
+    "id": "w43"
+  },
+  {
+    "text": "health,",
+    "start": 20.65,
+    "end": 21.28,
+    "id": "w44"
+  },
+  {
+    "text": "investments,",
+    "start": 21.28,
+    "end": 22.3,
+    "id": "w45"
+  },
+  {
+    "text": "giving,",
+    "start": 22.39,
+    "end": 22.89,
+    "id": "w46"
+  },
+  {
+    "text": "and",
+    "start": 22.93,
+    "end": 23.13,
+    "id": "w47"
+  },
+  {
+    "text": "housekeeping.",
+    "start": 23.22,
+    "end": 24.44,
+    "id": "w48"
+  },
+  {
+    "text": "Each",
+    "start": 24.44,
+    "end": 24.93,
+    "id": "w49"
+  },
+  {
+    "text": "move",
+    "start": 24.93,
+    "end": 25.06,
+    "id": "w50"
+  },
+  {
+    "text": "takes",
+    "start": 25.06,
+    "end": 25.45,
+    "id": "w51"
+  },
+  {
+    "text": "minutes",
+    "start": 25.45,
+    "end": 26,
+    "id": "w52"
+  },
+  {
+    "text": "to",
+    "start": 26,
+    "end": 26.15,
+    "id": "w53"
+  },
+  {
+    "text": "start",
+    "start": 26.15,
+    "end": 26.54,
+    "id": "w54"
+  },
+  {
+    "text": "and",
+    "start": 26.54,
+    "end": 26.73,
+    "id": "w55"
+  },
+  {
+    "text": "most",
+    "start": 26.79,
+    "end": 27.05,
+    "id": "w56"
+  },
+  {
+    "text": "of",
+    "start": 27.12,
+    "end": 27.21,
+    "id": "w57"
+  },
+  {
+    "text": "them",
+    "start": 27.26,
+    "end": 27.53,
+    "id": "w58"
+  },
+  {
+    "text": "can",
+    "start": 27.54,
+    "end": 27.6,
+    "id": "w59"
+  },
+  {
+    "text": "be",
+    "start": 27.75,
+    "end": 27.92,
+    "id": "w60"
+  },
+  {
+    "text": "finished",
+    "start": 28.07,
+    "end": 28.54,
+    "id": "w61"
+  },
+  {
+    "text": "online.",
+    "start": 28.54,
+    "end": 29.32,
+    "id": "w62"
+  },
+  {
+    "text": "Pay",
+    "start": 29.32,
+    "end": 29.565,
+    "id": "w63"
+  },
+  {
+    "text": "to",
+    "start": 29.565,
+    "end": 29.81,
+    "id": "w64"
+  },
+  {
+    "text": "the",
+    "start": 29.81,
+    "end": 30.04,
+    "id": "w65"
+  },
+  {
+    "text": "end",
+    "start": 30.04,
+    "end": 30.31,
+    "id": "w66"
+  },
+  {
+    "text": "because",
+    "start": 30.31,
+    "end": 30.94,
+    "id": "w67"
+  },
+  {
+    "text": "move",
+    "start": 30.94,
+    "end": 31.27,
+    "id": "w68"
+  },
+  {
+    "text": "12",
+    "start": 31.41,
+    "end": 31.84,
+    "id": "w69"
+  },
+  {
+    "text": "is",
+    "start": 31.84,
+    "end": 32,
+    "id": "w70"
+  },
+  {
+    "text": "the",
+    "start": 32.02,
+    "end": 32.29,
+    "id": "w71"
+  },
+  {
+    "text": "one",
+    "start": 32.29,
+    "end": 32.41,
+    "id": "w72"
+  },
+  {
+    "text": "people",
+    "start": 32.95,
+    "end": 33.1,
+    "id": "w73"
+  },
+  {
+    "text": "forget",
+    "start": 33.1,
+    "end": 33.64,
+    "id": "w74"
+  },
+  {
+    "text": "until",
+    "start": 33.64,
+    "end": 33.96,
+    "id": "w75"
+  },
+  {
+    "text": "it",
+    "start": 34.08,
+    "end": 34.23,
+    "id": "w76"
+  },
+  {
+    "text": "costs",
+    "start": 34.64,
+    "end": 34.72,
+    "id": "w77"
+  },
+  {
+    "text": "them",
+    "start": 34.72,
+    "end": 35.08,
+    "id": "w78"
+  },
+  {
+    "text": "a",
+    "start": 35.08,
+    "end": 35.16,
+    "id": "w79"
+  },
+  {
+    "text": "penalty.",
+    "start": 35.16,
+    "end": 36.15,
+    "id": "w80"
+  },
+  {
+    "text": "Move",
+    "start": 36.15,
+    "end": 36.65,
+    "id": "w81"
+  },
+  {
+    "text": "1.",
+    "start": 36.65,
+    "end": 37.16,
+    "id": "w82"
+  },
+  {
+    "text": "Max",
+    "start": 37.47,
+    "end": 37.52,
+    "id": "w83"
+  },
+  {
+    "text": "out",
+    "start": 37.65,
+    "end": 37.88,
+    "id": "w84"
+  },
+  {
+    "text": "your",
+    "start": 37.88,
+    "end": 38.35,
+    "id": "w85"
+  },
+  {
+    "text": "401k.",
+    "start": 38.36,
+    "end": 39.92,
+    "id": "w86"
+  },
+  {
+    "text": "The",
+    "start": 39.92,
+    "end": 40.43,
+    "id": "w87"
+  },
+  {
+    "text": "employee",
+    "start": 40.43,
+    "end": 40.99,
+    "id": "w88"
+  },
+  {
+    "text": "contribution",
+    "start": 40.99,
+    "end": 42.16,
+    "id": "w89"
+  },
+  {
+    "text": "limit",
+    "start": 42.16,
+    "end": 42.65,
+    "id": "w90"
+  },
+  {
+    "text": "for",
+    "start": 42.65,
+    "end": 42.93,
+    "id": "w91"
+  },
+  {
+    "text": "2026",
+    "start": 42.93,
+    "end": 44.1,
+    "id": "w92"
+  },
+  {
+    "text": "is",
+    "start": 44.1,
+    "end": 44.29,
+    "id": "w93"
+  },
+  {
+    "text": "$24,500.",
+    "start": 44.29,
+    "end": 46.32,
+    "id": "w94"
+  },
+  {
+    "text": "Every",
+    "start": 46.32,
+    "end": 46.91,
+    "id": "w95"
+  },
+  {
+    "text": "dollar",
+    "start": 46.91,
+    "end": 47.13,
+    "id": "w96"
+  },
+  {
+    "text": "goes",
+    "start": 47.32,
+    "end": 47.63,
+    "id": "w97"
+  },
+  {
+    "text": "in",
+    "start": 47.63,
+    "end": 47.79,
+    "id": "w98"
+  },
+  {
+    "text": "before",
+    "start": 47.79,
+    "end": 48.28,
+    "id": "w99"
+  },
+  {
+    "text": "tax,",
+    "start": 48.28,
+    "end": 48.68,
+    "id": "w100"
+  },
+  {
+    "text": "so",
+    "start": 48.68,
+    "end": 48.84,
+    "id": "w101"
+  },
+  {
+    "text": "a",
+    "start": 48.84,
+    "end": 48.92,
+    "id": "w102"
+  },
+  {
+    "text": "dollar",
+    "start": 48.92,
+    "end": 49.41,
+    "id": "w103"
+  },
+  {
+    "text": "contributed",
+    "start": 49.41,
+    "end": 50.32,
+    "id": "w104"
+  },
+  {
+    "text": "at",
+    "start": 50.36,
+    "end": 50.48,
+    "id": "w105"
+  },
+  {
+    "text": "a",
+    "start": 50.48,
+    "end": 50.53,
+    "id": "w106"
+  },
+  {
+    "text": "22%",
+    "start": 50.57,
+    "end": 51.09,
+    "id": "w107"
+  },
+  {
+    "text": "marginal",
+    "start": 51.18,
+    "end": 51.79,
+    "id": "w108"
+  },
+  {
+    "text": "rate",
+    "start": 51.79,
+    "end": 52.11,
+    "id": "w109"
+  },
+  {
+    "text": "costs",
+    "start": 52.12,
+    "end": 52.52,
+    "id": "w110"
+  },
+  {
+    "text": "you",
+    "start": 52.52,
+    "end": 52.8,
+    "id": "w111"
+  },
+  {
+    "text": "about",
+    "start": 53.37,
+    "end": 53.4,
+    "id": "w112"
+  },
+  {
+    "text": "78",
+    "start": 53.4,
+    "end": 54.02,
+    "id": "w113"
+  },
+  {
+    "text": "cents",
+    "start": 54.02,
+    "end": 54.54,
+    "id": "w114"
+  },
+  {
+    "text": "of",
+    "start": 54.54,
+    "end": 54.74,
+    "id": "w115"
+  },
+  {
+    "text": "take-home",
+    "start": 54.74,
+    "end": 55.65,
+    "id": "w116"
+  },
+  {
+    "text": "pay.",
+    "start": 55.65,
+    "end": 56.04,
+    "id": "w117"
+  },
+  {
+    "text": "If",
+    "start": 56.32,
+    "end": 56.51,
+    "id": "w118"
+  },
+  {
+    "text": "your",
+    "start": 56.81,
+    "end": 56.9,
+    "id": "w119"
+  },
+  {
+    "text": "plan",
+    "start": 56.9,
+    "end": 57.29,
+    "id": "w120"
+  },
+  {
+    "text": "offers",
+    "start": 57.29,
+    "end": 57.88,
+    "id": "w121"
+  },
+  {
+    "text": "a",
+    "start": 57.88,
+    "end": 57.98,
+    "id": "w122"
+  },
+  {
+    "text": "match,",
+    "start": 57.98,
+    "end": 58.61,
+    "id": "w123"
+  },
+  {
+    "text": "anything",
+    "start": 58.67,
+    "end": 59.41,
+    "id": "w124"
+  },
+  {
+    "text": "less",
+    "start": 59.42,
+    "end": 59.48,
+    "id": "w125"
+  },
+  {
+    "text": "than",
+    "start": 59.95,
+    "end": 60.22,
+    "id": "w126"
+  },
+  {
+    "text": "the",
+    "start": 60.28,
+    "end": 60.52,
+    "id": "w127"
+  },
+  {
+    "text": "full",
+    "start": 60.52,
+    "end": 60.91,
+    "id": "w128"
+  },
+  {
+    "text": "match",
+    "start": 60.91,
+    "end": 61.22,
+    "id": "w129"
+  },
+  {
+    "text": "is",
+    "start": 61.22,
+    "end": 61.64,
+    "id": "w130"
+  },
+  {
+    "text": "a",
+    "start": 61.64,
+    "end": 61.69,
+    "id": "w131"
+  },
+  {
+    "text": "pay",
+    "start": 61.69,
+    "end": 61.98,
+    "id": "w132"
+  },
+  {
+    "text": "cut",
+    "start": 61.98,
+    "end": 62.27,
+    "id": "w133"
+  },
+  {
+    "text": "you",
+    "start": 62.27,
+    "end": 62.46,
+    "id": "w134"
+  },
+  {
+    "text": "chose.",
+    "start": 62.59,
+    "end": 63.48,
+    "id": "w135"
+  },
+  {
+    "text": "Move",
+    "start": 63.48,
+    "end": 63.97,
+    "id": "w136"
+  },
+  {
+    "text": "2.",
+    "start": 63.97,
+    "end": 64.64,
+    "id": "w137"
+  },
+  {
+    "text": "If",
+    "start": 64.64,
+    "end": 64.8,
+    "id": "w138"
+  },
+  {
+    "text": "you",
+    "start": 64.8,
+    "end": 65.13,
+    "id": "w139"
+  },
+  {
+    "text": "were",
+    "start": 65.13,
+    "end": 65.36,
+    "id": "w140"
+  },
+  {
+    "text": "born",
+    "start": 65.36,
+    "end": 65.68,
+    "id": "w141"
+  },
+  {
+    "text": "between",
+    "start": 65.68,
+    "end": 66.24,
+    "id": "w142"
+  },
+  {
+    "text": "1962",
+    "start": 66.24,
+    "end": 67.21,
+    "id": "w143"
+  },
+  {
+    "text": "and",
+    "start": 67.21,
+    "end": 67.41,
+    "id": "w144"
+  },
+  {
+    "text": "1965,",
+    "start": 67.46,
+    "end": 68.45,
+    "id": "w145"
+  },
+  {
+    "text": "you",
+    "start": 68.6,
+    "end": 68.82,
+    "id": "w146"
+  },
+  {
+    "text": "get",
+    "start": 68.82,
+    "end": 69.01,
+    "id": "w147"
+  },
+  {
+    "text": "the",
+    "start": 69.1,
+    "end": 69.28,
+    "id": "w148"
+  },
+  {
+    "text": "super",
+    "start": 69.28,
+    "end": 69.55,
+    "id": "w149"
+  },
+  {
+    "text": "catch-up.",
+    "start": 69.96,
+    "end": 70.64,
+    "id": "w150"
+  },
+  {
+    "text": "For",
+    "start": 70.64,
+    "end": 71.13,
+    "id": "w151"
+  },
+  {
+    "text": "ages",
+    "start": 71.13,
+    "end": 71.35,
+    "id": "w152"
+  },
+  {
+    "text": "60",
+    "start": 71.35,
+    "end": 71.96,
+    "id": "w153"
+  },
+  {
+    "text": "to",
+    "start": 71.96,
+    "end": 72.16,
+    "id": "w154"
+  },
+  {
+    "text": "63,",
+    "start": 72.16,
+    "end": 72.93,
+    "id": "w155"
+  },
+  {
+    "text": "the",
+    "start": 72.99,
+    "end": 73.25,
+    "id": "w156"
+  },
+  {
+    "text": "catch-up",
+    "start": 73.32,
+    "end": 74.06,
+    "id": "w157"
+  },
+  {
+    "text": "jumps",
+    "start": 74.27,
+    "end": 74.57,
+    "id": "w158"
+  },
+  {
+    "text": "to",
+    "start": 74.6,
+    "end": 74.78,
+    "id": "w159"
+  },
+  {
+    "text": "$11,250",
+    "start": 74.81,
+    "end": 76.62,
+    "id": "w160"
+  },
+  {
+    "text": "on",
+    "start": 76.62,
+    "end": 76.78,
+    "id": "w161"
+  },
+  {
+    "text": "top",
+    "start": 76.91,
+    "end": 77.04,
+    "id": "w162"
+  },
+  {
+    "text": "of",
+    "start": 77.04,
+    "end": 77.52,
+    "id": "w163"
+  },
+  {
+    "text": "the",
+    "start": 77.52,
+    "end": 77.62,
+    "id": "w164"
+  },
+  {
+    "text": "$24,500",
+    "start": 77.62,
+    "end": 79.45,
+    "id": "w165"
+  },
+  {
+    "text": "base.",
+    "start": 79.45,
+    "end": 80.32,
+    "id": "w166"
+  },
+  {
+    "text": "That",
+    "start": 80.32,
+    "end": 80.81,
+    "id": "w167"
+  },
+  {
+    "text": "is",
+    "start": 80.81,
+    "end": 80.92,
+    "id": "w168"
+  },
+  {
+    "text": "$35,750",
+    "start": 80.92,
+    "end": 82.69,
+    "id": "w169"
+  },
+  {
+    "text": "in",
+    "start": 82.71,
+    "end": 82.92,
+    "id": "w170"
+  },
+  {
+    "text": "total",
+    "start": 82.92,
+    "end": 83.41,
+    "id": "w171"
+  },
+  {
+    "text": "for",
+    "start": 83.41,
+    "end": 83.48,
+    "id": "w172"
+  },
+  {
+    "text": "2026.",
+    "start": 83.95,
+    "end": 85.22,
+    "id": "w173"
+  },
+  {
+    "text": "It",
+    "start": 85.24,
+    "end": 85.38,
+    "id": "w174"
+  },
+  {
+    "text": "is",
+    "start": 85.38,
+    "end": 85.57,
+    "id": "w175"
+  },
+  {
+    "text": "the",
+    "start": 85.57,
+    "end": 85.76,
+    "id": "w176"
+  },
+  {
+    "text": "largest",
+    "start": 85.76,
+    "end": 86.23,
+    "id": "w177"
+  },
+  {
+    "text": "single-year",
+    "start": 86.23,
+    "end": 87.01,
+    "id": "w178"
+  },
+  {
+    "text": "retirement",
+    "start": 87.01,
+    "end": 87.73,
+    "id": "w179"
+  },
+  {
+    "text": "window",
+    "start": 87.73,
+    "end": 88.16,
+    "id": "w180"
+  },
+  {
+    "text": "you",
+    "start": 88.16,
+    "end": 88.33,
+    "id": "w181"
+  },
+  {
+    "text": "will",
+    "start": 88.33,
+    "end": 88.41,
+    "id": "w182"
+  },
+  {
+    "text": "ever",
+    "start": 88.87,
+    "end": 88.93,
+    "id": "w183"
+  },
+  {
+    "text": "get,",
+    "start": 88.93,
+    "end": 89.28,
+    "id": "w184"
+  },
+  {
+    "text": "and",
+    "start": 89.28,
+    "end": 89.49,
+    "id": "w185"
+  },
+  {
+    "text": "it",
+    "start": 89.49,
+    "end": 89.61,
+    "id": "w186"
+  },
+  {
+    "text": "closes",
+    "start": 89.7,
+    "end": 89.88,
+    "id": "w187"
+  },
+  {
+    "text": "at",
+    "start": 90.05,
+    "end": 90.16,
+    "id": "w188"
+  },
+  {
+    "text": "64.",
+    "start": 90.56,
+    "end": 92.8,
+    "id": "w189"
+  },
+  {
+    "text": "Move",
+    "start": 92.8,
+    "end": 93.31,
+    "id": "w190"
+  },
+  {
+    "text": "3.",
+    "start": 93.31,
+    "end": 94.04,
+    "id": "w191"
+  },
+  {
+    "text": "Fill",
+    "start": 94.04,
+    "end": 94.285,
+    "id": "w192"
+  },
+  {
+    "text": "up",
+    "start": 94.285,
+    "end": 94.53,
+    "id": "w193"
+  },
+  {
+    "text": "your",
+    "start": 94.53,
+    "end": 94.76,
+    "id": "w194"
+  },
+  {
+    "text": "tax",
+    "start": 94.76,
+    "end": 94.98,
+    "id": "w195"
+  },
+  {
+    "text": "bracket",
+    "start": 94.98,
+    "end": 95.48,
+    "id": "w196"
+  },
+  {
+    "text": "with",
+    "start": 95.49,
+    "end": 95.76,
+    "id": "w197"
+  },
+  {
+    "text": "a",
+    "start": 95.79,
+    "end": 95.85,
+    "id": "w198"
+  },
+  {
+    "text": "Roth",
+    "start": 95.85,
+    "end": 96.14,
+    "id": "w199"
+  },
+  {
+    "text": "conversion.",
+    "start": 96.14,
+    "end": 97.1,
+    "id": "w200"
+  },
+  {
+    "text": "If",
+    "start": 97.12,
+    "end": 97.26,
+    "id": "w201"
+  },
+  {
+    "text": "this",
+    "start": 97.26,
+    "end": 97.61,
+    "id": "w202"
+  },
+  {
+    "text": "year",
+    "start": 97.61,
+    "end": 97.84,
+    "id": "w203"
+  },
+  {
+    "text": "came",
+    "start": 97.84,
+    "end": 98.13,
+    "id": "w204"
+  },
+  {
+    "text": "in",
+    "start": 98.13,
+    "end": 98.27,
+    "id": "w205"
+  },
+  {
+    "text": "light",
+    "start": 98.27,
+    "end": 98.63,
+    "id": "w206"
+  },
+  {
+    "text": "because",
+    "start": 98.63,
+    "end": 99.07,
+    "id": "w207"
+  },
+  {
+    "text": "of",
+    "start": 99.21,
+    "end": 99.28,
+    "id": "w208"
+  },
+  {
+    "text": "a",
+    "start": 99.28,
+    "end": 99.35,
+    "id": "w209"
+  },
+  {
+    "text": "layoff,",
+    "start": 99.35,
+    "end": 99.89,
+    "id": "w210"
+  },
+  {
+    "text": "a",
+    "start": 99.95,
+    "end": 100,
+    "id": "w211"
+  },
+  {
+    "text": "sabbatical,",
+    "start": 100,
+    "end": 100.87,
+    "id": "w212"
+  },
+  {
+    "text": "or",
+    "start": 100.87,
+    "end": 100.94,
+    "id": "w213"
+  },
+  {
+    "text": "a",
+    "start": 100.94,
+    "end": 101.08,
+    "id": "w214"
+  },
+  {
+    "text": "business",
+    "start": 101.08,
+    "end": 101.66,
+    "id": "w215"
+  },
+  {
+    "text": "loss,",
+    "start": 101.66,
+    "end": 102.03,
+    "id": "w216"
+  },
+  {
+    "text": "your",
+    "start": 102.03,
+    "end": 102.44,
+    "id": "w217"
+  },
+  {
+    "text": "marginal",
+    "start": 102.44,
+    "end": 103.08,
+    "id": "w218"
+  },
+  {
+    "text": "rate",
+    "start": 103.4,
+    "end": 103.45,
+    "id": "w219"
+  },
+  {
+    "text": "may",
+    "start": 103.57,
+    "end": 103.73,
+    "id": "w220"
+  },
+  {
+    "text": "be",
+    "start": 103.73,
+    "end": 103.8,
+    "id": "w221"
+  },
+  {
+    "text": "lower",
+    "start": 104,
+    "end": 104.38,
+    "id": "w222"
+  },
+  {
+    "text": "than",
+    "start": 104.38,
+    "end": 104.75,
+    "id": "w223"
+  },
+  {
+    "text": "it",
+    "start": 104.75,
+    "end": 104.93,
+    "id": "w224"
+  },
+  {
+    "text": "will",
+    "start": 104.93,
+    "end": 105.3,
+    "id": "w225"
+  },
+  {
+    "text": "be",
+    "start": 105.3,
+    "end": 105.48,
+    "id": "w226"
+  },
+  {
+    "text": "in",
+    "start": 105.48,
+    "end": 105.66,
+    "id": "w227"
+  },
+  {
+    "text": "retirement.",
+    "start": 105.66,
+    "end": 106.95,
+    "id": "w228"
+  },
+  {
+    "text": "Converting",
+    "start": 107.29,
+    "end": 107.59,
+    "id": "w229"
+  },
+  {
+    "text": "traditional",
+    "start": 107.59,
+    "end": 108.3,
+    "id": "w230"
+  },
+  {
+    "text": "dollars",
+    "start": 108.3,
+    "end": 108.75,
+    "id": "w231"
+  },
+  {
+    "text": "now",
+    "start": 108.75,
+    "end": 108.91,
+    "id": "w232"
+  },
+  {
+    "text": "up",
+    "start": 109.05,
+    "end": 109.07,
+    "id": "w233"
+  },
+  {
+    "text": "to",
+    "start": 109.07,
+    "end": 109.2,
+    "id": "w234"
+  },
+  {
+    "text": "the",
+    "start": 109.2,
+    "end": 109.39,
+    "id": "w235"
+  },
+  {
+    "text": "top",
+    "start": 109.39,
+    "end": 109.57,
+    "id": "w236"
+  },
+  {
+    "text": "of",
+    "start": 109.64,
+    "end": 109.71,
+    "id": "w237"
+  },
+  {
+    "text": "your",
+    "start": 109.71,
+    "end": 109.97,
+    "id": "w238"
+  },
+  {
+    "text": "current",
+    "start": 109.97,
+    "end": 110.08,
+    "id": "w239"
+  },
+  {
+    "text": "bracket",
+    "start": 110.59,
+    "end": 110.86,
+    "id": "w240"
+  },
+  {
+    "text": "locks",
+    "start": 110.92,
+    "end": 111.19,
+    "id": "w241"
+  },
+  {
+    "text": "in",
+    "start": 111.19,
+    "end": 111.32,
+    "id": "w242"
+  },
+  {
+    "text": "that",
+    "start": 111.32,
+    "end": 111.6,
+    "id": "w243"
+  },
+  {
+    "text": "lower",
+    "start": 111.6,
+    "end": 112.13,
+    "id": "w244"
+  },
+  {
+    "text": "rate",
+    "start": 112.13,
+    "end": 112.37,
+    "id": "w245"
+  },
+  {
+    "text": "permanently.",
+    "start": 112.56,
+    "end": 113.8,
+    "id": "w246"
+  },
+  {
+    "text": "Do",
+    "start": 113.8,
+    "end": 114.29,
+    "id": "w247"
+  },
+  {
+    "text": "the",
+    "start": 114.29,
+    "end": 114.3,
+    "id": "w248"
+  },
+  {
+    "text": "math",
+    "start": 114.32,
+    "end": 114.71,
+    "id": "w249"
+  },
+  {
+    "text": "on",
+    "start": 114.72,
+    "end": 114.92,
+    "id": "w250"
+  },
+  {
+    "text": "the",
+    "start": 114.92,
+    "end": 115.22,
+    "id": "w251"
+  },
+  {
+    "text": "bracket",
+    "start": 115.22,
+    "end": 115.95,
+    "id": "w252"
+  },
+  {
+    "text": "edge,",
+    "start": 115.95,
+    "end": 116.56,
+    "id": "w253"
+  },
+  {
+    "text": "not",
+    "start": 116.56,
+    "end": 116.86,
+    "id": "w254"
+  },
+  {
+    "text": "on",
+    "start": 116.86,
+    "end": 116.95,
+    "id": "w255"
+  },
+  {
+    "text": "a",
+    "start": 117.08,
+    "end": 117.17,
+    "id": "w256"
+  },
+  {
+    "text": "round",
+    "start": 117.43,
+    "end": 117.68,
+    "id": "w257"
+  },
+  {
+    "text": "number.",
+    "start": 117.69,
+    "end": 118.68,
+    "id": "w258"
+  },
+  {
+    "text": "Group",
+    "start": 118.68,
+    "end": 119.17,
+    "id": "w259"
+  },
+  {
+    "text": "2.",
+    "start": 119.17,
+    "end": 119.68,
+    "id": "w260"
+  },
+  {
+    "text": "Health",
+    "start": 119.99,
+    "end": 120.03,
+    "id": "w261"
+  },
+  {
+    "text": "accounts.",
+    "start": 120.17,
+    "end": 120.68,
+    "id": "w262"
+  },
+  {
+    "text": "Two",
+    "start": 120.68,
+    "end": 121.17,
+    "id": "w263"
+  },
+  {
+    "text": "moves,",
+    "start": 121.17,
+    "end": 121.69,
+    "id": "w264"
+  },
+  {
+    "text": "and",
+    "start": 121.69,
+    "end": 121.99,
+    "id": "w265"
+  },
+  {
+    "text": "one",
+    "start": 121.99,
+    "end": 122.29,
+    "id": "w266"
+  },
+  {
+    "text": "of",
+    "start": 122.29,
+    "end": 122.49,
+    "id": "w267"
+  },
+  {
+    "text": "them",
+    "start": 122.49,
+    "end": 122.9,
+    "id": "w268"
+  },
+  {
+    "text": "expires",
+    "start": 122.9,
+    "end": 123.61,
+    "id": "w269"
+  },
+  {
+    "text": "in",
+    "start": 123.61,
+    "end": 123.77,
+    "id": "w270"
+  },
+  {
+    "text": "weeks.",
+    "start": 124.31,
+    "end": 124.68,
+    "id": "w271"
+  },
+  {
+    "text": "Move",
+    "start": 125.17,
+    "end": 125.2,
+    "id": "w272"
+  },
+  {
+    "text": "4.",
+    "start": 125.2,
+    "end": 126,
+    "id": "w273"
+  },
+  {
+    "text": "Fund",
+    "start": 126.31,
+    "end": 126.36,
+    "id": "w274"
+  },
+  {
+    "text": "the",
+    "start": 126.49,
+    "end": 126.63,
+    "id": "w275"
+  },
+  {
+    "text": "HSA",
+    "start": 126.63,
+    "end": 126.72,
+    "id": "w276"
+  },
+  {
+    "text": "if",
+    "start": 126.92,
+    "end": 127.08,
+    "id": "w277"
+  },
+  {
+    "text": "you",
+    "start": 127.08,
+    "end": 127.35,
+    "id": "w278"
+  },
+  {
+    "text": "are",
+    "start": 127.35,
+    "end": 127.62,
+    "id": "w279"
+  },
+  {
+    "text": "on",
+    "start": 127.62,
+    "end": 127.8,
+    "id": "w280"
+  },
+  {
+    "text": "a",
+    "start": 127.8,
+    "end": 127.89,
+    "id": "w281"
+  },
+  {
+    "text": "high",
+    "start": 127.89,
+    "end": 128.25,
+    "id": "w282"
+  },
+  {
+    "text": "deductible",
+    "start": 128.25,
+    "end": 129.09,
+    "id": "w283"
+  },
+  {
+    "text": "health",
+    "start": 129.63,
+    "end": 129.7,
+    "id": "w284"
+  },
+  {
+    "text": "plan.",
+    "start": 129.7,
+    "end": 130.37,
+    "id": "w285"
+  },
+  {
+    "text": "It",
+    "start": 130.38,
+    "end": 130.54,
+    "id": "w286"
+  },
+  {
+    "text": "is",
+    "start": 130.69,
+    "end": 130.7,
+    "id": "w287"
+  },
+  {
+    "text": "the",
+    "start": 130.87,
+    "end": 130.95,
+    "id": "w288"
+  },
+  {
+    "text": "only",
+    "start": 130.95,
+    "end": 131.1,
+    "id": "w289"
+  },
+  {
+    "text": "account",
+    "start": 131.3,
+    "end": 131.86,
+    "id": "w290"
+  },
+  {
+    "text": "that",
+    "start": 131.86,
+    "end": 132.19,
+    "id": "w291"
+  },
+  {
+    "text": "is",
+    "start": 132.19,
+    "end": 132.33,
+    "id": "w292"
+  },
+  {
+    "text": "tax-deductible",
+    "start": 132.47,
+    "end": 133.47,
+    "id": "w293"
+  },
+  {
+    "text": "going",
+    "start": 133.49,
+    "end": 133.54,
+    "id": "w294"
+  },
+  {
+    "text": "in,",
+    "start": 134.01,
+    "end": 134.23,
+    "id": "w295"
+  },
+  {
+    "text": "tax-free",
+    "start": 134.34,
+    "end": 134.9,
+    "id": "w296"
+  },
+  {
+    "text": "while",
+    "start": 134.9,
+    "end": 135.28,
+    "id": "w297"
+  },
+  {
+    "text": "it",
+    "start": 135.28,
+    "end": 135.7,
+    "id": "w298"
+  },
+  {
+    "text": "grows,",
+    "start": 135.7,
+    "end": 136.04,
+    "id": "w299"
+  },
+  {
+    "text": "and",
+    "start": 136.04,
+    "end": 136.29,
+    "id": "w300"
+  },
+  {
+    "text": "tax-free",
+    "start": 136.29,
+    "end": 136.78,
+    "id": "w301"
+  },
+  {
+    "text": "coming",
+    "start": 137.45,
+    "end": 137.5,
+    "id": "w302"
+  },
+  {
+    "text": "out",
+    "start": 137.5,
+    "end": 137.69,
+    "id": "w303"
+  },
+  {
+    "text": "for",
+    "start": 137.88,
+    "end": 138.04,
+    "id": "w304"
+  },
+  {
+    "text": "medical",
+    "start": 138.04,
+    "end": 138.67,
+    "id": "w305"
+  },
+  {
+    "text": "costs",
+    "start": 138.67,
+    "end": 139.12,
+    "id": "w306"
+  },
+  {
+    "text": "with",
+    "start": 139.12,
+    "end": 139.48,
+    "id": "w307"
+  },
+  {
+    "text": "no",
+    "start": 139.48,
+    "end": 139.64,
+    "id": "w308"
+  },
+  {
+    "text": "required",
+    "start": 139.65,
+    "end": 140.05,
+    "id": "w309"
+  },
+  {
+    "text": "distributions.",
+    "start": 140.59,
+    "end": 141.86,
+    "id": "w310"
+  },
+  {
+    "text": "The",
+    "start": 141.86,
+    "end": 142.37,
+    "id": "w311"
+  },
+  {
+    "text": "2026",
+    "start": 142.37,
+    "end": 143.32,
+    "id": "w312"
+  },
+  {
+    "text": "family",
+    "start": 143.33,
+    "end": 143.83,
+    "id": "w313"
+  },
+  {
+    "text": "limit",
+    "start": 143.96,
+    "end": 144.39,
+    "id": "w314"
+  },
+  {
+    "text": "is",
+    "start": 144.39,
+    "end": 144.56,
+    "id": "w315"
+  },
+  {
+    "text": "$8,750,",
+    "start": 144.58,
+    "end": 146.21,
+    "id": "w316"
+  },
+  {
+    "text": "$4,400",
+    "start": 146.21,
+    "end": 147.65,
+    "id": "w317"
+  },
+  {
+    "text": "for",
+    "start": 147.65,
+    "end": 147.94,
+    "id": "w318"
+  },
+  {
+    "text": "self-only",
+    "start": 147.94,
+    "end": 148.8,
+    "id": "w319"
+  },
+  {
+    "text": "coverage,",
+    "start": 148.8,
+    "end": 149.77,
+    "id": "w320"
+  },
+  {
+    "text": "plus",
+    "start": 149.77,
+    "end": 150.16,
+    "id": "w321"
+  },
+  {
+    "text": "$1,000",
+    "start": 150.25,
+    "end": 151.6,
+    "id": "w322"
+  },
+  {
+    "text": "if",
+    "start": 151.6,
+    "end": 151.79,
+    "id": "w323"
+  },
+  {
+    "text": "you",
+    "start": 151.79,
+    "end": 152.08,
+    "id": "w324"
+  },
+  {
+    "text": "are",
+    "start": 152.08,
+    "end": 152.52,
+    "id": "w325"
+  },
+  {
+    "text": "55",
+    "start": 153.01,
+    "end": 153.13,
+    "id": "w326"
+  },
+  {
+    "text": "or",
+    "start": 153.13,
+    "end": 153.24,
+    "id": "w327"
+  },
+  {
+    "text": "older,",
+    "start": 153.44,
+    "end": 154.04,
+    "id": "w328"
+  },
+  {
+    "text": "and",
+    "start": 154.04,
+    "end": 154.34,
+    "id": "w329"
+  },
+  {
+    "text": "you",
+    "start": 154.34,
+    "end": 154.64,
+    "id": "w330"
+  },
+  {
+    "text": "can",
+    "start": 154.64,
+    "end": 154.94,
+    "id": "w331"
+  },
+  {
+    "text": "invest",
+    "start": 154.94,
+    "end": 155.54,
+    "id": "w332"
+  },
+  {
+    "text": "the",
+    "start": 155.54,
+    "end": 155.63,
+    "id": "w333"
+  },
+  {
+    "text": "balance",
+    "start": 156.15,
+    "end": 156.56,
+    "id": "w334"
+  },
+  {
+    "text": "instead",
+    "start": 156.56,
+    "end": 157.15,
+    "id": "w335"
+  },
+  {
+    "text": "of",
+    "start": 157.26,
+    "end": 157.43,
+    "id": "w336"
+  },
+  {
+    "text": "leaving",
+    "start": 157.84,
+    "end": 158.18,
+    "id": "w337"
+  },
+  {
+    "text": "it",
+    "start": 158.18,
+    "end": 158.37,
+    "id": "w338"
+  },
+  {
+    "text": "in",
+    "start": 158.42,
+    "end": 158.58,
+    "id": "w339"
+  },
+  {
+    "text": "cash.",
+    "start": 158.58,
+    "end": 159.36,
+    "id": "w340"
+  },
+  {
+    "text": "Move",
+    "start": 159.85,
+    "end": 159.92,
+    "id": "w341"
+  },
+  {
+    "text": "5.",
+    "start": 159.92,
+    "end": 160.75,
+    "id": "w342"
+  },
+  {
+    "text": "Spend",
+    "start": 160.75,
+    "end": 161.25,
+    "id": "w343"
+  },
+  {
+    "text": "down",
+    "start": 161.25,
+    "end": 161.5,
+    "id": "w344"
+  },
+  {
+    "text": "the",
+    "start": 161.68,
+    "end": 161.77,
+    "id": "w345"
+  },
+  {
+    "text": "health",
+    "start": 161.77,
+    "end": 162.27,
+    "id": "w346"
+  },
+  {
+    "text": "FSA.",
+    "start": 162.27,
+    "end": 162.71,
+    "id": "w347"
+  },
+  {
+    "text": "The",
+    "start": 162.71,
+    "end": 163.29,
+    "id": "w348"
+  },
+  {
+    "text": "2026",
+    "start": 163.29,
+    "end": 164.12,
+    "id": "w349"
+  },
+  {
+    "text": "limit",
+    "start": 164.12,
+    "end": 164.56,
+    "id": "w350"
+  },
+  {
+    "text": "is",
+    "start": 164.56,
+    "end": 164.73,
+    "id": "w351"
+  },
+  {
+    "text": "$3,400,",
+    "start": 164.73,
+    "end": 166.18,
+    "id": "w352"
+  },
+  {
+    "text": "and",
+    "start": 166.43,
+    "end": 166.46,
+    "id": "w353"
+  },
+  {
+    "text": "most",
+    "start": 166.46,
+    "end": 166.81,
+    "id": "w354"
+  },
+  {
+    "text": "plans",
+    "start": 166.81,
+    "end": 167.17,
+    "id": "w355"
+  },
+  {
+    "text": "let",
+    "start": 167.26,
+    "end": 167.44,
+    "id": "w356"
+  },
+  {
+    "text": "you",
+    "start": 167.5,
+    "end": 167.71,
+    "id": "w357"
+  },
+  {
+    "text": "carry",
+    "start": 168.12,
+    "end": 168.21,
+    "id": "w358"
+  },
+  {
+    "text": "over",
+    "start": 168.21,
+    "end": 168.56,
+    "id": "w359"
+  },
+  {
+    "text": "up",
+    "start": 168.56,
+    "end": 168.73,
+    "id": "w360"
+  },
+  {
+    "text": "to",
+    "start": 168.73,
+    "end": 168.9,
+    "id": "w361"
+  },
+  {
+    "text": "680.",
+    "start": 168.9,
+    "end": 170.08,
+    "id": "w362"
+  },
+  {
+    "text": "Everything",
+    "start": 170.57,
+    "end": 170.71,
+    "id": "w363"
+  },
+  {
+    "text": "above",
+    "start": 170.71,
+    "end": 171.02,
+    "id": "w364"
+  },
+  {
+    "text": "that",
+    "start": 171.02,
+    "end": 171.27,
+    "id": "w365"
+  },
+  {
+    "text": "is",
+    "start": 171.27,
+    "end": 171.39,
+    "id": "w366"
+  },
+  {
+    "text": "use",
+    "start": 171.39,
+    "end": 171.58,
+    "id": "w367"
+  },
+  {
+    "text": "it",
+    "start": 171.58,
+    "end": 171.7,
+    "id": "w368"
+  },
+  {
+    "text": "or",
+    "start": 171.7,
+    "end": 171.8,
+    "id": "w369"
+  },
+  {
+    "text": "lose",
+    "start": 171.82,
+    "end": 172.03,
+    "id": "w370"
+  },
+  {
+    "text": "it.",
+    "start": 172.17,
+    "end": 172.43,
+    "id": "w371"
+  },
+  {
+    "text": "Book",
+    "start": 172.43,
+    "end": 172.68,
+    "id": "w372"
+  },
+  {
+    "text": "the",
+    "start": 172.68,
+    "end": 172.93,
+    "id": "w373"
+  },
+  {
+    "text": "dental",
+    "start": 172.93,
+    "end": 173.17,
+    "id": "w374"
+  },
+  {
+    "text": "work,",
+    "start": 173.36,
+    "end": 173.67,
+    "id": "w375"
+  },
+  {
+    "text": "the",
+    "start": 173.67,
+    "end": 173.86,
+    "id": "w376"
+  },
+  {
+    "text": "glasses,",
+    "start": 173.86,
+    "end": 174.39,
+    "id": "w377"
+  },
+  {
+    "text": "the",
+    "start": 174.53,
+    "end": 174.63,
+    "id": "w378"
+  },
+  {
+    "text": "prescriptions,",
+    "start": 174.63,
+    "end": 175.53,
+    "id": "w379"
+  },
+  {
+    "text": "and",
+    "start": 175.53,
+    "end": 175.61,
+    "id": "w380"
+  },
+  {
+    "text": "check",
+    "start": 176.07,
+    "end": 176.11,
+    "id": "w381"
+  },
+  {
+    "text": "whether",
+    "start": 176.11,
+    "end": 176.56,
+    "id": "w382"
+  },
+  {
+    "text": "your",
+    "start": 176.56,
+    "end": 176.81,
+    "id": "w383"
+  },
+  {
+    "text": "plan",
+    "start": 176.81,
+    "end": 177.07,
+    "id": "w384"
+  },
+  {
+    "text": "has",
+    "start": 177.07,
+    "end": 177.22,
+    "id": "w385"
+  },
+  {
+    "text": "a",
+    "start": 177.26,
+    "end": 177.33,
+    "id": "w386"
+  },
+  {
+    "text": "grace",
+    "start": 177.33,
+    "end": 177.36,
+    "id": "w387"
+  },
+  {
+    "text": "period,",
+    "start": 177.76,
+    "end": 178.24,
+    "id": "w388"
+  },
+  {
+    "text": "because",
+    "start": 178.73,
+    "end": 178.77,
+    "id": "w389"
+  },
+  {
+    "text": "a",
+    "start": 178.77,
+    "end": 178.84,
+    "id": "w390"
+  },
+  {
+    "text": "grace",
+    "start": 178.84,
+    "end": 179.22,
+    "id": "w391"
+  },
+  {
+    "text": "period",
+    "start": 179.22,
+    "end": 179.66,
+    "id": "w392"
+  },
+  {
+    "text": "and",
+    "start": 179.66,
+    "end": 179.89,
+    "id": "w393"
+  },
+  {
+    "text": "a",
+    "start": 179.89,
+    "end": 179.96,
+    "id": "w394"
+  },
+  {
+    "text": "carryover",
+    "start": 179.96,
+    "end": 180.64,
+    "id": "w395"
+  },
+  {
+    "text": "are",
+    "start": 180.64,
+    "end": 180.85,
+    "id": "w396"
+  },
+  {
+    "text": "not",
+    "start": 180.92,
+    "end": 181.08,
+    "id": "w397"
+  },
+  {
+    "text": "the",
+    "start": 181.08,
+    "end": 181.28,
+    "id": "w398"
+  },
+  {
+    "text": "same",
+    "start": 181.28,
+    "end": 181.39,
+    "id": "w399"
+  },
+  {
+    "text": "thing.",
+    "start": 181.87,
+    "end": 182.28,
+    "id": "w400"
+  },
+  {
+    "text": "Dependent",
+    "start": 182.77,
+    "end": 183.25,
+    "id": "w401"
+  },
+  {
+    "text": "care",
+    "start": 183.25,
+    "end": 183.67,
+    "id": "w402"
+  },
+  {
+    "text": "FSA",
+    "start": 183.68,
+    "end": 184,
+    "id": "w403"
+  },
+  {
+    "text": "money",
+    "start": 184,
+    "end": 184.54,
+    "id": "w404"
+  },
+  {
+    "text": "expires,",
+    "start": 184.54,
+    "end": 185.37,
+    "id": "w405"
+  },
+  {
+    "text": "too,",
+    "start": 185.83,
+    "end": 186.04,
+    "id": "w406"
+  },
+  {
+    "text": "and",
+    "start": 186.04,
+    "end": 186.36,
+    "id": "w407"
+  },
+  {
+    "text": "that",
+    "start": 186.36,
+    "end": 186.79,
+    "id": "w408"
+  },
+  {
+    "text": "limit",
+    "start": 186.79,
+    "end": 187.18,
+    "id": "w409"
+  },
+  {
+    "text": "is",
+    "start": 187.18,
+    "end": 187.6,
+    "id": "w410"
+  },
+  {
+    "text": "$7,500.",
+    "start": 187.6,
+    "end": 189.56,
+    "id": "w411"
+  },
+  {
+    "text": "Group",
+    "start": 189.56,
+    "end": 190.05,
+    "id": "w412"
+  },
+  {
+    "text": "3.",
+    "start": 190.05,
+    "end": 190.56,
+    "id": "w413"
+  },
+  {
+    "text": "Losses",
+    "start": 191.01,
+    "end": 191.23,
+    "id": "w414"
+  },
+  {
+    "text": "and",
+    "start": 191.23,
+    "end": 191.56,
+    "id": "w415"
+  },
+  {
+    "text": "gains.",
+    "start": 191.56,
+    "end": 192.48,
+    "id": "w416"
+  },
+  {
+    "text": "This",
+    "start": 192.8,
+    "end": 192.85,
+    "id": "w417"
+  },
+  {
+    "text": "is",
+    "start": 192.97,
+    "end": 193.03,
+    "id": "w418"
+  },
+  {
+    "text": "where",
+    "start": 193.03,
+    "end": 193.49,
+    "id": "w419"
+  },
+  {
+    "text": "the",
+    "start": 193.49,
+    "end": 193.77,
+    "id": "w420"
+  },
+  {
+    "text": "tax",
+    "start": 193.77,
+    "end": 194.05,
+    "id": "w421"
+  },
+  {
+    "text": "code",
+    "start": 194.05,
+    "end": 194.42,
+    "id": "w422"
+  },
+  {
+    "text": "pays",
+    "start": 194.42,
+    "end": 194.77,
+    "id": "w423"
+  },
+  {
+    "text": "you",
+    "start": 194.83,
+    "end": 195.07,
+    "id": "w424"
+  },
+  {
+    "text": "for",
+    "start": 195.07,
+    "end": 195.35,
+    "id": "w425"
+  },
+  {
+    "text": "being",
+    "start": 195.35,
+    "end": 195.57,
+    "id": "w426"
+  },
+  {
+    "text": "organized.",
+    "start": 196.11,
+    "end": 196.96,
+    "id": "w427"
+  },
+  {
+    "text": "Move",
+    "start": 196.96,
+    "end": 197.45,
+    "id": "w428"
+  },
+  {
+    "text": "6.",
+    "start": 197.45,
+    "end": 198,
+    "id": "w429"
+  },
+  {
+    "text": "Harvest",
+    "start": 198.49,
+    "end": 198.62,
+    "id": "w430"
+  },
+  {
+    "text": "your",
+    "start": 198.62,
+    "end": 198.98,
+    "id": "w431"
+  },
+  {
+    "text": "losers.",
+    "start": 198.98,
+    "end": 199.8,
+    "id": "w432"
+  },
+  {
+    "text": "Sell",
+    "start": 199.8,
+    "end": 200.29,
+    "id": "w433"
+  },
+  {
+    "text": "investments",
+    "start": 200.29,
+    "end": 200.78,
+    "id": "w434"
+  },
+  {
+    "text": "sitting",
+    "start": 200.78,
+    "end": 201.23,
+    "id": "w435"
+  },
+  {
+    "text": "below",
+    "start": 201.23,
+    "end": 201.57,
+    "id": "w436"
+  },
+  {
+    "text": "your",
+    "start": 201.57,
+    "end": 201.75,
+    "id": "w437"
+  },
+  {
+    "text": "cost",
+    "start": 201.87,
+    "end": 202.09,
+    "id": "w438"
+  },
+  {
+    "text": "basis,",
+    "start": 202.09,
+    "end": 202.55,
+    "id": "w439"
+  },
+  {
+    "text": "and",
+    "start": 202.55,
+    "end": 202.74,
+    "id": "w440"
+  },
+  {
+    "text": "those",
+    "start": 202.74,
+    "end": 202.89,
+    "id": "w441"
+  },
+  {
+    "text": "losses",
+    "start": 203.43,
+    "end": 203.46,
+    "id": "w442"
+  },
+  {
+    "text": "first",
+    "start": 203.46,
+    "end": 203.79,
+    "id": "w443"
+  },
+  {
+    "text": "offset",
+    "start": 203.79,
+    "end": 204.17,
+    "id": "w444"
+  },
+  {
+    "text": "capital",
+    "start": 204.17,
+    "end": 204.64,
+    "id": "w445"
+  },
+  {
+    "text": "gains",
+    "start": 204.64,
+    "end": 204.71,
+    "id": "w446"
+  },
+  {
+    "text": "dollar",
+    "start": 205.53,
+    "end": 205.61,
+    "id": "w447"
+  },
+  {
+    "text": "for",
+    "start": 205.61,
+    "end": 205.76,
+    "id": "w448"
+  },
+  {
+    "text": "dollar.",
+    "start": 205.96,
+    "end": 206.76,
+    "id": "w449"
+  },
+  {
+    "text": "Anything",
+    "start": 207.25,
+    "end": 207.35,
+    "id": "w450"
+  },
+  {
+    "text": "left",
+    "start": 207.35,
+    "end": 207.48,
+    "id": "w451"
+  },
+  {
+    "text": "over",
+    "start": 207.68,
+    "end": 207.93,
+    "id": "w452"
+  },
+  {
+    "text": "offsets",
+    "start": 207.93,
+    "end": 208.44,
+    "id": "w453"
+  },
+  {
+    "text": "up",
+    "start": 208.44,
+    "end": 208.58,
+    "id": "w454"
+  },
+  {
+    "text": "to",
+    "start": 208.58,
+    "end": 208.71,
+    "id": "w455"
+  },
+  {
+    "text": "$3,000",
+    "start": 208.79,
+    "end": 209.8,
+    "id": "w456"
+  },
+  {
+    "text": "of",
+    "start": 209.8,
+    "end": 209.85,
+    "id": "w457"
+  },
+  {
+    "text": "ordinary",
+    "start": 210.39,
+    "end": 210.54,
+    "id": "w458"
+  },
+  {
+    "text": "income,",
+    "start": 210.54,
+    "end": 211.12,
+    "id": "w459"
+  },
+  {
+    "text": "$1,500",
+    "start": 211.12,
+    "end": 212.21,
+    "id": "w460"
+  },
+  {
+    "text": "if",
+    "start": 212.21,
+    "end": 212.28,
+    "id": "w461"
+  },
+  {
+    "text": "you",
+    "start": 212.4,
+    "end": 212.57,
+    "id": "w462"
+  },
+  {
+    "text": "are",
+    "start": 212.57,
+    "end": 212.78,
+    "id": "w463"
+  },
+  {
+    "text": "married",
+    "start": 212.78,
+    "end": 213.15,
+    "id": "w464"
+  },
+  {
+    "text": "filing",
+    "start": 213.15,
+    "end": 213.96,
+    "id": "w465"
+  },
+  {
+    "text": "separately,",
+    "start": 213.96,
+    "end": 214.85,
+    "id": "w466"
+  },
+  {
+    "text": "and",
+    "start": 214.85,
+    "end": 215.08,
+    "id": "w467"
+  },
+  {
+    "text": "the",
+    "start": 215.08,
+    "end": 215.31,
+    "id": "w468"
+  },
+  {
+    "text": "remainder",
+    "start": 215.31,
+    "end": 216.02,
+    "id": "w469"
+  },
+  {
+    "text": "carries",
+    "start": 216.02,
+    "end": 216.53,
+    "id": "w470"
+  },
+  {
+    "text": "forward",
+    "start": 217.07,
+    "end": 217.12,
+    "id": "w471"
+  },
+  {
+    "text": "indefinitely.",
+    "start": 217.12,
+    "end": 218.34,
+    "id": "w472"
+  },
+  {
+    "text": "In",
+    "start": 218.34,
+    "end": 218.595,
+    "id": "w473"
+  },
+  {
+    "text": "a",
+    "start": 218.595,
+    "end": 218.85,
+    "id": "w474"
+  },
+  {
+    "text": "32%",
+    "start": 218.85,
+    "end": 219.4,
+    "id": "w475"
+  },
+  {
+    "text": "bracket,",
+    "start": 219.4,
+    "end": 220.31,
+    "id": "w476"
+  },
+  {
+    "text": "3,000",
+    "start": 220.44,
+    "end": 221.45,
+    "id": "w477"
+  },
+  {
+    "text": "of",
+    "start": 221.99,
+    "end": 222.03,
+    "id": "w478"
+  },
+  {
+    "text": "losses",
+    "start": 222.03,
+    "end": 222.66,
+    "id": "w479"
+  },
+  {
+    "text": "is",
+    "start": 222.66,
+    "end": 222.87,
+    "id": "w480"
+  },
+  {
+    "text": "roughly",
+    "start": 222.87,
+    "end": 223.26,
+    "id": "w481"
+  },
+  {
+    "text": "$960",
+    "start": 223.68,
+    "end": 224.66,
+    "id": "w482"
+  },
+  {
+    "text": "of",
+    "start": 224.66,
+    "end": 224.76,
+    "id": "w483"
+  },
+  {
+    "text": "tax",
+    "start": 224.76,
+    "end": 225.24,
+    "id": "w484"
+  },
+  {
+    "text": "you",
+    "start": 225.24,
+    "end": 225.49,
+    "id": "w485"
+  },
+  {
+    "text": "do",
+    "start": 225.49,
+    "end": 225.7,
+    "id": "w486"
+  },
+  {
+    "text": "not",
+    "start": 225.7,
+    "end": 226,
+    "id": "w487"
+  },
+  {
+    "text": "pay",
+    "start": 226,
+    "end": 226.27,
+    "id": "w488"
+  },
+  {
+    "text": "this",
+    "start": 226.73,
+    "end": 226.74,
+    "id": "w489"
+  },
+  {
+    "text": "year.",
+    "start": 226.75,
+    "end": 227.51,
+    "id": "w490"
+  },
+  {
+    "text": "Move",
+    "start": 228.09,
+    "end": 228.64,
+    "id": "w491"
+  },
+  {
+    "text": "7.",
+    "start": 228.64,
+    "end": 230.2,
+    "id": "w492"
+  },
+  {
+    "text": "Respect",
+    "start": 230.2,
+    "end": 230.445,
+    "id": "w493"
+  },
+  {
+    "text": "the",
+    "start": 230.445,
+    "end": 230.69,
+    "id": "w494"
+  },
+  {
+    "text": "wash",
+    "start": 230.69,
+    "end": 230.75,
+    "id": "w495"
+  },
+  {
+    "text": "sale",
+    "start": 230.75,
+    "end": 230.91,
+    "id": "w496"
+  },
+  {
+    "text": "rule.",
+    "start": 230.91,
+    "end": 231.2,
+    "id": "w497"
+  },
+  {
+    "text": "If",
+    "start": 231.2,
+    "end": 231.34,
+    "id": "w498"
+  },
+  {
+    "text": "you",
+    "start": 231.51,
+    "end": 231.55,
+    "id": "w499"
+  },
+  {
+    "text": "buy",
+    "start": 231.69,
+    "end": 231.76,
+    "id": "w500"
+  },
+  {
+    "text": "the",
+    "start": 231.76,
+    "end": 231.93,
+    "id": "w501"
+  },
+  {
+    "text": "same",
+    "start": 232.12,
+    "end": 232.25,
+    "id": "w502"
+  },
+  {
+    "text": "security",
+    "start": 232.25,
+    "end": 232.82,
+    "id": "w503"
+  },
+  {
+    "text": "or",
+    "start": 232.82,
+    "end": 232.96,
+    "id": "w504"
+  },
+  {
+    "text": "something",
+    "start": 232.96,
+    "end": 233.61,
+    "id": "w505"
+  },
+  {
+    "text": "substantially",
+    "start": 233.61,
+    "end": 234.29,
+    "id": "w506"
+  },
+  {
+    "text": "identical",
+    "start": 234.83,
+    "end": 235.2,
+    "id": "w507"
+  },
+  {
+    "text": "30",
+    "start": 235.2,
+    "end": 235.57,
+    "id": "w508"
+  },
+  {
+    "text": "days",
+    "start": 235.66,
+    "end": 235.84,
+    "id": "w509"
+  },
+  {
+    "text": "before",
+    "start": 235.89,
+    "end": 236.11,
+    "id": "w510"
+  },
+  {
+    "text": "or",
+    "start": 236.52,
+    "end": 236.56,
+    "id": "w511"
+  },
+  {
+    "text": "after",
+    "start": 236.56,
+    "end": 237.05,
+    "id": "w512"
+  },
+  {
+    "text": "the",
+    "start": 237.05,
+    "end": 237.26,
+    "id": "w513"
+  },
+  {
+    "text": "sale,",
+    "start": 237.26,
+    "end": 237.78,
+    "id": "w514"
+  },
+  {
+    "text": "the",
+    "start": 237.78,
+    "end": 238.04,
+    "id": "w515"
+  },
+  {
+    "text": "loss",
+    "start": 238.04,
+    "end": 238.39,
+    "id": "w516"
+  },
+  {
+    "text": "is",
+    "start": 238.39,
+    "end": 238.51,
+    "id": "w517"
+  },
+  {
+    "text": "disallowed",
+    "start": 238.64,
+    "end": 239.45,
+    "id": "w518"
+  },
+  {
+    "text": "and",
+    "start": 239.45,
+    "end": 239.65,
+    "id": "w519"
+  },
+  {
+    "text": "added",
+    "start": 239.65,
+    "end": 240.19,
+    "id": "w520"
+  },
+  {
+    "text": "to",
+    "start": 240.19,
+    "end": 240.33,
+    "id": "w521"
+  },
+  {
+    "text": "the",
+    "start": 240.33,
+    "end": 240.59,
+    "id": "w522"
+  },
+  {
+    "text": "new",
+    "start": 240.59,
+    "end": 240.85,
+    "id": "w523"
+  },
+  {
+    "text": "cost",
+    "start": 240.85,
+    "end": 241.19,
+    "id": "w524"
+  },
+  {
+    "text": "basis.",
+    "start": 241.19,
+    "end": 242.04,
+    "id": "w525"
+  },
+  {
+    "text": "You",
+    "start": 242.04,
+    "end": 242.36,
+    "id": "w526"
+  },
+  {
+    "text": "do",
+    "start": 242.36,
+    "end": 242.41,
+    "id": "w527"
+  },
+  {
+    "text": "not",
+    "start": 242.53,
+    "end": 242.63,
+    "id": "w528"
+  },
+  {
+    "text": "lose",
+    "start": 242.63,
+    "end": 242.76,
+    "id": "w529"
+  },
+  {
+    "text": "it,",
+    "start": 242.96,
+    "end": 243.22,
+    "id": "w530"
+  },
+  {
+    "text": "you",
+    "start": 243.22,
+    "end": 243.45,
+    "id": "w531"
+  },
+  {
+    "text": "defer",
+    "start": 243.45,
+    "end": 243.83,
+    "id": "w532"
+  },
+  {
+    "text": "it,",
+    "start": 243.83,
+    "end": 243.99,
+    "id": "w533"
+  },
+  {
+    "text": "but",
+    "start": 244.13,
+    "end": 244.33,
+    "id": "w534"
+  },
+  {
+    "text": "your",
+    "start": 244.39,
+    "end": 244.65,
+    "id": "w535"
+  },
+  {
+    "text": "December",
+    "start": 244.65,
+    "end": 245.13,
+    "id": "w536"
+  },
+  {
+    "text": "harvest",
+    "start": 245.67,
+    "end": 245.78,
+    "id": "w537"
+  },
+  {
+    "text": "does",
+    "start": 245.78,
+    "end": 246.08,
+    "id": "w538"
+  },
+  {
+    "text": "nothing.",
+    "start": 246.08,
+    "end": 246.92,
+    "id": "w539"
+  },
+  {
+    "text": "Park",
+    "start": 246.92,
+    "end": 247.41,
+    "id": "w540"
+  },
+  {
+    "text": "the",
+    "start": 247.41,
+    "end": 247.66,
+    "id": "w541"
+  },
+  {
+    "text": "money",
+    "start": 247.84,
+    "end": 248.21,
+    "id": "w542"
+  },
+  {
+    "text": "in",
+    "start": 248.21,
+    "end": 248.42,
+    "id": "w543"
+  },
+  {
+    "text": "a",
+    "start": 248.42,
+    "end": 248.52,
+    "id": "w544"
+  },
+  {
+    "text": "similar",
+    "start": 248.52,
+    "end": 249.27,
+    "id": "w545"
+  },
+  {
+    "text": "but",
+    "start": 249.28,
+    "end": 249.53,
+    "id": "w546"
+  },
+  {
+    "text": "not",
+    "start": 249.6,
+    "end": 249.92,
+    "id": "w547"
+  },
+  {
+    "text": "identical",
+    "start": 249.92,
+    "end": 250.9,
+    "id": "w548"
+  },
+  {
+    "text": "fund,",
+    "start": 250.9,
+    "end": 251.54,
+    "id": "w549"
+  },
+  {
+    "text": "or",
+    "start": 251.54,
+    "end": 251.59,
+    "id": "w550"
+  },
+  {
+    "text": "wait",
+    "start": 251.74,
+    "end": 251.83,
+    "id": "w551"
+  },
+  {
+    "text": "31",
+    "start": 252.24,
+    "end": 252.83,
+    "id": "w552"
+  },
+  {
+    "text": "days.",
+    "start": 252.83,
+    "end": 253.32,
+    "id": "w553"
+  },
+  {
+    "text": "Move",
+    "start": 253.32,
+    "end": 254.17,
+    "id": "w554"
+  },
+  {
+    "text": "8.",
+    "start": 254.17,
+    "end": 254.68,
+    "id": "w555"
+  },
+  {
+    "text": "Use",
+    "start": 254.68,
+    "end": 254.98,
+    "id": "w556"
+  },
+  {
+    "text": "the",
+    "start": 254.98,
+    "end": 255.28,
+    "id": "w557"
+  },
+  {
+    "text": "0%",
+    "start": 255.28,
+    "end": 255.63,
+    "id": "w558"
+  },
+  {
+    "text": "capital",
+    "start": 255.75,
+    "end": 256.39,
+    "id": "w559"
+  },
+  {
+    "text": "gains",
+    "start": 256.39,
+    "end": 256.77,
+    "id": "w560"
+  },
+  {
+    "text": "bracket.",
+    "start": 257.31,
+    "end": 257.96,
+    "id": "w561"
+  },
+  {
+    "text": "If",
+    "start": 257.96,
+    "end": 258.13,
+    "id": "w562"
+  },
+  {
+    "text": "your",
+    "start": 258.45,
+    "end": 258.46,
+    "id": "w563"
+  },
+  {
+    "text": "taxable",
+    "start": 258.48,
+    "end": 259.07,
+    "id": "w564"
+  },
+  {
+    "text": "income",
+    "start": 259.07,
+    "end": 259.58,
+    "id": "w565"
+  },
+  {
+    "text": "lands",
+    "start": 259.58,
+    "end": 259.91,
+    "id": "w566"
+  },
+  {
+    "text": "low",
+    "start": 260.03,
+    "end": 260.25,
+    "id": "w567"
+  },
+  {
+    "text": "enough,",
+    "start": 260.31,
+    "end": 260.95,
+    "id": "w568"
+  },
+  {
+    "text": "long-term",
+    "start": 260.95,
+    "end": 261.71,
+    "id": "w569"
+  },
+  {
+    "text": "gains",
+    "start": 261.71,
+    "end": 262.14,
+    "id": "w570"
+  },
+  {
+    "text": "are",
+    "start": 262.14,
+    "end": 262.33,
+    "id": "w571"
+  },
+  {
+    "text": "taxed",
+    "start": 262.42,
+    "end": 262.83,
+    "id": "w572"
+  },
+  {
+    "text": "at",
+    "start": 262.83,
+    "end": 262.87,
+    "id": "w573"
+  },
+  {
+    "text": "zero.",
+    "start": 263.28,
+    "end": 263.67,
+    "id": "w574"
+  },
+  {
+    "text": "A",
+    "start": 263.68,
+    "end": 263.76,
+    "id": "w575"
+  },
+  {
+    "text": "gap",
+    "start": 263.99,
+    "end": 264,
+    "id": "w576"
+  },
+  {
+    "text": "year,",
+    "start": 264.17,
+    "end": 264.4,
+    "id": "w577"
+  },
+  {
+    "text": "a",
+    "start": 264.4,
+    "end": 264.6,
+    "id": "w578"
+  },
+  {
+    "text": "first",
+    "start": 264.6,
+    "end": 264.98,
+    "id": "w579"
+  },
+  {
+    "text": "year",
+    "start": 264.98,
+    "end": 265.31,
+    "id": "w580"
+  },
+  {
+    "text": "of",
+    "start": 265.31,
+    "end": 265.47,
+    "id": "w581"
+  },
+  {
+    "text": "retirement,",
+    "start": 265.47,
+    "end": 266.45,
+    "id": "w582"
+  },
+  {
+    "text": "or",
+    "start": 266.45,
+    "end": 266.61,
+    "id": "w583"
+  },
+  {
+    "text": "a",
+    "start": 266.61,
+    "end": 266.69,
+    "id": "w584"
+  },
+  {
+    "text": "year",
+    "start": 266.69,
+    "end": 266.77,
+    "id": "w585"
+  },
+  {
+    "text": "with",
+    "start": 267.31,
+    "end": 267.35,
+    "id": "w586"
+  },
+  {
+    "text": "large",
+    "start": 267.35,
+    "end": 267.76,
+    "id": "w587"
+  },
+  {
+    "text": "deductions",
+    "start": 267.76,
+    "end": 268.57,
+    "id": "w588"
+  },
+  {
+    "text": "can",
+    "start": 268.57,
+    "end": 268.6,
+    "id": "w589"
+  },
+  {
+    "text": "be",
+    "start": 268.6,
+    "end": 269,
+    "id": "w590"
+  },
+  {
+    "text": "the",
+    "start": 269,
+    "end": 269.2,
+    "id": "w591"
+  },
+  {
+    "text": "cheapest",
+    "start": 269.32,
+    "end": 269.95,
+    "id": "w592"
+  },
+  {
+    "text": "moment",
+    "start": 269.95,
+    "end": 270.45,
+    "id": "w593"
+  },
+  {
+    "text": "you",
+    "start": 270.45,
+    "end": 270.65,
+    "id": "w594"
+  },
+  {
+    "text": "will",
+    "start": 270.65,
+    "end": 270.96,
+    "id": "w595"
+  },
+  {
+    "text": "ever",
+    "start": 270.96,
+    "end": 271.27,
+    "id": "w596"
+  },
+  {
+    "text": "have",
+    "start": 271.27,
+    "end": 271.58,
+    "id": "w597"
+  },
+  {
+    "text": "to",
+    "start": 271.58,
+    "end": 271.73,
+    "id": "w598"
+  },
+  {
+    "text": "reset",
+    "start": 271.73,
+    "end": 272.11,
+    "id": "w599"
+  },
+  {
+    "text": "the",
+    "start": 272.11,
+    "end": 272.34,
+    "id": "w600"
+  },
+  {
+    "text": "cost",
+    "start": 272.34,
+    "end": 272.64,
+    "id": "w601"
+  },
+  {
+    "text": "basis",
+    "start": 272.65,
+    "end": 273.02,
+    "id": "w602"
+  },
+  {
+    "text": "on",
+    "start": 273.02,
+    "end": 273.11,
+    "id": "w603"
+  },
+  {
+    "text": "a",
+    "start": 273.11,
+    "end": 273.59,
+    "id": "w604"
+  },
+  {
+    "text": "position",
+    "start": 273.59,
+    "end": 273.86,
+    "id": "w605"
+  },
+  {
+    "text": "you",
+    "start": 273.92,
+    "end": 274.1,
+    "id": "w606"
+  },
+  {
+    "text": "plan",
+    "start": 274.1,
+    "end": 274.33,
+    "id": "w607"
+  },
+  {
+    "text": "to",
+    "start": 274.42,
+    "end": 274.56,
+    "id": "w608"
+  },
+  {
+    "text": "hold",
+    "start": 274.56,
+    "end": 274.86,
+    "id": "w609"
+  },
+  {
+    "text": "for",
+    "start": 274.86,
+    "end": 274.88,
+    "id": "w610"
+  },
+  {
+    "text": "decades.",
+    "start": 275.28,
+    "end": 275.96,
+    "id": "w611"
+  },
+  {
+    "text": "You",
+    "start": 276.27,
+    "end": 276.32,
+    "id": "w612"
+  },
+  {
+    "text": "pay",
+    "start": 276.45,
+    "end": 276.68,
+    "id": "w613"
+  },
+  {
+    "text": "zero",
+    "start": 276.68,
+    "end": 277.15,
+    "id": "w614"
+  },
+  {
+    "text": "now,",
+    "start": 277.16,
+    "end": 277.76,
+    "id": "w615"
+  },
+  {
+    "text": "and",
+    "start": 277.76,
+    "end": 278.12,
+    "id": "w616"
+  },
+  {
+    "text": "you",
+    "start": 278.12,
+    "end": 278.48,
+    "id": "w617"
+  },
+  {
+    "text": "owe",
+    "start": 278.48,
+    "end": 278.84,
+    "id": "w618"
+  },
+  {
+    "text": "less",
+    "start": 278.84,
+    "end": 279.05,
+    "id": "w619"
+  },
+  {
+    "text": "later.",
+    "start": 279.59,
+    "end": 280.32,
+    "id": "w620"
+  },
+  {
+    "text": "Move",
+    "start": 280.32,
+    "end": 280.81,
+    "id": "w621"
+  },
+  {
+    "text": "4.",
+    "start": 280.81,
+    "end": 281.32,
+    "id": "w622"
+  },
+  {
+    "text": "Giving,",
+    "start": 281.32,
+    "end": 282.12,
+    "id": "w623"
+  },
+  {
+    "text": "same",
+    "start": 282.12,
+    "end": 282.52,
+    "id": "w624"
+  },
+  {
+    "text": "dollars,",
+    "start": 282.52,
+    "end": 283.41,
+    "id": "w625"
+  },
+  {
+    "text": "better",
+    "start": 283.95,
+    "end": 284.02,
+    "id": "w626"
+  },
+  {
+    "text": "timing.",
+    "start": 284.02,
+    "end": 284.95,
+    "id": "w627"
+  },
+  {
+    "text": "Move",
+    "start": 285.45,
+    "end": 285.48,
+    "id": "w628"
+  },
+  {
+    "text": "9.",
+    "start": 285.48,
+    "end": 286.28,
+    "id": "w629"
+  },
+  {
+    "text": "Bunch",
+    "start": 286.28,
+    "end": 286.61,
+    "id": "w630"
+  },
+  {
+    "text": "your",
+    "start": 286.77,
+    "end": 286.88,
+    "id": "w631"
+  },
+  {
+    "text": "charitable",
+    "start": 286.88,
+    "end": 287.55,
+    "id": "w632"
+  },
+  {
+    "text": "giving",
+    "start": 287.55,
+    "end": 287.95,
+    "id": "w633"
+  },
+  {
+    "text": "through",
+    "start": 287.95,
+    "end": 288.42,
+    "id": "w634"
+  },
+  {
+    "text": "a",
+    "start": 288.42,
+    "end": 288.48,
+    "id": "w635"
+  },
+  {
+    "text": "donor-advised",
+    "start": 288.48,
+    "end": 289.32,
+    "id": "w636"
+  },
+  {
+    "text": "fund.",
+    "start": 289.32,
+    "end": 289.88,
+    "id": "w637"
+  },
+  {
+    "text": "Instead",
+    "start": 289.88,
+    "end": 290.4,
+    "id": "w638"
+  },
+  {
+    "text": "of",
+    "start": 290.4,
+    "end": 290.51,
+    "id": "w639"
+  },
+  {
+    "text": "a",
+    "start": 290.51,
+    "end": 290.58,
+    "id": "w640"
+  },
+  {
+    "text": "medium-sized",
+    "start": 290.58,
+    "end": 291.42,
+    "id": "w641"
+  },
+  {
+    "text": "gift",
+    "start": 291.42,
+    "end": 291.7,
+    "id": "w642"
+  },
+  {
+    "text": "every",
+    "start": 291.7,
+    "end": 292.05,
+    "id": "w643"
+  },
+  {
+    "text": "year",
+    "start": 292.05,
+    "end": 292.33,
+    "id": "w644"
+  },
+  {
+    "text": "that",
+    "start": 292.33,
+    "end": 292.61,
+    "id": "w645"
+  },
+  {
+    "text": "never",
+    "start": 292.61,
+    "end": 292.94,
+    "id": "w646"
+  },
+  {
+    "text": "clears",
+    "start": 292.95,
+    "end": 293.04,
+    "id": "w647"
+  },
+  {
+    "text": "the",
+    "start": 293.51,
+    "end": 293.59,
+    "id": "w648"
+  },
+  {
+    "text": "standard",
+    "start": 293.59,
+    "end": 294.15,
+    "id": "w649"
+  },
+  {
+    "text": "deduction,",
+    "start": 294.15,
+    "end": 294.8,
+    "id": "w650"
+  },
+  {
+    "text": "put",
+    "start": 294.8,
+    "end": 295.49,
+    "id": "w651"
+  },
+  {
+    "text": "several",
+    "start": 295.49,
+    "end": 295.7,
+    "id": "w652"
+  },
+  {
+    "text": "years",
+    "start": 295.7,
+    "end": 296.05,
+    "id": "w653"
+  },
+  {
+    "text": "of",
+    "start": 296.05,
+    "end": 296.18,
+    "id": "w654"
+  },
+  {
+    "text": "giving",
+    "start": 296.18,
+    "end": 296.61,
+    "id": "w655"
+  },
+  {
+    "text": "into",
+    "start": 296.61,
+    "end": 296.89,
+    "id": "w656"
+  },
+  {
+    "text": "the",
+    "start": 296.89,
+    "end": 297.1,
+    "id": "w657"
+  },
+  {
+    "text": "fund",
+    "start": 297.1,
+    "end": 297.38,
+    "id": "w658"
+  },
+  {
+    "text": "in",
+    "start": 297.38,
+    "end": 297.52,
+    "id": "w659"
+  },
+  {
+    "text": "one",
+    "start": 297.52,
+    "end": 297.73,
+    "id": "w660"
+  },
+  {
+    "text": "year,",
+    "start": 297.73,
+    "end": 298.09,
+    "id": "w661"
+  },
+  {
+    "text": "take",
+    "start": 298.09,
+    "end": 298.17,
+    "id": "w662"
+  },
+  {
+    "text": "the",
+    "start": 298.63,
+    "end": 298.72,
+    "id": "w663"
+  },
+  {
+    "text": "deduction",
+    "start": 298.72,
+    "end": 299.37,
+    "id": "w664"
+  },
+  {
+    "text": "once,",
+    "start": 299.46,
+    "end": 299.91,
+    "id": "w665"
+  },
+  {
+    "text": "and",
+    "start": 299.91,
+    "end": 300.45,
+    "id": "w666"
+  },
+  {
+    "text": "grant",
+    "start": 300.45,
+    "end": 300.47,
+    "id": "w667"
+  },
+  {
+    "text": "the",
+    "start": 300.47,
+    "end": 300.69,
+    "id": "w668"
+  },
+  {
+    "text": "money",
+    "start": 300.88,
+    "end": 301.29,
+    "id": "w669"
+  },
+  {
+    "text": "out",
+    "start": 301.29,
+    "end": 301.6,
+    "id": "w670"
+  },
+  {
+    "text": "over",
+    "start": 301.6,
+    "end": 301.91,
+    "id": "w671"
+  },
+  {
+    "text": "time.",
+    "start": 302.03,
+    "end": 302.73,
+    "id": "w672"
+  },
+  {
+    "text": "Cash",
+    "start": 303.07,
+    "end": 303.08,
+    "id": "w673"
+  },
+  {
+    "text": "gifts",
+    "start": 303.25,
+    "end": 303.47,
+    "id": "w674"
+  },
+  {
+    "text": "to",
+    "start": 303.47,
+    "end": 303.48,
+    "id": "w675"
+  },
+  {
+    "text": "a",
+    "start": 303.68,
+    "end": 303.71,
+    "id": "w676"
+  },
+  {
+    "text": "public",
+    "start": 303.71,
+    "end": 304.18,
+    "id": "w677"
+  },
+  {
+    "text": "charity",
+    "start": 304.18,
+    "end": 304.71,
+    "id": "w678"
+  },
+  {
+    "text": "can",
+    "start": 304.85,
+    "end": 304.97,
+    "id": "w679"
+  },
+  {
+    "text": "be",
+    "start": 304.97,
+    "end": 305.13,
+    "id": "w680"
+  },
+  {
+    "text": "deducted",
+    "start": 305.13,
+    "end": 305.76,
+    "id": "w681"
+  },
+  {
+    "text": "up",
+    "start": 305.76,
+    "end": 305.85,
+    "id": "w682"
+  },
+  {
+    "text": "to",
+    "start": 305.85,
+    "end": 305.93,
+    "id": "w683"
+  },
+  {
+    "text": "60%",
+    "start": 306.39,
+    "end": 306.58,
+    "id": "w684"
+  },
+  {
+    "text": "of",
+    "start": 306.72,
+    "end": 306.78,
+    "id": "w685"
+  },
+  {
+    "text": "adjusted",
+    "start": 306.78,
+    "end": 307.38,
+    "id": "w686"
+  },
+  {
+    "text": "gross",
+    "start": 307.38,
+    "end": 307.67,
+    "id": "w687"
+  },
+  {
+    "text": "income",
+    "start": 308.08,
+    "end": 308.27,
+    "id": "w688"
+  },
+  {
+    "text": "and",
+    "start": 308.27,
+    "end": 308.51,
+    "id": "w689"
+  },
+  {
+    "text": "appreciated",
+    "start": 308.51,
+    "end": 309.15,
+    "id": "w690"
+  },
+  {
+    "text": "stock",
+    "start": 309.97,
+    "end": 310.07,
+    "id": "w691"
+  },
+  {
+    "text": "up",
+    "start": 310.07,
+    "end": 310.2,
+    "id": "w692"
+  },
+  {
+    "text": "to",
+    "start": 310.4,
+    "end": 310.53,
+    "id": "w693"
+  },
+  {
+    "text": "30%,",
+    "start": 310.53,
+    "end": 311.59,
+    "id": "w694"
+  },
+  {
+    "text": "which",
+    "start": 311.59,
+    "end": 312.16,
+    "id": "w695"
+  },
+  {
+    "text": "also",
+    "start": 312.17,
+    "end": 312.57,
+    "id": "w696"
+  },
+  {
+    "text": "avoids",
+    "start": 313.11,
+    "end": 313.36,
+    "id": "w697"
+  },
+  {
+    "text": "the",
+    "start": 313.37,
+    "end": 313.71,
+    "id": "w698"
+  },
+  {
+    "text": "capital",
+    "start": 313.71,
+    "end": 314.38,
+    "id": "w699"
+  },
+  {
+    "text": "gains.",
+    "start": 314.8,
+    "end": 315.54,
+    "id": "w700"
+  },
+  {
+    "text": "Move",
+    "start": 315.85,
+    "end": 315.88,
+    "id": "w701"
+  },
+  {
+    "text": "10.",
+    "start": 316.03,
+    "end": 316.66,
+    "id": "w702"
+  },
+  {
+    "text": "If",
+    "start": 316.66,
+    "end": 316.81,
+    "id": "w703"
+  },
+  {
+    "text": "you",
+    "start": 317,
+    "end": 317.04,
+    "id": "w704"
+  },
+  {
+    "text": "are",
+    "start": 317.15,
+    "end": 317.27,
+    "id": "w705"
+  },
+  {
+    "text": "70",
+    "start": 317.27,
+    "end": 317.73,
+    "id": "w706"
+  },
+  {
+    "text": "and",
+    "start": 317.73,
+    "end": 317.96,
+    "id": "w707"
+  },
+  {
+    "text": "a",
+    "start": 317.96,
+    "end": 318.03,
+    "id": "w708"
+  },
+  {
+    "text": "half",
+    "start": 318.03,
+    "end": 318.34,
+    "id": "w709"
+  },
+  {
+    "text": "or",
+    "start": 318.34,
+    "end": 318.49,
+    "id": "w710"
+  },
+  {
+    "text": "older,",
+    "start": 318.49,
+    "end": 319.03,
+    "id": "w711"
+  },
+  {
+    "text": "give",
+    "start": 319.03,
+    "end": 319.27,
+    "id": "w712"
+  },
+  {
+    "text": "directly",
+    "start": 319.34,
+    "end": 319.75,
+    "id": "w713"
+  },
+  {
+    "text": "from",
+    "start": 319.75,
+    "end": 320.29,
+    "id": "w714"
+  },
+  {
+    "text": "your",
+    "start": 320.29,
+    "end": 320.57,
+    "id": "w715"
+  },
+  {
+    "text": "IRA.",
+    "start": 320.62,
+    "end": 321.03,
+    "id": "w716"
+  },
+  {
+    "text": "A",
+    "start": 321.12,
+    "end": 321.19,
+    "id": "w717"
+  },
+  {
+    "text": "qualified",
+    "start": 321.61,
+    "end": 321.82,
+    "id": "w718"
+  },
+  {
+    "text": "charitable",
+    "start": 321.82,
+    "end": 322.51,
+    "id": "w719"
+  },
+  {
+    "text": "distribution",
+    "start": 322.52,
+    "end": 323.37,
+    "id": "w720"
+  },
+  {
+    "text": "goes",
+    "start": 323.37,
+    "end": 323.65,
+    "id": "w721"
+  },
+  {
+    "text": "straight",
+    "start": 323.65,
+    "end": 324.21,
+    "id": "w722"
+  },
+  {
+    "text": "to",
+    "start": 324.21,
+    "end": 324.27,
+    "id": "w723"
+  },
+  {
+    "text": "the",
+    "start": 324.37,
+    "end": 324.54,
+    "id": "w724"
+  },
+  {
+    "text": "charity,",
+    "start": 324.75,
+    "end": 325.24,
+    "id": "w725"
+  },
+  {
+    "text": "never",
+    "start": 325.24,
+    "end": 325.49,
+    "id": "w726"
+  },
+  {
+    "text": "touches",
+    "start": 325.58,
+    "end": 325.96,
+    "id": "w727"
+  },
+  {
+    "text": "your",
+    "start": 325.96,
+    "end": 326.04,
+    "id": "w728"
+  },
+  {
+    "text": "taxable",
+    "start": 326.44,
+    "end": 326.64,
+    "id": "w729"
+  },
+  {
+    "text": "income,",
+    "start": 327.12,
+    "end": 327.28,
+    "id": "w730"
+  },
+  {
+    "text": "and",
+    "start": 327.28,
+    "end": 327.36,
+    "id": "w731"
+  },
+  {
+    "text": "counts",
+    "start": 327.56,
+    "end": 328,
+    "id": "w732"
+  },
+  {
+    "text": "toward",
+    "start": 328,
+    "end": 328.48,
+    "id": "w733"
+  },
+  {
+    "text": "your",
+    "start": 328.48,
+    "end": 328.8,
+    "id": "w734"
+  },
+  {
+    "text": "required",
+    "start": 328.8,
+    "end": 329.41,
+    "id": "w735"
+  },
+  {
+    "text": "distribution.",
+    "start": 329.46,
+    "end": 330.72,
+    "id": "w736"
+  },
+  {
+    "text": "The",
+    "start": 330.72,
+    "end": 331.21,
+    "id": "w737"
+  },
+  {
+    "text": "2026",
+    "start": 331.21,
+    "end": 332.03,
+    "id": "w738"
+  },
+  {
+    "text": "limit",
+    "start": 332.03,
+    "end": 332.44,
+    "id": "w739"
+  },
+  {
+    "text": "is",
+    "start": 332.47,
+    "end": 332.64,
+    "id": "w740"
+  },
+  {
+    "text": "$111,000",
+    "start": 332.64,
+    "end": 334.47,
+    "id": "w741"
+  },
+  {
+    "text": "per",
+    "start": 334.47,
+    "end": 334.73,
+    "id": "w742"
+  },
+  {
+    "text": "person.",
+    "start": 334.73,
+    "end": 335.58,
+    "id": "w743"
+  },
+  {
+    "text": "For",
+    "start": 335.58,
+    "end": 336.07,
+    "id": "w744"
+  },
+  {
+    "text": "anyone",
+    "start": 336.07,
+    "end": 336.33,
+    "id": "w745"
+  },
+  {
+    "text": "near",
+    "start": 336.5,
+    "end": 336.75,
+    "id": "w746"
+  },
+  {
+    "text": "an",
+    "start": 336.75,
+    "end": 336.93,
+    "id": "w747"
+  },
+  {
+    "text": "income",
+    "start": 336.93,
+    "end": 337.47,
+    "id": "w748"
+  },
+  {
+    "text": "cliff,",
+    "start": 337.47,
+    "end": 338.1,
+    "id": "w749"
+  },
+  {
+    "text": "a",
+    "start": 338.1,
+    "end": 338.19,
+    "id": "w750"
+  },
+  {
+    "text": "QCD",
+    "start": 338.19,
+    "end": 338.46,
+    "id": "w751"
+  },
+  {
+    "text": "is",
+    "start": 338.46,
+    "end": 338.62,
+    "id": "w752"
+  },
+  {
+    "text": "usually",
+    "start": 338.63,
+    "end": 339.27,
+    "id": "w753"
+  },
+  {
+    "text": "better",
+    "start": 339.27,
+    "end": 339.81,
+    "id": "w754"
+  },
+  {
+    "text": "than",
+    "start": 339.81,
+    "end": 340.17,
+    "id": "w755"
+  },
+  {
+    "text": "a",
+    "start": 340.17,
+    "end": 340.22,
+    "id": "w756"
+  },
+  {
+    "text": "deduction",
+    "start": 340.27,
+    "end": 341.1,
+    "id": "w757"
+  },
+  {
+    "text": "because",
+    "start": 341.1,
+    "end": 341.36,
+    "id": "w758"
+  },
+  {
+    "text": "it",
+    "start": 341.36,
+    "end": 341.52,
+    "id": "w759"
+  },
+  {
+    "text": "lowers",
+    "start": 342.01,
+    "end": 342.17,
+    "id": "w760"
+  },
+  {
+    "text": "income",
+    "start": 342.17,
+    "end": 342.82,
+    "id": "w761"
+  },
+  {
+    "text": "instead",
+    "start": 342.82,
+    "end": 343.47,
+    "id": "w762"
+  },
+  {
+    "text": "of",
+    "start": 343.59,
+    "end": 343.78,
+    "id": "w763"
+  },
+  {
+    "text": "itemizing",
+    "start": 343.78,
+    "end": 344.61,
+    "id": "w764"
+  },
+  {
+    "text": "against",
+    "start": 345.15,
+    "end": 345.5,
+    "id": "w765"
+  },
+  {
+    "text": "it.",
+    "start": 345.5,
+    "end": 346.08,
+    "id": "w766"
+  },
+  {
+    "text": "Group",
+    "start": 346.08,
+    "end": 346.57,
+    "id": "w767"
+  },
+  {
+    "text": "5.",
+    "start": 346.57,
+    "end": 347.08,
+    "id": "w768"
+  },
+  {
+    "text": "Housekeeping,",
+    "start": 347.54,
+    "end": 348.39,
+    "id": "w769"
+  },
+  {
+    "text": "the",
+    "start": 348.39,
+    "end": 348.67,
+    "id": "w770"
+  },
+  {
+    "text": "boring",
+    "start": 348.67,
+    "end": 349.24,
+    "id": "w771"
+  },
+  {
+    "text": "moves",
+    "start": 349.24,
+    "end": 349.69,
+    "id": "w772"
+  },
+  {
+    "text": "that",
+    "start": 349.76,
+    "end": 350.09,
+    "id": "w773"
+  },
+  {
+    "text": "prevent",
+    "start": 350.09,
+    "end": 350.77,
+    "id": "w774"
+  },
+  {
+    "text": "the",
+    "start": 350.77,
+    "end": 351.05,
+    "id": "w775"
+  },
+  {
+    "text": "expensive",
+    "start": 351.05,
+    "end": 351.71,
+    "id": "w776"
+  },
+  {
+    "text": "mistakes.",
+    "start": 351.91,
+    "end": 352.72,
+    "id": "w777"
+  },
+  {
+    "text": "Move",
+    "start": 352.72,
+    "end": 353.23,
+    "id": "w778"
+  },
+  {
+    "text": "11.",
+    "start": 353.23,
+    "end": 354.04,
+    "id": "w779"
+  },
+  {
+    "text": "Check",
+    "start": 354.53,
+    "end": 354.56,
+    "id": "w780"
+  },
+  {
+    "text": "your",
+    "start": 354.56,
+    "end": 354.98,
+    "id": "w781"
+  },
+  {
+    "text": "estimated",
+    "start": 354.98,
+    "end": 355.92,
+    "id": "w782"
+  },
+  {
+    "text": "tax.",
+    "start": 355.92,
+    "end": 356.56,
+    "id": "w783"
+  },
+  {
+    "text": "Underpayment",
+    "start": 356.87,
+    "end": 357.3,
+    "id": "w784"
+  },
+  {
+    "text": "penalties",
+    "start": 357.48,
+    "end": 358,
+    "id": "w785"
+  },
+  {
+    "text": "are",
+    "start": 358.01,
+    "end": 358.22,
+    "id": "w786"
+  },
+  {
+    "text": "calculated",
+    "start": 358.22,
+    "end": 358.85,
+    "id": "w787"
+  },
+  {
+    "text": "on",
+    "start": 358.91,
+    "end": 359.05,
+    "id": "w788"
+  },
+  {
+    "text": "the",
+    "start": 359.05,
+    "end": 359.24,
+    "id": "w789"
+  },
+  {
+    "text": "shortfall,",
+    "start": 359.25,
+    "end": 360.01,
+    "id": "w790"
+  },
+  {
+    "text": "not",
+    "start": 360.19,
+    "end": 360.22,
+    "id": "w791"
+  },
+  {
+    "text": "on",
+    "start": 360.22,
+    "end": 360.36,
+    "id": "w792"
+  },
+  {
+    "text": "intent.",
+    "start": 360.36,
+    "end": 361.04,
+    "id": "w793"
+  },
+  {
+    "text": "The",
+    "start": 361.04,
+    "end": 361.53,
+    "id": "w794"
+  },
+  {
+    "text": "safe",
+    "start": 361.53,
+    "end": 361.65,
+    "id": "w795"
+  },
+  {
+    "text": "harbor",
+    "start": 361.65,
+    "end": 362.18,
+    "id": "w796"
+  },
+  {
+    "text": "is",
+    "start": 362.18,
+    "end": 362.35,
+    "id": "w797"
+  },
+  {
+    "text": "90%",
+    "start": 362.35,
+    "end": 362.96,
+    "id": "w798"
+  },
+  {
+    "text": "of",
+    "start": 362.96,
+    "end": 362.99,
+    "id": "w799"
+  },
+  {
+    "text": "this",
+    "start": 363.13,
+    "end": 363.48,
+    "id": "w800"
+  },
+  {
+    "text": "year's",
+    "start": 363.48,
+    "end": 364,
+    "id": "w801"
+  },
+  {
+    "text": "tax,",
+    "start": 364,
+    "end": 364.43,
+    "id": "w802"
+  },
+  {
+    "text": "or",
+    "start": 364.43,
+    "end": 364.67,
+    "id": "w803"
+  },
+  {
+    "text": "100%",
+    "start": 364.67,
+    "end": 365.41,
+    "id": "w804"
+  },
+  {
+    "text": "of",
+    "start": 365.5,
+    "end": 365.65,
+    "id": "w805"
+  },
+  {
+    "text": "last",
+    "start": 365.65,
+    "end": 365.94,
+    "id": "w806"
+  },
+  {
+    "text": "year's,",
+    "start": 366.35,
+    "end": 366.69,
+    "id": "w807"
+  },
+  {
+    "text": "and",
+    "start": 366.69,
+    "end": 366.95,
+    "id": "w808"
+  },
+  {
+    "text": "110%",
+    "start": 366.95,
+    "end": 367.83,
+    "id": "w809"
+  },
+  {
+    "text": "if",
+    "start": 367.92,
+    "end": 368,
+    "id": "w810"
+  },
+  {
+    "text": "your",
+    "start": 368,
+    "end": 368.56,
+    "id": "w811"
+  },
+  {
+    "text": "prior",
+    "start": 368.56,
+    "end": 369.05,
+    "id": "w812"
+  },
+  {
+    "text": "year",
+    "start": 369.05,
+    "end": 369.3,
+    "id": "w813"
+  },
+  {
+    "text": "income",
+    "start": 369.48,
+    "end": 369.88,
+    "id": "w814"
+  },
+  {
+    "text": "was",
+    "start": 369.88,
+    "end": 370.14,
+    "id": "w815"
+  },
+  {
+    "text": "above",
+    "start": 370.14,
+    "end": 370.51,
+    "id": "w816"
+  },
+  {
+    "text": "$150,000.",
+    "start": 370.65,
+    "end": 372.7,
+    "id": "w817"
+  },
+  {
+    "text": "If",
+    "start": 372.72,
+    "end": 372.87,
+    "id": "w818"
+  },
+  {
+    "text": "a",
+    "start": 372.87,
+    "end": 373.21,
+    "id": "w819"
+  },
+  {
+    "text": "bonus",
+    "start": 373.21,
+    "end": 373.34,
+    "id": "w820"
+  },
+  {
+    "text": "or",
+    "start": 373.34,
+    "end": 373.44,
+    "id": "w821"
+  },
+  {
+    "text": "a",
+    "start": 373.44,
+    "end": 373.64,
+    "id": "w822"
+  },
+  {
+    "text": "big",
+    "start": 373.64,
+    "end": 373.8,
+    "id": "w823"
+  },
+  {
+    "text": "gain",
+    "start": 373.8,
+    "end": 374.11,
+    "id": "w824"
+  },
+  {
+    "text": "landed",
+    "start": 374.11,
+    "end": 374.58,
+    "id": "w825"
+  },
+  {
+    "text": "in",
+    "start": 374.58,
+    "end": 374.67,
+    "id": "w826"
+  },
+  {
+    "text": "the",
+    "start": 374.8,
+    "end": 374.96,
+    "id": "w827"
+  },
+  {
+    "text": "fourth",
+    "start": 374.96,
+    "end": 375.43,
+    "id": "w828"
+  },
+  {
+    "text": "quarter,",
+    "start": 375.43,
+    "end": 376.12,
+    "id": "w829"
+  },
+  {
+    "text": "an",
+    "start": 376.12,
+    "end": 376.35,
+    "id": "w830"
+  },
+  {
+    "text": "annualized",
+    "start": 376.35,
+    "end": 377.06,
+    "id": "w831"
+  },
+  {
+    "text": "installment",
+    "start": 377.06,
+    "end": 377.62,
+    "id": "w832"
+  },
+  {
+    "text": "method",
+    "start": 378.04,
+    "end": 378.52,
+    "id": "w833"
+  },
+  {
+    "text": "can",
+    "start": 378.52,
+    "end": 379.04,
+    "id": "w834"
+  },
+  {
+    "text": "shrink",
+    "start": 379.04,
+    "end": 379.73,
+    "id": "w835"
+  },
+  {
+    "text": "the",
+    "start": 379.73,
+    "end": 380.13,
+    "id": "w836"
+  },
+  {
+    "text": "penalty.",
+    "start": 380.13,
+    "end": 381.52,
+    "id": "w837"
+  },
+  {
+    "text": "Move",
+    "start": 382.01,
+    "end": 382.04,
+    "id": "w838"
+  },
+  {
+    "text": "12.",
+    "start": 382.04,
+    "end": 383.24,
+    "id": "w839"
+  },
+  {
+    "text": "Required",
+    "start": 383.24,
+    "end": 383.76,
+    "id": "w840"
+  },
+  {
+    "text": "minimum",
+    "start": 383.76,
+    "end": 384.15,
+    "id": "w841"
+  },
+  {
+    "text": "distributions.",
+    "start": 384.16,
+    "end": 385.16,
+    "id": "w842"
+  },
+  {
+    "text": "If",
+    "start": 385.16,
+    "end": 385.3,
+    "id": "w843"
+  },
+  {
+    "text": "you",
+    "start": 385.47,
+    "end": 385.5,
+    "id": "w844"
+  },
+  {
+    "text": "turn",
+    "start": 385.65,
+    "end": 385.77,
+    "id": "w845"
+  },
+  {
+    "text": "73,",
+    "start": 385.77,
+    "end": 386.31,
+    "id": "w846"
+  },
+  {
+    "text": "the",
+    "start": 386.31,
+    "end": 386.51,
+    "id": "w847"
+  },
+  {
+    "text": "first",
+    "start": 386.51,
+    "end": 386.85,
+    "id": "w848"
+  },
+  {
+    "text": "distribution",
+    "start": 386.85,
+    "end": 387.68,
+    "id": "w849"
+  },
+  {
+    "text": "year",
+    "start": 387.68,
+    "end": 387.93,
+    "id": "w850"
+  },
+  {
+    "text": "has",
+    "start": 387.99,
+    "end": 388.15,
+    "id": "w851"
+  },
+  {
+    "text": "started,",
+    "start": 388.15,
+    "end": 388.76,
+    "id": "w852"
+  },
+  {
+    "text": "and",
+    "start": 388.79,
+    "end": 388.96,
+    "id": "w853"
+  },
+  {
+    "text": "the",
+    "start": 388.96,
+    "end": 389.16,
+    "id": "w854"
+  },
+  {
+    "text": "penalty",
+    "start": 389.16,
+    "end": 389.64,
+    "id": "w855"
+  },
+  {
+    "text": "for",
+    "start": 389.64,
+    "end": 389.8,
+    "id": "w856"
+  },
+  {
+    "text": "missing",
+    "start": 389.8,
+    "end": 390.07,
+    "id": "w857"
+  },
+  {
+    "text": "one",
+    "start": 390.48,
+    "end": 390.68,
+    "id": "w858"
+  },
+  {
+    "text": "is",
+    "start": 390.68,
+    "end": 390.84,
+    "id": "w859"
+  },
+  {
+    "text": "25%",
+    "start": 391.17,
+    "end": 391.4,
+    "id": "w860"
+  },
+  {
+    "text": "of",
+    "start": 391.4,
+    "end": 391.6,
+    "id": "w861"
+  },
+  {
+    "text": "the",
+    "start": 391.6,
+    "end": 391.83,
+    "id": "w862"
+  },
+  {
+    "text": "amount",
+    "start": 391.83,
+    "end": 392.33,
+    "id": "w863"
+  },
+  {
+    "text": "you",
+    "start": 392.33,
+    "end": 392.58,
+    "id": "w864"
+  },
+  {
+    "text": "should",
+    "start": 392.58,
+    "end": 393.08,
+    "id": "w865"
+  },
+  {
+    "text": "have",
+    "start": 393.08,
+    "end": 393.41,
+    "id": "w866"
+  },
+  {
+    "text": "taken,",
+    "start": 393.41,
+    "end": 393.85,
+    "id": "w867"
+  },
+  {
+    "text": "or",
+    "start": 393.97,
+    "end": 394.15,
+    "id": "w868"
+  },
+  {
+    "text": "10",
+    "start": 394.31,
+    "end": 394.65,
+    "id": "w869"
+  },
+  {
+    "text": "if",
+    "start": 394.65,
+    "end": 394.81,
+    "id": "w870"
+  },
+  {
+    "text": "corrected",
+    "start": 394.81,
+    "end": 395.57,
+    "id": "w871"
+  },
+  {
+    "text": "quickly.",
+    "start": 395.57,
+    "end": 396.52,
+    "id": "w872"
+  },
+  {
+    "text": "Take",
+    "start": 396.52,
+    "end": 396.97,
+    "id": "w873"
+  },
+  {
+    "text": "it,",
+    "start": 396.97,
+    "end": 397.12,
+    "id": "w874"
+  },
+  {
+    "text": "withhold",
+    "start": 397.12,
+    "end": 397.71,
+    "id": "w875"
+  },
+  {
+    "text": "from",
+    "start": 397.72,
+    "end": 398.02,
+    "id": "w876"
+  },
+  {
+    "text": "it,",
+    "start": 398.02,
+    "end": 398.32,
+    "id": "w877"
+  },
+  {
+    "text": "and",
+    "start": 398.32,
+    "end": 398.47,
+    "id": "w878"
+  },
+  {
+    "text": "check",
+    "start": 398.59,
+    "end": 398.9,
+    "id": "w879"
+  },
+  {
+    "text": "the",
+    "start": 398.9,
+    "end": 399.13,
+    "id": "w880"
+  },
+  {
+    "text": "beneficiary",
+    "start": 399.13,
+    "end": 399.61,
+    "id": "w881"
+  },
+  {
+    "text": "forms",
+    "start": 400.15,
+    "end": 400.32,
+    "id": "w882"
+  },
+  {
+    "text": "on",
+    "start": 400.32,
+    "end": 400.33,
+    "id": "w883"
+  },
+  {
+    "text": "every",
+    "start": 400.48,
+    "end": 400.84,
+    "id": "w884"
+  },
+  {
+    "text": "account.",
+    "start": 400.84,
+    "end": 401.44,
+    "id": "w885"
+  },
+  {
+    "text": "A",
+    "start": 401.64,
+    "end": 401.71,
+    "id": "w886"
+  },
+  {
+    "text": "stale",
+    "start": 401.71,
+    "end": 402.16,
+    "id": "w887"
+  },
+  {
+    "text": "beneficiary",
+    "start": 402.16,
+    "end": 402.96,
+    "id": "w888"
+  },
+  {
+    "text": "form",
+    "start": 402.96,
+    "end": 403.27,
+    "id": "w889"
+  },
+  {
+    "text": "overrides",
+    "start": 403.27,
+    "end": 403.93,
+    "id": "w890"
+  },
+  {
+    "text": "your",
+    "start": 403.99,
+    "end": 404.25,
+    "id": "w891"
+  },
+  {
+    "text": "will,",
+    "start": 404.32,
+    "end": 404.73,
+    "id": "w892"
+  },
+  {
+    "text": "and",
+    "start": 404.74,
+    "end": 404.8,
+    "id": "w893"
+  },
+  {
+    "text": "it",
+    "start": 404.95,
+    "end": 405.12,
+    "id": "w894"
+  },
+  {
+    "text": "is",
+    "start": 405.12,
+    "end": 405.27,
+    "id": "w895"
+  },
+  {
+    "text": "the",
+    "start": 405.27,
+    "end": 405.49,
+    "id": "w896"
+  },
+  {
+    "text": "single",
+    "start": 405.53,
+    "end": 405.97,
+    "id": "w897"
+  },
+  {
+    "text": "most",
+    "start": 405.97,
+    "end": 406.27,
+    "id": "w898"
+  },
+  {
+    "text": "common",
+    "start": 406.27,
+    "end": 406.55,
+    "id": "w899"
+  },
+  {
+    "text": "estate",
+    "start": 406.96,
+    "end": 407.17,
+    "id": "w900"
+  },
+  {
+    "text": "mistake",
+    "start": 407.28,
+    "end": 407.78,
+    "id": "w901"
+  },
+  {
+    "text": "in",
+    "start": 407.78,
+    "end": 408.39,
+    "id": "w902"
+  },
+  {
+    "text": "retirement",
+    "start": 408.39,
+    "end": 409.39,
+    "id": "w903"
+  },
+  {
+    "text": "accounts.",
+    "start": 409.39,
+    "end": 410.8,
+    "id": "w904"
+  },
+  {
+    "text": "If",
+    "start": 410.8,
+    "end": 410.97,
+    "id": "w905"
+  },
+  {
+    "text": "you",
+    "start": 410.97,
+    "end": 411.29,
+    "id": "w906"
+  },
+  {
+    "text": "only",
+    "start": 411.29,
+    "end": 411.54,
+    "id": "w907"
+  },
+  {
+    "text": "have",
+    "start": 411.72,
+    "end": 411.93,
+    "id": "w908"
+  },
+  {
+    "text": "time",
+    "start": 411.93,
+    "end": 412.28,
+    "id": "w909"
+  },
+  {
+    "text": "for",
+    "start": 412.28,
+    "end": 412.52,
+    "id": "w910"
+  },
+  {
+    "text": "three,",
+    "start": 412.55,
+    "end": 413.09,
+    "id": "w911"
+  },
+  {
+    "text": "do",
+    "start": 413.15,
+    "end": 413.32,
+    "id": "w912"
+  },
+  {
+    "text": "these.",
+    "start": 413.32,
+    "end": 413.89,
+    "id": "w913"
+  },
+  {
+    "text": "First,",
+    "start": 414.39,
+    "end": 414.55,
+    "id": "w914"
+  },
+  {
+    "text": "contribute",
+    "start": 414.6,
+    "end": 415.24,
+    "id": "w915"
+  },
+  {
+    "text": "at",
+    "start": 415.24,
+    "end": 415.37,
+    "id": "w916"
+  },
+  {
+    "text": "least",
+    "start": 415.37,
+    "end": 415.71,
+    "id": "w917"
+  },
+  {
+    "text": "up",
+    "start": 415.71,
+    "end": 415.84,
+    "id": "w918"
+  },
+  {
+    "text": "to",
+    "start": 415.84,
+    "end": 415.97,
+    "id": "w919"
+  },
+  {
+    "text": "the",
+    "start": 415.97,
+    "end": 416.03,
+    "id": "w920"
+  },
+  {
+    "text": "employer",
+    "start": 416.17,
+    "end": 416.69,
+    "id": "w921"
+  },
+  {
+    "text": "match,",
+    "start": 416.76,
+    "end": 417.17,
+    "id": "w922"
+  },
+  {
+    "text": "because",
+    "start": 417.17,
+    "end": 417.71,
+    "id": "w923"
+  },
+  {
+    "text": "it",
+    "start": 417.71,
+    "end": 417.8,
+    "id": "w924"
+  },
+  {
+    "text": "is",
+    "start": 417.8,
+    "end": 417.91,
+    "id": "w925"
+  },
+  {
+    "text": "an",
+    "start": 418.04,
+    "end": 418.06,
+    "id": "w926"
+  },
+  {
+    "text": "immediate",
+    "start": 418.06,
+    "end": 418.68,
+    "id": "w927"
+  },
+  {
+    "text": "return",
+    "start": 418.68,
+    "end": 418.98,
+    "id": "w928"
+  },
+  {
+    "text": "that",
+    "start": 419.4,
+    "end": 419.52,
+    "id": "w929"
+  },
+  {
+    "text": "no",
+    "start": 419.52,
+    "end": 419.71,
+    "id": "w930"
+  },
+  {
+    "text": "market",
+    "start": 420.01,
+    "end": 420.28,
+    "id": "w931"
+  },
+  {
+    "text": "can",
+    "start": 420.44,
+    "end": 420.58,
+    "id": "w932"
+  },
+  {
+    "text": "promise.",
+    "start": 420.58,
+    "end": 421.47,
+    "id": "w933"
+  },
+  {
+    "text": "Second,",
+    "start": 422.05,
+    "end": 422.22,
+    "id": "w934"
+  },
+  {
+    "text": "fund",
+    "start": 422.22,
+    "end": 422.55,
+    "id": "w935"
+  },
+  {
+    "text": "the",
+    "start": 422.55,
+    "end": 422.8,
+    "id": "w936"
+  },
+  {
+    "text": "HSA",
+    "start": 422.8,
+    "end": 423.04,
+    "id": "w937"
+  },
+  {
+    "text": "if",
+    "start": 423.04,
+    "end": 423.2,
+    "id": "w938"
+  },
+  {
+    "text": "you",
+    "start": 423.2,
+    "end": 423.45,
+    "id": "w939"
+  },
+  {
+    "text": "are",
+    "start": 423.45,
+    "end": 423.7,
+    "id": "w940"
+  },
+  {
+    "text": "eligible,",
+    "start": 423.7,
+    "end": 424.53,
+    "id": "w941"
+  },
+  {
+    "text": "because",
+    "start": 424.53,
+    "end": 424.65,
+    "id": "w942"
+  },
+  {
+    "text": "it",
+    "start": 425.19,
+    "end": 425.27,
+    "id": "w943"
+  },
+  {
+    "text": "is",
+    "start": 425.27,
+    "end": 425.41,
+    "id": "w944"
+  },
+  {
+    "text": "the",
+    "start": 425.52,
+    "end": 425.68,
+    "id": "w945"
+  },
+  {
+    "text": "only",
+    "start": 425.68,
+    "end": 425.93,
+    "id": "w946"
+  },
+  {
+    "text": "triple-tax",
+    "start": 426.02,
+    "end": 426.84,
+    "id": "w947"
+  },
+  {
+    "text": "advantage",
+    "start": 426.88,
+    "end": 427.68,
+    "id": "w948"
+  },
+  {
+    "text": "you",
+    "start": 428.01,
+    "end": 428.06,
+    "id": "w949"
+  },
+  {
+    "text": "get.",
+    "start": 428.17,
+    "end": 428.84,
+    "id": "w950"
+  },
+  {
+    "text": "Third,",
+    "start": 429.16,
+    "end": 429.36,
+    "id": "w951"
+  },
+  {
+    "text": "harvest",
+    "start": 429.36,
+    "end": 429.88,
+    "id": "w952"
+  },
+  {
+    "text": "one",
+    "start": 429.88,
+    "end": 430.1,
+    "id": "w953"
+  },
+  {
+    "text": "losing",
+    "start": 430.1,
+    "end": 430.55,
+    "id": "w954"
+  },
+  {
+    "text": "position,",
+    "start": 430.55,
+    "end": 431.3,
+    "id": "w955"
+  },
+  {
+    "text": "because",
+    "start": 431.3,
+    "end": 431.82,
+    "id": "w956"
+  },
+  {
+    "text": "it",
+    "start": 431.82,
+    "end": 431.93,
+    "id": "w957"
+  },
+  {
+    "text": "is",
+    "start": 431.95,
+    "end": 432,
+    "id": "w958"
+  },
+  {
+    "text": "a",
+    "start": 432.12,
+    "end": 432.18,
+    "id": "w959"
+  },
+  {
+    "text": "10-minute",
+    "start": 432.47,
+    "end": 433.16,
+    "id": "w960"
+  },
+  {
+    "text": "trade",
+    "start": 433.16,
+    "end": 433.48,
+    "id": "w961"
+  },
+  {
+    "text": "that",
+    "start": 433.52,
+    "end": 433.75,
+    "id": "w962"
+  },
+  {
+    "text": "turns",
+    "start": 434.16,
+    "end": 434.2,
+    "id": "w963"
+  },
+  {
+    "text": "a",
+    "start": 434.2,
+    "end": 434.27,
+    "id": "w964"
+  },
+  {
+    "text": "paper",
+    "start": 434.27,
+    "end": 434.68,
+    "id": "w965"
+  },
+  {
+    "text": "loss",
+    "start": 435.23,
+    "end": 435.3,
+    "id": "w966"
+  },
+  {
+    "text": "into",
+    "start": 435.3,
+    "end": 435.86,
+    "id": "w967"
+  },
+  {
+    "text": "a",
+    "start": 435.86,
+    "end": 436,
+    "id": "w968"
+  },
+  {
+    "text": "real",
+    "start": 436,
+    "end": 436.56,
+    "id": "w969"
+  },
+  {
+    "text": "deduction.",
+    "start": 436.56,
+    "end": 437.9,
+    "id": "w970"
+  },
+  {
+    "text": "Two",
+    "start": 437.9,
+    "end": 438.73,
+    "id": "w971"
+  },
+  {
+    "text": "mistakes",
+    "start": 438.73,
+    "end": 439.17,
+    "id": "w972"
+  },
+  {
+    "text": "undo",
+    "start": 439.17,
+    "end": 439.51,
+    "id": "w973"
+  },
+  {
+    "text": "most",
+    "start": 439.51,
+    "end": 439.85,
+    "id": "w974"
+  },
+  {
+    "text": "of",
+    "start": 439.85,
+    "end": 440.02,
+    "id": "w975"
+  },
+  {
+    "text": "this",
+    "start": 440.02,
+    "end": 440.36,
+    "id": "w976"
+  },
+  {
+    "text": "work.",
+    "start": 440.36,
+    "end": 441,
+    "id": "w977"
+  },
+  {
+    "text": "The",
+    "start": 441,
+    "end": 441.49,
+    "id": "w978"
+  },
+  {
+    "text": "first",
+    "start": 441.49,
+    "end": 441.67,
+    "id": "w979"
+  },
+  {
+    "text": "is",
+    "start": 441.67,
+    "end": 441.72,
+    "id": "w980"
+  },
+  {
+    "text": "buying",
+    "start": 441.92,
+    "end": 442.35,
+    "id": "w981"
+  },
+  {
+    "text": "the",
+    "start": 442.35,
+    "end": 442.6,
+    "id": "w982"
+  },
+  {
+    "text": "same",
+    "start": 442.6,
+    "end": 442.94,
+    "id": "w983"
+  },
+  {
+    "text": "fund",
+    "start": 442.94,
+    "end": 443.28,
+    "id": "w984"
+  },
+  {
+    "text": "back",
+    "start": 443.28,
+    "end": 443.61,
+    "id": "w985"
+  },
+  {
+    "text": "inside",
+    "start": 443.61,
+    "end": 444.09,
+    "id": "w986"
+  },
+  {
+    "text": "30",
+    "start": 444.63,
+    "end": 444.64,
+    "id": "w987"
+  },
+  {
+    "text": "days,",
+    "start": 444.64,
+    "end": 445.13,
+    "id": "w988"
+  },
+  {
+    "text": "which",
+    "start": 445.17,
+    "end": 445.57,
+    "id": "w989"
+  },
+  {
+    "text": "disallows",
+    "start": 445.57,
+    "end": 446.33,
+    "id": "w990"
+  },
+  {
+    "text": "the",
+    "start": 446.33,
+    "end": 446.52,
+    "id": "w991"
+  },
+  {
+    "text": "loss",
+    "start": 446.64,
+    "end": 446.92,
+    "id": "w992"
+  },
+  {
+    "text": "you",
+    "start": 446.92,
+    "end": 447.14,
+    "id": "w993"
+  },
+  {
+    "text": "just",
+    "start": 447.17,
+    "end": 447.4,
+    "id": "w994"
+  },
+  {
+    "text": "harvested.",
+    "start": 448.05,
+    "end": 448.56,
+    "id": "w995"
+  },
+  {
+    "text": "The",
+    "start": 448.56,
+    "end": 449.05,
+    "id": "w996"
+  },
+  {
+    "text": "second",
+    "start": 449.05,
+    "end": 449.19,
+    "id": "w997"
+  },
+  {
+    "text": "is",
+    "start": 449.19,
+    "end": 449.28,
+    "id": "w998"
+  },
+  {
+    "text": "converting",
+    "start": 449.48,
+    "end": 450.03,
+    "id": "w999"
+  },
+  {
+    "text": "to",
+    "start": 450.03,
+    "end": 450.17,
+    "id": "w1000"
+  },
+  {
+    "text": "Roth",
+    "start": 450.17,
+    "end": 450.45,
+    "id": "w1001"
+  },
+  {
+    "text": "past",
+    "start": 450.45,
+    "end": 450.73,
+    "id": "w1002"
+  },
+  {
+    "text": "the",
+    "start": 450.73,
+    "end": 450.94,
+    "id": "w1003"
+  },
+  {
+    "text": "top",
+    "start": 450.94,
+    "end": 451.15,
+    "id": "w1004"
+  },
+  {
+    "text": "of",
+    "start": 451.15,
+    "end": 451.29,
+    "id": "w1005"
+  },
+  {
+    "text": "your",
+    "start": 451.29,
+    "end": 451.57,
+    "id": "w1006"
+  },
+  {
+    "text": "bracket,",
+    "start": 451.57,
+    "end": 452.2,
+    "id": "w1007"
+  },
+  {
+    "text": "or",
+    "start": 452.2,
+    "end": 452.34,
+    "id": "w1008"
+  },
+  {
+    "text": "forgetting",
+    "start": 452.34,
+    "end": 453.04,
+    "id": "w1009"
+  },
+  {
+    "text": "that",
+    "start": 453.04,
+    "end": 453.23,
+    "id": "w1010"
+  },
+  {
+    "text": "a",
+    "start": 453.32,
+    "end": 453.44,
+    "id": "w1011"
+  },
+  {
+    "text": "conversion",
+    "start": 453.93,
+    "end": 454.18,
+    "id": "w1012"
+  },
+  {
+    "text": "is",
+    "start": 454.18,
+    "end": 454.36,
+    "id": "w1013"
+  },
+  {
+    "text": "taxable",
+    "start": 454.36,
+    "end": 454.85,
+    "id": "w1014"
+  },
+  {
+    "text": "in",
+    "start": 454.85,
+    "end": 455,
+    "id": "w1015"
+  },
+  {
+    "text": "the",
+    "start": 455,
+    "end": 455.22,
+    "id": "w1016"
+  },
+  {
+    "text": "year",
+    "start": 455.22,
+    "end": 455.39,
+    "id": "w1017"
+  },
+  {
+    "text": "you",
+    "start": 455.51,
+    "end": 455.73,
+    "id": "w1018"
+  },
+  {
+    "text": "make",
+    "start": 455.79,
+    "end": 456.04,
+    "id": "w1019"
+  },
+  {
+    "text": "it,",
+    "start": 456.04,
+    "end": 456.33,
+    "id": "w1020"
+  },
+  {
+    "text": "and",
+    "start": 456.33,
+    "end": 456.53,
+    "id": "w1021"
+  },
+  {
+    "text": "pushing",
+    "start": 456.53,
+    "end": 457.07,
+    "id": "w1022"
+  },
+  {
+    "text": "yourself",
+    "start": 457.07,
+    "end": 457.66,
+    "id": "w1023"
+  },
+  {
+    "text": "into",
+    "start": 457.66,
+    "end": 457.96,
+    "id": "w1024"
+  },
+  {
+    "text": "a",
+    "start": 457.96,
+    "end": 458.03,
+    "id": "w1025"
+  },
+  {
+    "text": "higher",
+    "start": 458.03,
+    "end": 458.34,
+    "id": "w1026"
+  },
+  {
+    "text": "rate",
+    "start": 458.76,
+    "end": 458.84,
+    "id": "w1027"
+  },
+  {
+    "text": "or",
+    "start": 458.84,
+    "end": 459.33,
+    "id": "w1028"
+  },
+  {
+    "text": "over",
+    "start": 459.33,
+    "end": 459.53,
+    "id": "w1029"
+  },
+  {
+    "text": "an",
+    "start": 459.53,
+    "end": 459.56,
+    "id": "w1030"
+  },
+  {
+    "text": "income",
+    "start": 459.76,
+    "end": 460.46,
+    "id": "w1031"
+  },
+  {
+    "text": "cliff.",
+    "start": 460.46,
+    "end": 461.42,
+    "id": "w1032"
+  },
+  {
+    "text": "Check",
+    "start": 461.91,
+    "end": 461.92,
+    "id": "w1033"
+  },
+  {
+    "text": "the",
+    "start": 461.93,
+    "end": 462.15,
+    "id": "w1034"
+  },
+  {
+    "text": "number",
+    "start": 462.34,
+    "end": 462.81,
+    "id": "w1035"
+  },
+  {
+    "text": "before",
+    "start": 462.81,
+    "end": 463.37,
+    "id": "w1036"
+  },
+  {
+    "text": "you",
+    "start": 463.51,
+    "end": 463.7,
+    "id": "w1037"
+  },
+  {
+    "text": "click.",
+    "start": 463.7,
+    "end": 464.51,
+    "id": "w1038"
+  },
+  {
+    "text": "And",
+    "start": 464.51,
+    "end": 464.775,
+    "id": "w1039"
+  },
+  {
+    "text": "on",
+    "start": 464.775,
+    "end": 465.04,
+    "id": "w1040"
+  },
+  {
+    "text": "January",
+    "start": 465.04,
+    "end": 465.63,
+    "id": "w1041"
+  },
+  {
+    "text": "2,",
+    "start": 465.63,
+    "end": 466.09,
+    "id": "w1042"
+  },
+  {
+    "text": "do",
+    "start": 466.09,
+    "end": 466.24,
+    "id": "w1043"
+  },
+  {
+    "text": "one",
+    "start": 466.27,
+    "end": 466.47,
+    "id": "w1044"
+  },
+  {
+    "text": "more",
+    "start": 466.59,
+    "end": 466.92,
+    "id": "w1045"
+  },
+  {
+    "text": "thing.",
+    "start": 466.92,
+    "end": 467.61,
+    "id": "w1046"
+  },
+  {
+    "text": "The",
+    "start": 467.61,
+    "end": 467.91,
+    "id": "w1047"
+  },
+  {
+    "text": "new",
+    "start": 467.91,
+    "end": 468.21,
+    "id": "w1048"
+  },
+  {
+    "text": "limits",
+    "start": 468.21,
+    "end": 468.46,
+    "id": "w1049"
+  },
+  {
+    "text": "take",
+    "start": 468.64,
+    "end": 468.8,
+    "id": "w1050"
+  },
+  {
+    "text": "effect,",
+    "start": 468.8,
+    "end": 469.34,
+    "id": "w1051"
+  },
+  {
+    "text": "so",
+    "start": 469.34,
+    "end": 469.44,
+    "id": "w1052"
+  },
+  {
+    "text": "reset",
+    "start": 469.47,
+    "end": 469.67,
+    "id": "w1053"
+  },
+  {
+    "text": "your",
+    "start": 469.81,
+    "end": 470.07,
+    "id": "w1054"
+  },
+  {
+    "text": "paycheck",
+    "start": 470.08,
+    "end": 470.63,
+    "id": "w1055"
+  },
+  {
+    "text": "deferral",
+    "start": 470.63,
+    "end": 471.16,
+    "id": "w1056"
+  },
+  {
+    "text": "and",
+    "start": 471.35,
+    "end": 471.37,
+    "id": "w1057"
+  },
+  {
+    "text": "your",
+    "start": 471.37,
+    "end": 471.62,
+    "id": "w1058"
+  },
+  {
+    "text": "estimated",
+    "start": 471.68,
+    "end": 472.26,
+    "id": "w1059"
+  },
+  {
+    "text": "payments",
+    "start": 472.26,
+    "end": 472.63,
+    "id": "w1060"
+  },
+  {
+    "text": "to",
+    "start": 472.92,
+    "end": 473.11,
+    "id": "w1061"
+  },
+  {
+    "text": "the",
+    "start": 473.11,
+    "end": 473.41,
+    "id": "w1062"
+  },
+  {
+    "text": "new",
+    "start": 473.41,
+    "end": 473.66,
+    "id": "w1063"
+  },
+  {
+    "text": "numbers.",
+    "start": 473.84,
+    "end": 474.68,
+    "id": "w1064"
+  },
+  {
+    "text": "Keep",
+    "start": 474.68,
+    "end": 474.84,
+    "id": "w1065"
+  },
+  {
+    "text": "a",
+    "start": 474.84,
+    "end": 475.015,
+    "id": "w1066"
+  },
+  {
+    "text": "record",
+    "start": 475.015,
+    "end": 475.19,
+    "id": "w1067"
+  },
+  {
+    "text": "of",
+    "start": 475.19,
+    "end": 475.21,
+    "id": "w1068"
+  },
+  {
+    "text": "any",
+    "start": 475.21,
+    "end": 475.33,
+    "id": "w1069"
+  },
+  {
+    "text": "loss",
+    "start": 475.33,
+    "end": 475.4,
+    "id": "w1070"
+  },
+  {
+    "text": "carry",
+    "start": 475.6,
+    "end": 475.9,
+    "id": "w1071"
+  },
+  {
+    "text": "forward,",
+    "start": 475.9,
+    "end": 476.59,
+    "id": "w1072"
+  },
+  {
+    "text": "because",
+    "start": 476.59,
+    "end": 477.13,
+    "id": "w1073"
+  },
+  {
+    "text": "it",
+    "start": 477.13,
+    "end": 477.28,
+    "id": "w1074"
+  },
+  {
+    "text": "survives",
+    "start": 477.28,
+    "end": 477.77,
+    "id": "w1075"
+  },
+  {
+    "text": "into",
+    "start": 477.77,
+    "end": 478.31,
+    "id": "w1076"
+  },
+  {
+    "text": "next",
+    "start": 478.31,
+    "end": 478.52,
+    "id": "w1077"
+  },
+  {
+    "text": "year",
+    "start": 478.64,
+    "end": 478.82,
+    "id": "w1078"
+  },
+  {
+    "text": "even",
+    "start": 478.85,
+    "end": 479.05,
+    "id": "w1079"
+  },
+  {
+    "text": "though",
+    "start": 479.14,
+    "end": 479.58,
+    "id": "w1080"
+  },
+  {
+    "text": "your",
+    "start": 479.58,
+    "end": 480.45,
+    "id": "w1081"
+  },
+  {
+    "text": "memory",
+    "start": 480.45,
+    "end": 480.61,
+    "id": "w1082"
+  },
+  {
+    "text": "of",
+    "start": 480.61,
+    "end": 480.68,
+    "id": "w1083"
+  },
+  {
+    "text": "it",
+    "start": 480.88,
+    "end": 481.05,
+    "id": "w1084"
+  },
+  {
+    "text": "will",
+    "start": 481.05,
+    "end": 481.49,
+    "id": "w1085"
+  },
+  {
+    "text": "not.",
+    "start": 481.49,
+    "end": 482.16,
+    "id": "w1086"
+  },
+  {
+    "text": "And",
+    "start": 482.16,
+    "end": 482.65,
+    "id": "w1087"
+  },
+  {
+    "text": "if",
+    "start": 482.65,
+    "end": 482.66,
+    "id": "w1088"
+  },
+  {
+    "text": "you",
+    "start": 482.67,
+    "end": 482.89,
+    "id": "w1089"
+  },
+  {
+    "text": "changed",
+    "start": 483.08,
+    "end": 483.65,
+    "id": "w1090"
+  },
+  {
+    "text": "employers,",
+    "start": 483.65,
+    "end": 484.73,
+    "id": "w1091"
+  },
+  {
+    "text": "confirm",
+    "start": 484.73,
+    "end": 485.25,
+    "id": "w1092"
+  },
+  {
+    "text": "the",
+    "start": 485.25,
+    "end": 485.79,
+    "id": "w1093"
+  },
+  {
+    "text": "old",
+    "start": 485.79,
+    "end": 486.01,
+    "id": "w1094"
+  },
+  {
+    "text": "plan",
+    "start": 486.05,
+    "end": 486.42,
+    "id": "w1095"
+  },
+  {
+    "text": "was",
+    "start": 486.42,
+    "end": 486.72,
+    "id": "w1096"
+  },
+  {
+    "text": "actually",
+    "start": 486.72,
+    "end": 487.51,
+    "id": "w1097"
+  },
+  {
+    "text": "rolled",
+    "start": 487.51,
+    "end": 488.1,
+    "id": "w1098"
+  },
+  {
+    "text": "over,",
+    "start": 488.1,
+    "end": 488.56,
+    "id": "w1099"
+  },
+  {
+    "text": "not",
+    "start": 488.56,
+    "end": 489.04,
+    "id": "w1100"
+  },
+  {
+    "text": "stranded.",
+    "start": 489.04,
+    "end": 490.07,
+    "id": "w1101"
+  },
+  {
+    "text": "The",
+    "start": 490.07,
+    "end": 490.65,
+    "id": "w1102"
+  },
+  {
+    "text": "checklist,",
+    "start": 490.65,
+    "end": 491.14,
+    "id": "w1103"
+  },
+  {
+    "text": "max",
+    "start": 491.14,
+    "end": 491.35,
+    "id": "w1104"
+  },
+  {
+    "text": "the",
+    "start": 491.35,
+    "end": 491.55,
+    "id": "w1105"
+  },
+  {
+    "text": "401k,",
+    "start": 491.56,
+    "end": 492.4,
+    "id": "w1106"
+  },
+  {
+    "text": "claim",
+    "start": 492.4,
+    "end": 492.75,
+    "id": "w1107"
+  },
+  {
+    "text": "the",
+    "start": 492.75,
+    "end": 492.93,
+    "id": "w1108"
+  },
+  {
+    "text": "catch-up,",
+    "start": 492.98,
+    "end": 493.66,
+    "id": "w1109"
+  },
+  {
+    "text": "convert",
+    "start": 493.79,
+    "end": 494.15,
+    "id": "w1110"
+  },
+  {
+    "text": "to",
+    "start": 494.15,
+    "end": 494.29,
+    "id": "w1111"
+  },
+  {
+    "text": "the",
+    "start": 494.29,
+    "end": 494.5,
+    "id": "w1112"
+  },
+  {
+    "text": "top",
+    "start": 494.5,
+    "end": 494.71,
+    "id": "w1113"
+  },
+  {
+    "text": "of",
+    "start": 494.71,
+    "end": 494.8,
+    "id": "w1114"
+  },
+  {
+    "text": "the",
+    "start": 494.84,
+    "end": 495.06,
+    "id": "w1115"
+  },
+  {
+    "text": "bracket,",
+    "start": 495.06,
+    "end": 495.68,
+    "id": "w1116"
+  },
+  {
+    "text": "fund",
+    "start": 495.8,
+    "end": 495.97,
+    "id": "w1117"
+  },
+  {
+    "text": "the",
+    "start": 495.97,
+    "end": 496.24,
+    "id": "w1118"
+  },
+  {
+    "text": "HSA,",
+    "start": 496.24,
+    "end": 496.71,
+    "id": "w1119"
+  },
+  {
+    "text": "spend",
+    "start": 496.76,
+    "end": 497.19,
+    "id": "w1120"
+  },
+  {
+    "text": "the",
+    "start": 497.19,
+    "end": 497.47,
+    "id": "w1121"
+  },
+  {
+    "text": "FSA,",
+    "start": 497.47,
+    "end": 497.94,
+    "id": "w1122"
+  },
+  {
+    "text": "harvest",
+    "start": 497.94,
+    "end": 498.61,
+    "id": "w1123"
+  },
+  {
+    "text": "losses,",
+    "start": 498.61,
+    "end": 499.33,
+    "id": "w1124"
+  },
+  {
+    "text": "avoid",
+    "start": 499.33,
+    "end": 499.87,
+    "id": "w1125"
+  },
+  {
+    "text": "the",
+    "start": 499.87,
+    "end": 500.12,
+    "id": "w1126"
+  },
+  {
+    "text": "wash",
+    "start": 500.13,
+    "end": 500.51,
+    "id": "w1127"
+  },
+  {
+    "text": "sale,",
+    "start": 500.51,
+    "end": 501.08,
+    "id": "w1128"
+  },
+  {
+    "text": "use",
+    "start": 501.08,
+    "end": 501.16,
+    "id": "w1129"
+  },
+  {
+    "text": "the",
+    "start": 501.56,
+    "end": 501.64,
+    "id": "w1130"
+  },
+  {
+    "text": "0%",
+    "start": 501.64,
+    "end": 502.01,
+    "id": "w1131"
+  },
+  {
+    "text": "gains",
+    "start": 502.01,
+    "end": 502.38,
+    "id": "w1132"
+  },
+  {
+    "text": "bracket,",
+    "start": 502.51,
+    "end": 503.44,
+    "id": "w1133"
+  },
+  {
+    "text": "bunch",
+    "start": 503.44,
+    "end": 503.74,
+    "id": "w1134"
+  },
+  {
+    "text": "the",
+    "start": 503.74,
+    "end": 504.23,
+    "id": "w1135"
+  },
+  {
+    "text": "giving,",
+    "start": 504.23,
+    "end": 504.87,
+    "id": "w1136"
+  },
+  {
+    "text": "run",
+    "start": 504.87,
+    "end": 505.17,
+    "id": "w1137"
+  },
+  {
+    "text": "a",
+    "start": 505.17,
+    "end": 505.28,
+    "id": "w1138"
+  },
+  {
+    "text": "QCD,",
+    "start": 505.28,
+    "end": 505.69,
+    "id": "w1139"
+  },
+  {
+    "text": "check",
+    "start": 505.81,
+    "end": 506.3,
+    "id": "w1140"
+  },
+  {
+    "text": "the",
+    "start": 506.3,
+    "end": 506.61,
+    "id": "w1141"
+  },
+  {
+    "text": "safe",
+    "start": 506.61,
+    "end": 506.83,
+    "id": "w1142"
+  },
+  {
+    "text": "harbor",
+    "start": 507.37,
+    "end": 507.63,
+    "id": "w1143"
+  },
+  {
+    "text": "and",
+    "start": 507.7,
+    "end": 507.95,
+    "id": "w1144"
+  },
+  {
+    "text": "take",
+    "start": 507.95,
+    "end": 508.36,
+    "id": "w1145"
+  },
+  {
+    "text": "the",
+    "start": 508.36,
+    "end": 508.64,
+    "id": "w1146"
+  },
+  {
+    "text": "RMD,",
+    "start": 508.77,
+    "end": 509.17,
+    "id": "w1147"
+  },
+  {
+    "text": "12",
+    "start": 509.17,
+    "end": 509.79,
+    "id": "w1148"
+  },
+  {
+    "text": "moves,",
+    "start": 509.79,
+    "end": 510.43,
+    "id": "w1149"
+  },
+  {
+    "text": "5",
+    "start": 510.62,
+    "end": 510.82,
+    "id": "w1150"
+  },
+  {
+    "text": "weeks.",
+    "start": 510.82,
+    "end": 511.65,
+    "id": "w1151"
+  },
+  {
+    "text": "Most",
+    "start": 511.65,
+    "end": 512.25,
+    "id": "w1152"
+  },
+  {
+    "text": "of",
+    "start": 512.25,
+    "end": 512.48,
+    "id": "w1153"
+  },
+  {
+    "text": "them",
+    "start": 512.48,
+    "end": 512.95,
+    "id": "w1154"
+  },
+  {
+    "text": "are",
+    "start": 512.96,
+    "end": 513.32,
+    "id": "w1155"
+  },
+  {
+    "text": "one",
+    "start": 513.32,
+    "end": 513.68,
+    "id": "w1156"
+  },
+  {
+    "text": "phone",
+    "start": 513.68,
+    "end": 514.28,
+    "id": "w1157"
+  },
+  {
+    "text": "call",
+    "start": 514.28,
+    "end": 514.76,
+    "id": "w1158"
+  },
+  {
+    "text": "or",
+    "start": 514.76,
+    "end": 514.85,
+    "id": "w1159"
+  },
+  {
+    "text": "one",
+    "start": 514.85,
+    "end": 515.39,
+    "id": "w1160"
+  },
+  {
+    "text": "login.",
+    "start": 515.39,
+    "end": 516.36,
+    "id": "w1161"
+  },
+  {
+    "text": "Nothing",
+    "start": 516.36,
+    "end": 516.85,
+    "id": "w1162"
+  },
+  {
+    "text": "here",
+    "start": 516.85,
+    "end": 517.09,
+    "id": "w1163"
+  },
+  {
+    "text": "is",
+    "start": 517.09,
+    "end": 517.28,
+    "id": "w1164"
+  },
+  {
+    "text": "financial",
+    "start": 517.28,
+    "end": 517.83,
+    "id": "w1165"
+  },
+  {
+    "text": "advice,",
+    "start": 517.83,
+    "end": 518.31,
+    "id": "w1166"
+  },
+  {
+    "text": "and",
+    "start": 518.45,
+    "end": 518.56,
+    "id": "w1167"
+  },
+  {
+    "text": "none",
+    "start": 518.56,
+    "end": 518.83,
+    "id": "w1168"
+  },
+  {
+    "text": "of",
+    "start": 518.83,
+    "end": 518.96,
+    "id": "w1169"
+  },
+  {
+    "text": "it",
+    "start": 518.96,
+    "end": 519.09,
+    "id": "w1170"
+  },
+  {
+    "text": "is",
+    "start": 519.09,
+    "end": 519.22,
+    "id": "w1171"
+  },
+  {
+    "text": "worth",
+    "start": 519.22,
+    "end": 519.45,
+    "id": "w1172"
+  },
+  {
+    "text": "doing",
+    "start": 519.45,
+    "end": 519.99,
+    "id": "w1173"
+  },
+  {
+    "text": "without",
+    "start": 519.99,
+    "end": 520.35,
+    "id": "w1174"
+  },
+  {
+    "text": "checking",
+    "start": 520.35,
+    "end": 520.89,
+    "id": "w1175"
+  },
+  {
+    "text": "your",
+    "start": 520.89,
+    "end": 521.24,
+    "id": "w1176"
+  },
+  {
+    "text": "own",
+    "start": 521.24,
+    "end": 521.73,
+    "id": "w1177"
+  },
+  {
+    "text": "numbers,",
+    "start": 521.73,
+    "end": 522.24,
+    "id": "w1178"
+  },
+  {
+    "text": "your",
+    "start": 522.24,
+    "end": 522.57,
+    "id": "w1179"
+  },
+  {
+    "text": "plan",
+    "start": 522.57,
+    "end": 522.9,
+    "id": "w1180"
+  },
+  {
+    "text": "rules,",
+    "start": 522.9,
+    "end": 523.48,
+    "id": "w1181"
+  },
+  {
+    "text": "and",
+    "start": 523.48,
+    "end": 523.73,
+    "id": "w1182"
+  },
+  {
+    "text": "your",
+    "start": 523.73,
+    "end": 524.01,
+    "id": "w1183"
+  },
+  {
+    "text": "bracket.",
+    "start": 524.06,
+    "end": 524.96,
+    "id": "w1184"
+  },
+  {
+    "text": "But",
+    "start": 524.96,
+    "end": 525.22,
+    "id": "w1185"
+  },
+  {
+    "text": "the",
+    "start": 525.22,
+    "end": 525.48,
+    "id": "w1186"
+  },
+  {
+    "text": "calendar",
+    "start": 525.48,
+    "end": 526.04,
+    "id": "w1187"
+  },
+  {
+    "text": "is",
+    "start": 526.04,
+    "end": 526.19,
+    "id": "w1188"
+  },
+  {
+    "text": "not",
+    "start": 526.19,
+    "end": 526.42,
+    "id": "w1189"
+  },
+  {
+    "text": "waiting.",
+    "start": 526.42,
+    "end": 527.24,
+    "id": "w1190"
+  },
+  {
+    "text": "Pick",
+    "start": 527.55,
+    "end": 527.59,
+    "id": "w1191"
+  },
+  {
+    "text": "the",
+    "start": 527.73,
+    "end": 527.85,
+    "id": "w1192"
+  },
+  {
+    "text": "two",
+    "start": 527.85,
+    "end": 527.96,
+    "id": "w1193"
+  },
+  {
+    "text": "moves",
+    "start": 528.16,
+    "end": 528.55,
+    "id": "w1194"
+  },
+  {
+    "text": "that",
+    "start": 528.55,
+    "end": 528.9,
+    "id": "w1195"
+  },
+  {
+    "text": "apply",
+    "start": 528.9,
+    "end": 529.34,
+    "id": "w1196"
+  },
+  {
+    "text": "to",
+    "start": 529.34,
+    "end": 529.51,
+    "id": "w1197"
+  },
+  {
+    "text": "you",
+    "start": 529.51,
+    "end": 529.77,
+    "id": "w1198"
+  },
+  {
+    "text": "and",
+    "start": 529.77,
+    "end": 530.01,
+    "id": "w1199"
+  },
+  {
+    "text": "do",
+    "start": 530.07,
+    "end": 530.2,
+    "id": "w1200"
+  },
+  {
+    "text": "them",
+    "start": 530.2,
+    "end": 530.33,
+    "id": "w1201"
+  },
+  {
+    "text": "this",
+    "start": 530.87,
+    "end": 530.9,
+    "id": "w1202"
+  },
+  {
+    "text": "week.",
+    "start": 530.9,
+    "end": 531.6,
+    "id": "w1203"
+  },
+  {
+    "text": "for",
+    "start": 531.6,
+    "end": 531.845,
+    "id": "w1204"
+  },
+  {
+    "text": "more",
+    "start": 531.845,
+    "end": 532.09,
+    "id": "w1205"
+  },
+  {
+    "text": "money",
+    "start": 532.09,
+    "end": 532.34,
+    "id": "w1206"
+  },
+  {
+    "text": "moves",
+    "start": 532.52,
+    "end": 532.73,
+    "id": "w1207"
+  },
+  {
+    "text": "that",
+    "start": 532.73,
+    "end": 532.99,
+    "id": "w1208"
+  },
+  {
+    "text": "actually",
+    "start": 533,
+    "end": 533.54,
+    "id": "w1209"
+  },
+  {
+    "text": "work.",
+    "start": 533.54,
+    "end": 534,
+    "id": "w1210"
+  }
+]

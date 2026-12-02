@@ -1,0 +1,126 @@
+<template>
+  <style>
+    :root { --navy:#0A1628; --navy2:#0F1F38; --line:#1E3050; --gold:#D4AF37; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    #root { position:absolute; inset:0; overflow:hidden; background:var(--navy); color:#fff;
+      font-family:Inter,system-ui,sans-serif; }
+    .bg { position:absolute; inset:-8%; background:
+        radial-gradient(46% 42% at 78% 18%, rgba(212,175,55,.16), transparent 70%),
+        radial-gradient(50% 46% at 8% 92%, rgba(35,70,130,.34), transparent 72%),
+        linear-gradient(160deg,#0C1A2F 0%,#0A1628 46%,#081221 100%); }
+    .grid { position:absolute; inset:0; opacity:.5;
+      background-image:radial-gradient(rgba(120,150,200,.22) 1px, transparent 1px);
+      background-size:46px 46px; mask-image:radial-gradient(60% 60% at 50% 45%,#000 35%,transparent 100%); }
+    .vign { position:absolute; inset:0; box-shadow:inset 0 0 340px 120px rgba(0,0,0,.62); }
+    .cam { position:absolute; inset:0; }
+
+    .kick { position:absolute; left:140px; top:236px; font-size:28px; font-weight:800;
+      letter-spacing:.26em; color:var(--gold); display:flex; align-items:center; gap:20px; }
+    .kick-rule { display:block; width:86px; height:3px; background:var(--gold); opacity:.55; }
+    .head { position:absolute; left:140px; right:900px; top:296px; font-size:92px; font-weight:800;
+      line-height:1.0; letter-spacing:-.035em; }
+    .head.sm { font-size:74px; }
+    .points { position:absolute; left:144px; top:540px; width:790px; list-style:none; }
+    .points li { display:flex; gap:20px; align-items:flex-start; margin-bottom:26px; }
+    .pip { flex:0 0 12px; width:12px; height:12px; margin-top:16px; border-radius:3px; background:var(--gold); }
+    .pt { font-size:37px; font-weight:600; color:#DCE6F5; line-height:1.28; }
+
+    .card { position:absolute; right:110px; top:238px; width:760px; height:600px; border-radius:26px;
+      background:linear-gradient(165deg,rgba(24,42,70,.92),rgba(11,23,41,.96));
+      border:1px solid rgba(212,175,55,.26); box-shadow:0 40px 90px rgba(0,0,0,.45);
+      padding:38px 44px 26px; overflow:hidden; }
+    .card-top { display:flex; justify-content:space-between; align-items:center; }
+    .card-kicker { font-size:28px; font-weight:800; letter-spacing:.16em; color:#8FA6C6; }
+    .card-brand { font-size:28px; font-weight:700; color:rgba(212,175,55,.75); }
+    .stat { margin-top:26px; font-weight:800; letter-spacing:-.045em; color:var(--gold);
+      font-variant-numeric:tabular-nums; line-height:1; }
+    .stat.words { display:flex; flex-direction:column; gap:4px; }
+    .stat.words .suffix { font-size:.56em; color:#fff; letter-spacing:-.02em; }
+    .chart { position:absolute; left:44px; right:44px; bottom:18px; width:calc(100% - 88px); height:300px; }
+    .bar { fill:var(--gold); }
+    .bar-bg { fill:#7F94B8; }
+    .bar-v { fill:#9FB4D4; font-size:32px; font-weight:700; }
+    .ring-pct { fill:var(--gold); font-size:62px; font-weight:800; }
+    .ring-cap { fill:#8FA6C6; font-size:32px; font-weight:700; letter-spacing:.1em; }
+    .grid-line { stroke:#22345A; stroke-width:2; }
+    .path { stroke:var(--gold); stroke-width:6; stroke-linecap:round; stroke-linejoin:round; }
+    .dot { fill:#fff; }
+    .chart-note { fill:#93A8C8; font-size:32px; font-weight:600; }
+    .stack-s { fill:var(--gold); opacity:.9; }
+    .arc { fill:none; }
+    .drain-b { fill:var(--gold); opacity:.92; }
+    .tri-dot { fill:#1A2A4A; }
+    .tri-check { stroke:var(--gold); stroke-width:3.4; stroke-linecap:round; }
+    .tri-t { fill:#E4EDFA; font-size:32px; font-weight:600; }
+    .flow-a,.flow-b { fill:rgba(212,175,55,.14); stroke:var(--gold); stroke-width:2.5; }
+    .flow-l { fill:#fff; font-size:32px; font-weight:800; letter-spacing:.1em; }
+    .flow-line,.flow-line2 { stroke:var(--gold); stroke-width:3; stroke-dasharray:7 7; }
+    .flow-cap { fill:#93A8C8; font-size:32px; font-weight:600; }
+    .tl-line { stroke:#33476B; stroke-width:4; }
+    .tl-window { stroke:var(--gold); stroke-width:12; opacity:.28; stroke-linecap:round; }
+    .tl-mark line { stroke:#fff; stroke-width:4; }
+    .tl-mark text { fill:#fff; font-size:32px; font-weight:800; letter-spacing:.1em; }
+    .tl-l { fill:#93A8C8; font-size:32px; font-weight:700; }
+
+    .chips { position:absolute; left:140px; top:520px; width:820px; display:flex; flex-wrap:wrap; gap:18px; }
+    .chip { font-size:32px; font-weight:700; color:#E7EFFA; padding:16px 26px; border-radius:12px;
+      background:rgba(26,42,74,.85); border:1px solid #2A3E64; }
+
+    .rail { position:absolute; left:140px; right:110px; bottom:64px; display:flex; align-items:center; gap:28px; }
+    .rail-label { font-size:28px; font-weight:800; letter-spacing:.2em; color:#7E93B4; white-space:nowrap; }
+    .ticks { flex:1; display:flex; gap:7px; }
+    .tick { flex:1; height:5px; border-radius:3px; background:#1D2F4D; }
+    .tick.done { background:#4A5F86; }
+    .tick.on { background:var(--gold); box-shadow:0 0 18px rgba(212,175,55,.7); }
+
+    .bumper-panel { position:absolute; inset:0; background:linear-gradient(120deg,#D4AF37 0%,#B8912A 100%); }
+    .bumper-inner { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center; padding-left:150px; }
+    .bumper-num { font-size:200px; font-weight:800; line-height:.85; color:rgba(10,22,40,.28); letter-spacing:-.05em; }
+    .bumper-word { font-size:118px; font-weight:800; color:#0A1628; letter-spacing:-.04em; margin-top:8px; }
+    .bumper-sub { font-size:34px; font-weight:600; color:rgba(10,22,40,.78); margin-top:22px; max-width:1100px; }
+
+    .check-grid { position:absolute; left:140px; top:380px; right:110px; display:grid; grid-template-columns:1fr 1fr; gap:20px 60px; }
+    .check-item { display:flex; align-items:center; gap:20px; font-size:33px; font-weight:600; color:#E7EFFA; }
+    .check-item svg { width:38px; height:38px; flex:0 0 38px; }
+
+    .outro-wrap { position:absolute; left:140px; top:230px; right:140px; }
+    .brand-mark { display:flex; align-items:center; gap:18px; font-size:30px; font-weight:800; letter-spacing:.02em; color:#fff; }
+    .bm-signal { width:16px; height:16px; border-radius:50%; background:var(--gold); box-shadow:0 0 22px rgba(212,175,55,.9); }
+    .outro-wrap .head { position:relative; left:0; right:auto; top:0; margin-top:44px; font-size:104px; }
+    .outro-wrap .points { position:relative; left:0; top:0; margin-top:38px; width:auto; }
+    .disclaimer { margin-top:44px; font-size:28px; line-height:1.5; color:#8497B4; max-width:1180px; }
+
+    .shutter { position:absolute; left:0; top:0; bottom:0; width:220px; background:var(--gold); opacity:0; z-index:60; }
+
+    #root[data-r="1"] .bg{background:radial-gradient(46% 42% at 24% 20%,rgba(212,175,55,.14),transparent 70%),radial-gradient(50% 46% at 92% 88%,rgba(35,70,130,.3),transparent 72%),linear-gradient(160deg,#0C1A2F,#0A1628 46%,#081221)}
+  </style>
+  <div id="root" data-composition-id="s15" data-width="1920" data-height="1080">
+    <div class="bg"></div>
+    <div class="grid"></div>
+    <div class="cam">
+      <div class="bumper-panel"></div>
+      <div class="bumper-inner">
+        <div class="bumper-num">05</div>
+        <div class="bumper-word">Housekeeping</div>
+        <div class="bumper-sub">The boring moves that prevent the expensive mistakes.</div>
+      </div>
+    </div>
+    <div class="vign"></div>
+    <div class="shutter"></div>
+  </div>
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      tl.fromTo(".bumper-panel", {xPercent:-100}, {xPercent:0, duration:.42, ease:"power4.out"}, 0);
+      tl.fromTo(".bumper-num", {opacity:0, x:-60}, {opacity:1, x:0, duration:.5, ease:"power3.out"}, .12);
+      tl.fromTo(".bumper-word", {opacity:0, y:30}, {opacity:1, y:0, duration:.55, ease:"power3.out"}, .2);
+      tl.fromTo(".bumper-sub", {opacity:0, y:18}, {opacity:1, y:0, duration:.5, ease:"power2.out"}, .36);
+      tl.to(".cam", {scale:1.05, x:-14, y:-8, duration:6.653, ease:"none"}, 0);
+      tl.fromTo(".shutter", {x:-260, opacity:1}, {x:1960, opacity:1, duration:.30, ease:"power2.inOut"}, 0);
+      tl.set(".shutter", {opacity:0}, .32);
+      tl.seek(0);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["s15"] = tl;
+    })();
+  </script>
+</template>

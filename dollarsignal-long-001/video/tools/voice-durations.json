@@ -1,0 +1,99 @@
+{
+  "voice": "am_michael",
+  "speed": 0.94,
+  "total": 505.66,
+  "segments": [
+    {
+      "id": "s00",
+      "seconds": 16.597
+    },
+    {
+      "id": "s01",
+      "seconds": 16.235
+    },
+    {
+      "id": "s02",
+      "seconds": 26.069
+    },
+    {
+      "id": "s03",
+      "seconds": 28.032
+    },
+    {
+      "id": "s04",
+      "seconds": 24.555
+    },
+    {
+      "id": "s05",
+      "seconds": 4.8
+    },
+    {
+      "id": "s06",
+      "seconds": 33.445
+    },
+    {
+      "id": "s07",
+      "seconds": 28.971
+    },
+    {
+      "id": "s08",
+      "seconds": 6.229
+    },
+    {
+      "id": "s09",
+      "seconds": 29.355
+    },
+    {
+      "id": "s10",
+      "seconds": 24.832
+    },
+    {
+      "id": "s11",
+      "seconds": 25.365
+    },
+    {
+      "id": "s12",
+      "seconds": 3.499
+    },
+    {
+      "id": "s13",
+      "seconds": 29.312
+    },
+    {
+      "id": "s14",
+      "seconds": 29.227
+    },
+    {
+      "id": "s15",
+      "seconds": 5.483
+    },
+    {
+      "id": "s16",
+      "seconds": 27.499
+    },
+    {
+      "id": "s17",
+      "seconds": 28.139
+    },
+    {
+      "id": "s20",
+      "seconds": 26.133
+    },
+    {
+      "id": "s21",
+      "seconds": 24.875
+    },
+    {
+      "id": "s22",
+      "seconds": 24.427
+    },
+    {
+      "id": "s18",
+      "seconds": 24.448
+    },
+    {
+      "id": "s19",
+      "seconds": 18.133
+    }
+  ]
+}
