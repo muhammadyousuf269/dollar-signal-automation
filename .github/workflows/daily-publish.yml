@@ -37,11 +37,6 @@ jobs:
     # On free CPU this job will be SLOWER. Targeting 720p + shorter output for the
     # automated batch. timeout is a safeguard, not a guarantee. NOT yet measured on a runner.
     timeout-minutes: 55
-    strategy:
-      fail-fast: false
-      # one job per generated video; wire matrix from generated slugs when ready
-      matrix:
-        kind: [long, short]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
