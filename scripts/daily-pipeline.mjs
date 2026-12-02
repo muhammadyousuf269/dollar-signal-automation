@@ -46,7 +46,7 @@ function buildOne({ slug, doc }) {
   if (doc) writeFileSync(scriptPath, JSON.stringify(doc, null, 2));
   if (!existsSync(scriptPath)) throw new Error("no script.json for job " + slug);
 
-  run("node", ["tools/gen_voice.py"], video);
+  run("node", ["tools/gen_voice.mjs"], video);
   run("node", ["tools/build.mjs"], video);
   run("node", ["tools/make-full-voice.mjs"], video);
   run("npx", ["--yes", "hyperframes@0.10.2", "transcribe", "assets/voice/final/full.wav", "-d", ".", "--engine", "whisper", "--model", "small.en", "--language", "en"], video);
