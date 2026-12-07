@@ -1,0 +1,45 @@
+name: Retry YouTube Upload
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'CI run id that produced the rendered-<slug> artifact (e.g. 47852464252)'
+        required: true
+        type: string
+      slug:
+        description: 'Job slug to upload (e.g. 2026-12-07-2026-fsa)'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ONLY_SLUG: ${{ inputs.slug }}
+      UPLOAD_ONLY: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: pip install google-auth google-auth-oauthlib google-api-python-client httplib2
+      - name: Download rendered artifact from prior run
+        uses: actions/download-artifact@v4
+        with:
+          name: rendered-${{ inputs.slug }}
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: ${{ runner.temp }}/daily-jobs
+      - name: Publish to YouTube
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+        run: node scripts/daily-pipeline.mjs

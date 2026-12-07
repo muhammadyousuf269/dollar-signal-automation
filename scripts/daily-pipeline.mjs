@@ -104,21 +104,42 @@ function buildOne({ slug, doc }) {
   // ---- public upload + custom thumbnail ----
   // Requires python youtube_upload.py + 3 GitHub Secrets. Wired here; runs on CI.
   // Thumbnail: render a 1280x720 still (thumbnails/*) then `python youtube_upload.py thumbnail <id> <img>`.
+  //
+  // Upload failures are recorded (not thrown) so one quota/auth failure does
+  // not abort the remaining slugs in the same run; the rendered mp4 + metadata
+  // stay on disk so a later retry (retry-upload.yml) can publish without re-rendering.
   const upload = join(REPO, "youtube_upload.py");
+  let uploadOk = true;
+  let uploadErr = null;
   if (!RENDER_ONLY && existsSync(upload)) {
     if (!env.YOUTUBE_CLIENT_ID || !env.YOUTUBE_TOKEN) {
       throw new Error("upload requested but YOUTUBE_CLIENT_ID/YOUTUBE_TOKEN are empty — add the 3 GitHub Secrets");
     }
     if (!existsSync(mp4)) throw new Error("rendered.mp4 missing for " + slug + " — run the render stage first");
     const tags = (meta.tags || []).join(",");
-    run("python", [upload, "upload", mp4, meta.title || slug, meta.description || "", tags], REPO); // public default
+    try {
+      run("python", [upload, "upload", mp4, meta.title || slug, meta.description || "", tags], REPO); // public default
+    } catch (e) {
+      uploadOk = false;
+      uploadErr = (e && e.message) ? e.message : String(e);
+      console.error(`✗ UPLOAD FAILED for ${slug}: ${uploadErr}`);
+      console.error(`  rendered mp4 kept at: ${mp4}`);
+      console.error(`  retry later with: retry-upload.yml (run_id + slug=${slug})`);
+    }
   } else if (!RENDER_ONLY) {
     console.log("[warn] youtube_upload.py not found; skipping upload for", slug);
   } else {
     console.log("[render-only] skipping upload for", slug);
   }
 
-  return { slug, mp4, meta };
+  // Persist upload status next to the rendered mp4 so retries / audits can see it.
+  if (!RENDER_ONLY) {
+    try {
+      writeFileSync(join(video, "upload-status.json"), JSON.stringify({ slug, ok: uploadOk, error: uploadErr, at: new Date().toISOString() }, null, 2));
+    } catch (_) {}
+  }
+
+  return { slug, mp4, meta, uploadOk, uploadErr };
 }
 
 function main() {
@@ -138,17 +159,33 @@ function main() {
   }
   console.log("jobs:", slugs.join(", ") || "(none)");
   const results = [];
+  const failedUploads = [];
   for (const slug of slugs) {
     const sp = join(JOBS, slug, "script.json");
     if (!existsSync(sp)) { console.log("skip (no script.json):", slug); continue; }
     const doc = JSON.parse(readFileSync(sp, "utf8"));
-    results.push(buildOne({ slug, doc }));
+    let r;
+    try {
+      r = buildOne({ slug, doc });
+    } catch (e) {
+      // A render-stage failure aborts this slug; record and continue to the rest.
+      console.error(`✗ BUILD FAILED for ${slug}:`, e && e.message ? e.message : e);
+      failedUploads.push({ slug, stage: "render", error: String(e && e.message ? e.message : e) });
+      continue;
+    }
+    results.push(r);
+    if (r && r.uploadOk === false) failedUploads.push({ slug, stage: "upload", error: r.uploadErr });
   }
   if (slugs.length === 0 || results.length === 0) {
     console.error("no jobs processed — check the jobs dir / ONLY_SLUG filter");
     process.exit(1);
   }
   console.log("done:", results.length, "job(s).");
+  if (failedUploads.length) {
+    console.error("\nFAILED UPLOADS (retriable via retry-upload.yml):", failedUploads.length);
+    for (const f of failedUploads) console.error(`  - ${f.slug} [${f.stage}]: ${f.error}`);
+    process.exit(1);
+  }
 }
 
 main();
