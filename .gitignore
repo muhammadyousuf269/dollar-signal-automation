@@ -27,6 +27,9 @@ PUT_CLIENT_SECRET_HERE.txt
 *.mp4check/
 .mp4check/
 
+# Source music bed is a pipeline input, not generated output
+!dollarsignal-long-001/video/assets/bgm/track.mp3
+
 # HyperFrames artifacts
 .hyperframes/
 hyperframes.lock.json
