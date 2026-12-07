@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: '20' }
+        with: { node-version: '22' }
       - id: gen
         run: |
           node scripts/gen-scripts.mjs "$RUNNER_TEMP/daily-jobs"
@@ -41,8 +41,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
+      # HyperFrames 0.10.x refuses to run on Node < 22.19 (node_version_unsupported).
       - uses: actions/setup-node@v4
-        with: { node-version: '20' }
+        with: { node-version: '22' }
       - uses: FedericoCarboni/setup-ffmpeg@v3
       - run: pip install kokoro-onnx soundfile espeakng-loader google-auth google-auth-oauthlib google-api-python-client httplib2
       - run: npx --yes playwright@latest install --with-deps chromium

@@ -60,6 +60,14 @@ const workers = Array.from({ length: 3 }, worker);
 await Promise.all(workers);
 
 results.sort((a, b) => script.segments.findIndex((s) => s.id === a.id) - script.segments.findIndex((s) => s.id === b.id));
+const done = new Set(results.map((r) => r.id));
+const missing = script.segments.filter((s) => !done.has(s.id)).map((s) => s.id);
+if (missing.length) {
+  // Do not let a failed TTS run look like success: build.mjs would fall back to 24s
+  // per scene and make-full-voice.mjs would then die on the missing WAVs.
+  console.error(`TTS FAILED for ${missing.length}/${script.segments.length} segment(s): ${missing.join(", ")}`);
+  process.exit(1);
+}
 const total = results.reduce((s, r) => s + r.seconds, 0);
 writeFileSync(join(root, "tools", "voice-durations.json"), JSON.stringify({ voice: VOICE, speed: SPEED, total: Number(total.toFixed(3)), segments: results }, null, 2));
 console.log("segments", results.length, "total voice", total.toFixed(1) + "s");
