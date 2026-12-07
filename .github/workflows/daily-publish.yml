@@ -61,10 +61,14 @@ jobs:
           path: ${{ runner.temp }}/daily-jobs
       - name: Render
         run: node scripts/daily-pipeline.mjs
+      # Keep only this slug in the jobs dir so the artifact preserves the slug
+      # wrapper (upload-artifact strips the last path component on download).
+      - name: Isolate slug
+        run: find "${{ runner.temp }}/daily-jobs" -mindepth 1 -maxdepth 1 ! -name "${{ matrix.slug }}" -exec rm -rf {} +
       - uses: actions/upload-artifact@v4
         with:
           name: rendered-${{ matrix.slug }}
-          path: ${{ runner.temp }}/daily-jobs/${{ matrix.slug }}
+          path: ${{ runner.temp }}/daily-jobs
           if-no-files-found: error
 
   upload:
