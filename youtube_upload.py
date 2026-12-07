@@ -304,6 +304,8 @@ if __name__ == "__main__":
             tags=tags
         )
         print(json.dumps(result, indent=2))
+        if not result.get("success"):
+            sys.exit(1)
 
     elif command == "thumbnail":
         if len(sys.argv) < 4:
