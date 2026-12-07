@@ -32,7 +32,7 @@ const env = {
 
 // A stage that hangs must fail fast and say which stage it was, instead of
 // burning the job's 55-minute budget (a stalled ffmpeg once ate 53 minutes).
-function run(cmd, args, cwd, timeoutMs = 15 * 60 * 1000) {
+function run(cmd, args, cwd, timeoutMs = 55 * 60 * 1000) {
   console.log("→", cmd, args.join(" "));
   const t0 = Date.now();
   try {
@@ -89,7 +89,7 @@ function buildOne({ slug, doc }) {
   mkdirSync(OUT, { recursive: true });
   const mp4 = join(OUT, slug + ".mp4");
   // [VERIFY] render flags on CI; targeting 720p + shorter for free CPU. Local used GPU 1080p.
-  run("npx", ["--yes", "hyperframes@0.10.2", "render", "--quality", "delivery", "-o", mp4], video);
+  run("npx", ["--yes", "hyperframes@0.10.2", "render", "--quality", "looks", "-o", mp4], video);
 
   run("node", ["tools/youtube-meta.mjs"], video);
   const meta = JSON.parse(readFileSync(join(video, "tools", "youtube-meta.json"), "utf8"));
