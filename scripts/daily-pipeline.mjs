@@ -30,9 +30,30 @@ const env = {
   YOUTUBE_TOKEN: process.env.YOUTUBE_TOKEN || "",
 };
 
-function run(cmd, args, cwd) {
+// A stage that hangs must fail fast and say which stage it was, instead of
+// burning the job's 55-minute budget (a stalled ffmpeg once ate 53 minutes).
+function run(cmd, args, cwd, timeoutMs = 15 * 60 * 1000) {
   console.log("→", cmd, args.join(" "));
-  execFileSync(cmd, args, { cwd, stdio: "inherit", env, shell: process.platform === "win32" });
+  const t0 = Date.now();
+  try {
+    execFileSync(cmd, args, {
+      cwd,
+      stdio: "inherit",
+      env,
+      shell: process.platform === "win32",
+      timeout: timeoutMs,
+      killSignal: "SIGKILL",
+    });
+  } catch (e) {
+    const secs = ((Date.now() - t0) / 1000).toFixed(1);
+    if (e.signal === "SIGKILL" || e.code === "ETIMEDOUT") {
+      console.error(`✗ TIMEOUT after ${timeoutMs / 1000}s (ran ${secs}s): ${cmd} ${args[0]}`);
+    } else {
+      console.error(`✗ FAILED after ${secs}s: ${cmd} ${args.join(" ")}`);
+    }
+    throw e;
+  }
+  console.log(`  ✓ ${cmd} ${args[0]} ${((Date.now() - t0) / 1000).toFixed(1)}s`);
 }
 
 function buildOne({ slug, doc }) {

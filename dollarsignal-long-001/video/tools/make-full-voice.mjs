@@ -15,7 +15,7 @@ for (const s of tl.segments) {
   execFileSync(
     "ffmpeg",
     [
-      "-v", "error", "-y",
+      "-v", "error", "-nostdin", "-y",
       "-i", join(root, "assets", "voice", "raw", s.id + ".wav"),
       "-af", "loudnorm=I=-16:TP=-1.5:LRA=9,aresample=48000",
       "-ac", "1",
@@ -37,7 +37,7 @@ const filter = `${filters.join(";")};${mix}amix=inputs=${tl.segments.length}:nor
 
 execFileSync(
   "ffmpeg",
-  ["-v", "error", "-y", ...inputs, "-filter_complex", filter, "-map", "[out]", "-ac", "1", "-ar", "48000", join(finalDir, "full.wav")],
+  ["-v", "error", "-nostdin", "-y", ...inputs, "-filter_complex", filter, "-map", "[out]", "-ac", "1", "-ar", "48000", join(finalDir, "full.wav")],
   { stdio: "inherit", maxBuffer: 1 << 26 }
 );
 
