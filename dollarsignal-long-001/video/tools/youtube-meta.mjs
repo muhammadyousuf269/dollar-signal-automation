@@ -1,12 +1,17 @@
 // Builds the YouTube title, description (with real chapter timestamps) and tags
 // from the same timeline the video renders from.
+//
+// Everything here is derived from THIS job's script.json: the pipeline runs one
+// job per topic, so a hardcoded title/description would publish every video in
+// the day with identical metadata.
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const root = process.cwd();
 const tl = JSON.parse(readFileSync(join(root, "tools", "timeline.json"), "utf8"));
 const script = JSON.parse(readFileSync(join(root, "..", "script.json"), "utf8"));
-const byId = new Map(script.segments.map((s) => [s.id, s]));
+const segs = script.segments || [];
+const byId = new Map(segs.map((s) => [s.id, s]));
 
 const stamp = (s) => {
   const m = Math.floor(s / 60);
@@ -14,52 +19,86 @@ const stamp = (s) => {
   return `${m}:${String(sec).padStart(2, "0")}`;
 };
 
-const chapters = tl.segments
-  .filter((s) => {
-    const d = byId.get(s.id);
-    return d.kind === "move" || d.kind === "timeline" || d.kind === "note" || d.kind === "checklist" || d.kind === "open";
-  })
+const title = (script.title || segs[0]?.headline || "DollarSignal").trim();
+
+const disclaimer =
+  script.disclaimer ||
+  segs.find((s) => s.disclaimer)?.disclaimer ||
+  "For educational and informational purposes only. This is not financial advice.";
+
+// One readable label per scene; structural scenes get a section name.
+function label(d) {
+  if (!d) return null;
+  if (d.kind === "open") return "Start here";
+  if (d.kind === "outro") return "Subscribe";
+  if (d.kind === "roadmap") return "What we cover";
+  if (d.kind === "checklist") return "Key takeaways";
+  if (typeof d.move === "number") return `${d.move}. ${d.headline}`;
+  return d.headline || null;
+}
+
+// YouTube only honours a chapter list when the video is long enough for each
+// chapter to be >= 10s; shorts get no chapter block instead of a bogus one.
+const total = Number(tl.total) || 0;
+const chapters = (total >= 60 ? tl.segments : [])
   .map((s) => {
-    const d = byId.get(s.id);
-    const label =
-      d.kind === "open"
-        ? "Start here"
-        : d.kind === "checklist"
-        ? "The 12-move checklist"
-        : d.kind === "note"
-        ? d.headline
-        : `Move ${d.move}: ${d.headline}`;
-    return `${stamp(s.start)} ${label}`;
-  });
+    const l = label(byId.get(s.id));
+    return l ? `${stamp(s.start)} ${l}` : null;
+  })
+  .filter(Boolean);
+const useChapters = chapters.length >= 3 && chapters[0].startsWith("0:00");
 
-const description = `${chapters.join("\n")}
+// The figures on screen, taken from this script (already self-checked against
+// verified-facts.json by gen-scripts.mjs).
+const figures = segs
+  .filter((s) => s.kind !== "open" && s.headline && s.stat && String(s.stat.value ?? "").length)
+  .map((s) => `• ${s.headline}: ${s.stat.value}${s.stat.suffix || ""}`);
 
-Twelve year-end tax moves, in the order that matters, with the 2026 figures:
-401(k) employee limit $24,500; ages 60-63 total $35,750; HSA family $8,750; health FSA $3,400 with a $680 carryover cap; capital losses $3,000 against ordinary income; QCD $111,000 from age 70 1/2; RMD age 73; estimated-tax safe harbor 90% / 100% / 110%.
+// Hashtags from the topic words only: "401(k)" -> #401k, and filler verbs like
+// "use"/"spend"/"max" would otherwise produce useless tags.
+const STOPWORDS = new Set([
+  "your", "the", "and", "for", "with", "that", "you", "its", "from",
+  "2026", "2027", "use", "spend", "max", "down", "up", "how", "what", "why",
+  "basics", "rules", "guide", "best", "top", "new", "get", "save",
+]);
+const topicWords = ((script.title || "").toLowerCase().replace(/[()]/g, "").match(/[a-z0-9]{3,}/g) || []).filter(
+  (w) => !STOPWORDS.has(w)
+);
+const hashtags = [
+  "#DollarSignal",
+  "#PersonalFinance",
+  ...topicWords.slice(0, 2).map((w) => "#" + w[0].toUpperCase() + w.slice(1)),
+];
 
-For educational and informational purposes only. This is not financial advice. Always consult a qualified financial advisor before making investment decisions.
+const description = [
+  useChapters ? chapters.join("\n") : "",
+  figures.length ? `The verified 2026 figures in this video:\n${figures.join("\n")}` : "",
+  disclaimer,
+  hashtags.join(" "),
+]
+  .filter(Boolean)
+  .join("\n\n");
 
-#PersonalFinance #Taxes #401k #HSA #YearEnd`;
+// Tags: the topic itself, every headline on screen, plus a couple of anchors.
+// Section headings make noise as tags; the on-screen headlines are the keywords.
+const STRUCTURAL = new Set(["start here", "subscribe", "key takeaways", "what we cover", "the facts that matter", "verified 2026"]);
 
-const meta = {
-  title: "12 Year-End Tax Moves That Cut Your 2026 Bill",
-  description,
-  tags: [
-    "year end tax planning",
-    "2026 tax changes",
-    "401k limit 2026",
-    "super catch up 401k",
-    "HSA limit 2026",
-    "tax loss harvesting",
-    "wash sale rule",
-    "donor advised fund",
-    "qualified charitable distribution",
-    "required minimum distribution",
-    "estimated taxes safe harbor",
-    "personal finance",
-  ],
-};
+const tags = [
+  ...new Set(
+    [
+      title.toLowerCase(),
+      ...segs
+        .map((s) => (s.headline || "").toLowerCase())
+        .filter((h) => h.length > 3 && !STRUCTURAL.has(h)),
+      "2026 tax planning",
+      "personal finance",
+      "dollarsignal",
+    ].filter(Boolean)
+  ),
+].slice(0, 15);
+
+const meta = { title, description, tags };
 
 writeFileSync(join(root, "tools", "youtube-meta.json"), JSON.stringify(meta, null, 2));
 console.log(meta.title);
-console.log("chapters:\n" + chapters.join("\n"));
+if (useChapters) console.log("chapters:\n" + chapters.join("\n"));
