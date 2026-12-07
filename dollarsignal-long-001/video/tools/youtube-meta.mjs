@@ -51,7 +51,9 @@ const useChapters = chapters.length >= 3 && chapters[0].startsWith("0:00");
 // The figures on screen, taken from this script (already self-checked against
 // verified-facts.json by gen-scripts.mjs).
 const figures = segs
-  .filter((s) => s.kind !== "open" && s.headline && s.stat && String(s.stat.value ?? "").length)
+  // Only the number scenes: the action scene repeats the figure, and the caution
+  // scenes carry a standing year, so neither belongs in this list.
+  .filter((s) => s.kind === "move" && s.headline && s.stat && String(s.stat.value ?? "").length)
   .map((s) => `• ${s.headline}: ${s.stat.value}${s.stat.suffix || ""}`);
 
 // Hashtags from the topic words only: "401(k)" -> #401k, and filler verbs like

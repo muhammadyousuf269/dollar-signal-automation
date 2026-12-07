@@ -1,0 +1,117 @@
+{
+  "note": "Spoken narration per verified figure, used by gen-scripts.mjs to build long-form videos of 6+ minutes. Rules: no new numbers may appear here (gen-scripts self-check rejects any $ or % token not in verified-facts.json), and nothing here may state a fact that is not already in verified-facts.json. `what` explains the figure, `act` explains how to use it, `bullets` are the on-screen action points.",
+  "generic": {
+    "verify": {
+      "headline": "Where to check your own number",
+      "vo": "Every figure in this video appears on a document you already have access to. Payroll elections live in your benefits portal, contribution limits are printed in the plan summary your employer has to give you, and tax figures are published each year in the official inflation-adjustment notices. Medical limits sit in your insurance plan documents, and withdrawal rules come from the custodian that holds the account. Pick the one account you are most likely to act on this month, open its statement, and compare it with the number we just showed you. If the two disagree, the plan document wins, and that is worth a short call to your administrator while you still have time to change the election. If a document is missing, ask for it in writing, because the summary handed out at enrollment is often several years old. One sheet listing each figure next to the account it belongs to keeps the whole thing straight across a job change.",
+      "bullets": ["Your benefits portal holds the election", "The plan summary wins over any video"]
+    },
+    "check": {
+      "headline": "Before you rely on these numbers",
+      "vo": "Before you act on any figure in this video, confirm it against your own plan documents and the current published guidance, because a plan can be stricter than the tax code and the limits are adjusted for inflation most years. Your plan administrator or a qualified tax professional can tell you which version applies to your situation. Write each relevant number on the account statement it belongs to, with the date you checked it, and revisit it after any job change, coverage change, or major life event. That single habit prevents most of the errors that surface at filing time. Keep that sheet with your tax paperwork rather than in a folder of old enrollments, and update it once a year in the same week you review your withholding, so neither task depends on memory. Small differences between what you expected and what your plan applied are normal, and they are cheapest to resolve early in the year rather than at filing.",
+      "bullets": ["Confirm against your plan documents", "Note the date you checked it"]
+    },
+    "mistakes": {
+      "headline": "The mistakes that cost money",
+      "vo": "The expensive mistakes are rarely about the limit itself. They are about timing, about assuming a plan offers a feature that it does not, and about letting an election run on autopilot after a raise, a job change, or a new child. Read the plan summary once a year, look at the last pay stub of each quarter, and keep your elections somewhere you can find them in under a minute. Twenty minutes of review beats a correction letter any day, and it is the difference between a limit that works for you and one that quietly works against you. Pick one date each year for the review and put it in the calendar with the same weight as a tax deadline, because the costs of skipping it compound quietly and rarely announce themselves. None of this requires a complicated strategy; it requires knowing which number applies to you and checking that your payroll actually used it.",
+      "bullets": ["Review the plan summary once a year", "Check the last stub of each quarter"]
+    }
+  },
+  "facts": {
+    "401k_employee_deferral": {
+      "what": "This is the ceiling on what you can move from your own paycheck into a 401(k) during 2026, and the IRS adjusts it most years. It is a per-person limit, so two people in the same household each get their own. Contributions come out before federal income tax, which lowers the wages you report, and the money then grows tax-deferred until you withdraw it in retirement. Employer matching dollars sit outside this limit and get added on top.",
+      "act": "Check your payroll election every January instead of assuming last year's percentage still fills the plan, because a raise silently changes what a fixed percentage buys. Divide the limit by the number of paychecks you have left, round to a clean dollar amount, and confirm the first deduction on your next stub. If your employer matches part of what you contribute, treat the match as the floor rather than the goal, and never leave matching money unclaimed.",
+      "bullets": ["Re-set the payroll election each January", "Capture the full employer match first"]
+    },
+    "catchup_50_plus": {
+      "what": "Once you reach age fifty, the plan rules allow an additional contribution on top of the standard employee limit, and this is the figure for that extra amount in 2026. It is optional, not automatic, and it exists because retirement is closer and the window to save is shorter. The catch-up is still tax-deferred money inside the same account, subject to the same withdrawal rules later.",
+      "act": "Find out whether your payroll system treats the catch-up as a separate election, because many plans do and a missed election quietly caps you at the standard limit for the whole year. Ask your administrator how the catch-up is coded, then set it before your first paycheck. If you cannot fill it, choose an amount you can sustain every pay period rather than a large one-off that leaves you short in other months.",
+      "bullets": ["Ask how the catch-up is coded", "Set a per-paycheck amount you can sustain"]
+    },
+    "super_catchup_60_63": {
+      "what": "Between ages sixty and sixty-three the catch-up rises to a larger figure, and this is that higher amount for 2026. It replaces the ordinary catch-up during those four years rather than stacking on top of it, so people in that window get one enhanced limit. Congress built this as a short runway for workers close to retirement who still have earned income and want to add more while they can.",
+      "act": "The age test is based on how old you are at the end of the calendar year, so a birthday that falls mid-year can move you into this band before you expect it. Confirm with your plan administrator which catch-up they have coded for you, because payroll systems occasionally keep the standard one in place. Do this early in the year, since a correction late in December is much harder to absorb across the remaining paychecks.",
+      "bullets": ["Age is measured at year end", "Confirm the coded catch-up with your administrator"]
+    },
+    "total_60_63": {
+      "what": "This is the combined ceiling for someone in that sixty to sixty-three window: the standard employee deferral plus the enhanced catch-up, added together for 2026. Seeing the total matters because a single payroll deduction has to be planned against the sum, not the base limit. Employer contributions are not part of it, and they are reported separately on your statement.",
+      "act": "If you change employers mid-year, keep your own running total, because the deferral limit applies to you as a person across all plans while each payroll system only sees its own contributions. Collect the year-to-date figure from your former plan before you set the new election. Overshooting means correcting excess contributions and paying tax on them twice, which is far more work than tracking the number yourself.",
+      "bullets": ["Track year-to-date across every employer", "Ask the old plan for its final contribution figure"]
+    },
+    "hsa_family": {
+      "what": "This is the 2026 contribution ceiling for a health savings account held by someone with family coverage on a qualifying high-deductible plan. The HSA is unusual because the money goes in tax-free, grows tax-free, and comes out tax-free for qualified medical costs. Unlike a flexible spending account, the balance is yours to keep and invest if you change jobs or change health plans.",
+      "act": "Contribute through payroll rather than by bank transfer whenever you can, because payroll contributions also escape Social Security and Medicare tax. Keep the receipts for costs you pay out of pocket instead of reimbursing yourself immediately, so the account can stay invested and compound. Check the coverage tier on your insurance card before you rely on the family figure, since the account limit follows the plan rather than your tax filing status.",
+      "bullets": ["Contribute through payroll to skip payroll tax", "Keep receipts instead of reimbursing yourself immediately"]
+    },
+    "hsa_self": {
+      "what": "This is the 2026 ceiling for an HSA when your qualifying high-deductible plan covers only you. Coverage tier drives the limit, which is why a married couple holding two self-only plans has two separate ceilings rather than one shared family limit. The account belongs to the individual, so it travels with you when you retire or change jobs.",
+      "act": "Confirm which tier your plan actually reports, because a spouse's family coverage elsewhere can change what you are allowed to contribute even when your own card says self-only. If you switch coverage partway through the year, ask the administrator how the limit is prorated and whether the last-month rule applies to you. Set the payroll election against the tier you will hold at year end, not the one you started with.",
+      "bullets": ["Coverage tier sets the limit, not filing status", "Confirm the tier your plan reports"]
+    },
+    "hsa_age_55": {
+      "what": "From age fifty-five onward, an HSA holder can add an extra catch-up amount beyond the standard limit, and this is that figure for 2026. It is per person, so a married couple both eligible need two separate accounts to each use it. The extra contribution follows the same tax treatment as the rest of the account.",
+      "act": "The catch-up has to be elected explicitly in many payroll systems, and it is easy to assume it is bundled when it is not. Ask your administrator how it is coded, then check the first contribution of the year to confirm both amounts appeared. If you cover a spouse on your plan, remember the catch-up belongs to the account owner alone and cannot be doubled into a single account.",
+      "bullets": ["Elect the catch-up explicitly", "One catch-up per account owner"]
+    },
+    "fsa_health": {
+      "what": "This is the 2026 salary-reduction limit for a health care flexible spending account offered through an employer. The money avoids federal income tax and is usually available in full on the first day of the plan year, which is why people use it for predictable costs like deductibles, dental work, and prescriptions. The trade-off is that a health FSA is use-it-or-lose-it unless your employer offers a carryover or a grace period.",
+      "act": "Project your out-of-pocket medical spending from last year's receipts rather than contributing the maximum out of optimism, because unspent money is forfeited at the end of the plan year. Add up the predictable items such as maintenance prescriptions, glasses, and planned procedures, then round down. Read the plan summary for the carryover or grace-period rule before you decide, since those features change how much risk you are taking.",
+      "bullets": ["Budget from last year's receipts, not optimism", "Check the carryover rule before funding"]
+    },
+    "fsa_carryover": {
+      "what": "When an employer offers a carryover, only part of an unused health FSA balance can roll into the next plan year, and this is that 2026 cap. It is an employer option rather than a legal requirement, and a plan may offer either a carryover or a grace period but not both. Anything above the carryover amount is forfeited after the run-out period.",
+      "act": "Read the plan document for two things: whether a carryover exists at all, and what the run-out deadline is for claims from the prior year. Then schedule a December review of your balance so you can spend down the excess on eligible costs instead of losing it. Keep receipts in one folder, because substantiating a claim after the deadline is much harder than filing it while the year is still open.",
+      "bullets": ["Confirm a carryover exists at all", "Review the balance in December"]
+    },
+    "capital_loss_offset": {
+      "what": "Realized capital losses first cancel realized capital gains, and only a limited slice of any remaining net loss can be deducted against ordinary income in one year, which is this 2026 figure. Anything beyond that carries forward to future years rather than disappearing. The deduction is per return, and the carryforward keeps its character as short-term or long-term.",
+      "act": "Review holdings with unrealized losses before the end of the year instead of waiting for a statement in February. Decide whether realizing the loss actually helps your situation, since it lowers your basis and shifts taxable gain into the future. Keep a schedule of the carryforward you have used and what remains, because that number follows you across tax software, preparers, and years.",
+      "bullets": ["Review unrealized losses before year end", "Track the carryforward separately"]
+    },
+    "wash_sale_days": {
+      "what": "The wash-sale rule disallows a loss when you buy a substantially identical security inside a window on either side of the sale, and this is that window in days. The disallowed loss is not gone forever; it is added to the basis of the replacement shares. The rule applies across accounts, including retirement accounts you do not think of as taxable.",
+      "act": "Before you sell for a loss, check every account in the household for an automatic purchase, a dividend reinvestment, or a payroll contribution that lands inside the window. Pause the reinvestment first, then sell. If you want to stay invested, use a fund that is genuinely different rather than one tracking the same index, and write the dates down so the position is easy to defend later.",
+      "bullets": ["Check every account for automatic purchases", "Pause reinvestment before selling"]
+    },
+    "qcd_limit": {
+      "what": "A qualified charitable distribution moves money directly from an individual retirement account to a qualifying charity, and this is the 2026 ceiling per person. It is available from age seventy and a half, and because the money never touches your hands it is excluded from income rather than deducted. For people who take required distributions, it can satisfy part of the requirement.",
+      "act": "The transfer has to go trustee to charity directly; writing a personal check and reimbursing yourself does not qualify. Ask the custodian for their specific form and start the request early, because these transfers are processed by hand and can take weeks in December. Keep the charity's written acknowledgment, and confirm the recipient is eligible before you instruct the transfer.",
+      "bullets": ["Transfer trustee to charity directly", "Start the request well before December"]
+    },
+    "rmd_age": {
+      "what": "Required minimum distributions begin at a set age under current law, and this is the starting age for 2026. From that point the account owner must withdraw at least a calculated minimum each year or face a penalty. The amount is based on the prior year-end balance and life-expectancy tables, so it changes annually.",
+      "act": "Find out from each custodian whether they calculate the distribution for you or expect you to request it, because the responsibility stays with you either way. Put a reminder in the calendar for the first quarter of the year rather than December, and confirm the withdrawal actually left the account before year end. If you hold several retirement accounts, remember the total requirement can often be taken from any one of them.",
+      "bullets": ["Ask each custodian who calculates it", "Schedule the withdrawal early in the year"]
+    },
+    "rmd_penalty_pct": {
+      "what": "Missing a required distribution triggers an excise tax on the shortfall, and this is the standard penalty rate under current rules. It is charged on the amount you should have withdrawn but did not, not on the whole account. The penalty is reported and paid separately from your regular income tax.",
+      "act": "Automate the distribution at the custodian level so the deadline cannot slip past you in a busy December. If a distribution was missed, calculate the shortfall and take it as soon as you notice, because correcting promptly is the difference between the standard penalty and the lower one. Keep the confirmation that the corrective distribution cleared, and note the date it happened.",
+      "bullets": ["Automate the withdrawal at the custodian", "Take the shortfall as soon as you notice"]
+    },
+    "corrected_rmd_penalty_pct": {
+      "what": "When a missed required distribution is corrected within the correction window, the excise tax drops to this lower rate. The correction means withdrawing the shortfall and reporting it, and in many cases asking the IRS to waive the penalty for reasonable error. The lower rate rewards fixing the mistake rather than ignoring it.",
+      "act": "Act as soon as the shortfall is identified: take the missing amount, document why it happened, and keep the custodian confirmation. Then file the correction rather than waiting for a notice, since a penalty letter is harder to resolve than a self-reported fix. Set a second reminder for the following year so the same account does not fail again.",
+      "bullets": ["Withdraw the shortfall and document it", "File the correction before a notice arrives"]
+    },
+    "safe_harbor_pct": {
+      "what": "Estimated tax is judged against a safe harbor, and the first test is paying most of the current year's tax through withholding or quarterly payments; this is that percentage for 2026. Meeting it protects you from the underpayment penalty even if you still owe money when you file. The test is about timing as well as totals.",
+      "act": "Withholding is treated as paid evenly through the year, which makes a payroll adjustment a cleaner fix than a late quarterly payment. Increase withholding on your remaining paychecks or on a year-end bonus to close a gap. Check the arithmetic before December, because a shortfall discovered in April cannot be retroactively fixed with withholding.",
+      "bullets": ["Withholding is treated as paid evenly", "Close any gap before December"]
+    },
+    "safe_harbor_prior_pct": {
+      "what": "The second safe harbor is based on last year's tax rather than this year's, and this is the percentage of prior-year tax you must cover. It is often the easier path when income rose sharply, because it does not require predicting the current year. The prior year has to have been a full twelve months of tax.",
+      "act": "Pull last year's return and find the total tax line, then compare it with what has already been withheld and paid. If your income jumped, this harbor is usually the cheaper target to hit. Seasonality matters too: a large fourth-quarter invoice can leave you short even when the annual total looks fine, so review in October rather than January.",
+      "bullets": ["Use last year's total tax line", "Review again in October"]
+    },
+    "safe_harbor_prior_high_agi": {
+      "what": "Higher-income filers face a larger prior-year safe harbor percentage, and this is the rate that applies when adjusted gross income crossed the threshold on the prior return. The threshold is fixed while the percentage is what changes your target. The rule exists so that higher earners cannot defer a large share of their tax for a full year.",
+      "act": "Check the prior-year adjusted gross income before relying on the simpler harbor, because the higher percentage can turn a comfortable cushion into a shortfall. If you are close to the threshold, target the higher figure to be safe. Revisit it every year, since a single bonus or capital gain can push you into the stricter test.",
+      "bullets": ["Check last year's adjusted gross income", "Target the higher figure when close"]
+    },
+    "safe_harbor_agi_threshold": {
+      "what": "This is the prior-year adjusted gross income level that decides whether the higher safe harbor applies to you. Above it, the prior-year test asks for more than the standard percentage. Adjusted gross income is the figure before itemized or standard deductions, so it is usually larger than the taxable income line people remember.",
+      "act": "Find the right line on last year's return instead of estimating from memory, then compare it with the threshold. If you are above it, plan payments against the higher figure for the whole year rather than correcting in the fourth quarter. Keep the prior return with your estimated-tax worksheet so the comparison takes a minute instead of an evening.",
+      "bullets": ["Use the line before deductions", "Plan the whole year against it"]
+    }
+  }
+}

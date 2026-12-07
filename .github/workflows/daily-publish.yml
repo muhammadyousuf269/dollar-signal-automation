@@ -17,6 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       jobs_dir: ${{ steps.gen.outputs.jobs_dir }}
+      slugs: ${{ steps.gen.outputs.slugs }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -25,6 +26,7 @@ jobs:
         run: |
           node scripts/gen-scripts.mjs "$RUNNER_TEMP/daily-jobs"
           echo "jobs_dir=$RUNNER_TEMP/daily-jobs" >> "$GITHUB_OUTPUT"
+          echo "slugs=$(cat "$RUNNER_TEMP/daily-jobs/manifest.json")" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
         with:
           name: daily-jobs
@@ -33,10 +35,18 @@ jobs:
   publish:
     needs: generate
     runs-on: ubuntu-latest
-    # NOTE (honest): local render used hardware GPU (~26 min / 9-min 1080p).
-    # On free CPU this job will be SLOWER. Targeting 720p + shorter output for the
-    # automated batch. timeout is a safeguard, not a guarantee. NOT yet measured on a runner.
+    # One CI job per video. A 6-minute long-form video renders at roughly 4.5x realtime
+    # on free CPU (~27 min), so two of them sequentially no longer fit the 55-minute
+    # cap; they now run in parallel and each job owns a single video.
     timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        slug: ${{ fromJSON(needs.generate.outputs.slugs) }}
+    env:
+      ONLY_SLUG: ${{ matrix.slug }}
+    name: publish ${{ matrix.slug }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

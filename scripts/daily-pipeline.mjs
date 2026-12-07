@@ -69,6 +69,18 @@ function buildOne({ slug, doc }) {
 
   run("node", ["tools/gen_voice.mjs"], video);
   run("node", ["tools/build.mjs"], video);
+
+  // Long-form jobs must actually be long-form: the brief is 6 minutes minimum.
+  // build.mjs derives every scene from measured voice length, so this is the real runtime.
+  const minSeconds = doc.kind === "short" ? 0 : 6 * 60;
+  const tl = JSON.parse(readFileSync(join(video, "tools", "timeline.json"), "utf8"));
+  if (minSeconds && Number(tl.total) < minSeconds) {
+    throw new Error(
+      `${slug}: renders ${Number(tl.total).toFixed(1)}s, under the ${minSeconds}s minimum for a long video ` +
+        `— add narration for its figures in scripts/narration.json`
+    );
+  }
+  if (minSeconds) console.log(`  ✓ length ${(Number(tl.total) / 60).toFixed(2)} min (minimum ${minSeconds / 60} min)`);
   run("node", ["tools/make-full-voice.mjs"], video);
   run("npx", ["--yes", "hyperframes@0.10.2", "transcribe", "assets/voice/final/full.wav", "-d", ".", "--engine", "whisper", "--model", "small.en", "--language", "en"], video);
   run("node", ["tools/build-captions.mjs"], video);
@@ -98,10 +110,19 @@ function buildOne({ slug, doc }) {
 
 function main() {
   if (!existsSync(JOBS)) { console.error("no jobs dir:", JOBS, "— run scripts/gen-scripts.mjs first"); process.exit(1); }
-  const slugs = readdirSync(JOBS, { withFileTypes: true })
+  let slugs = readdirSync(JOBS, { withFileTypes: true })
     .filter((d) => d.isDirectory())
     .map((d) => d.name)
     .filter((s) => !s.startsWith("_"));
+  // CI fans out one job per video; ONLY_SLUG keeps each runner to its own video.
+  const only = (process.env.ONLY_SLUG || "").trim();
+  if (only) {
+    if (!slugs.includes(only)) {
+      console.error("ONLY_SLUG", only, "is not one of:", slugs.join(", "));
+      process.exit(1);
+    }
+    slugs = [only];
+  }
   console.log("jobs:", slugs.join(", ") || "(none)");
   const results = [];
   for (const slug of slugs) {
