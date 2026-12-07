@@ -32,12 +32,12 @@ jobs:
           name: daily-jobs
           path: ${{ runner.temp }}/daily-jobs
 
-  publish:
+  render:
     needs: generate
     runs-on: ubuntu-latest
-    # One CI job per video. A 6-minute long-form video renders at roughly 4.5x realtime
-    # on free CPU (~27 min), so two of them sequentially no longer fit the 55-minute
-    # cap; they now run in parallel and each job owns a single video.
+    # One CI job per video: TTS + build + 1080p render. Uploads happen in a single
+    # later job so the shared YouTube OAuth refresh token is not refreshed by two
+    # runners at once (which revokes it).
     timeout-minutes: 55
     strategy:
       fail-fast: false
@@ -46,26 +46,46 @@ jobs:
         slug: ${{ fromJSON(needs.generate.outputs.slugs) }}
     env:
       ONLY_SLUG: ${{ matrix.slug }}
-    name: publish ${{ matrix.slug }}
+      RENDER_ONLY: "1"
+    name: render ${{ matrix.slug }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: '3.11' }
-      # HyperFrames 0.10.x refuses to run on Node < 22.19 (node_version_unsupported).
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       - uses: FedericoCarboni/setup-ffmpeg@v3
-      - run: pip install kokoro-onnx soundfile espeakng-loader google-auth google-auth-oauthlib google-api-python-client httplib2
+      - run: pip install kokoro-onnx soundfile espeakng-loader
       - run: npx --yes playwright@latest install --with-deps chromium
       - uses: actions/download-artifact@v4
         with:
           name: daily-jobs
           path: ${{ runner.temp }}/daily-jobs
-      # NOTE (honest): `scripts/daily-pipeline.mjs` orchestrates the recovered toolchain
-      # per job; it has NOT been executed on a real runner yet. Render resolution flag
-      # and thumbnail/upload wiring are marked [VERIFY]. See scripts/README.md.
-      - name: Render + publish (scaffold; verify on runner)
+      - name: Render
+        run: node scripts/daily-pipeline.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rendered-${{ matrix.slug }}
+          path: ${{ runner.temp }}/daily-jobs/${{ matrix.slug }}
+          if-no-files-found: error
+
+  upload:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: pip install google-auth google-auth-oauthlib google-api-python-client httplib2
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: rendered-*
+          path: ${{ runner.temp }}/daily-jobs
+          merge-multiple: true
+      - name: Publish to YouTube
         env:
+          UPLOAD_ONLY: "1"
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
