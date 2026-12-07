@@ -23,7 +23,6 @@ const UPLOAD_ONLY = process.env.UPLOAD_ONLY === "1";
 const TMP = process.env.RUNNER_TEMP || join(REPO, ".daily-tmp");
 const TEMPLATE = join(REPO, "dollarsignal-long-001", "video"); // recovered pipeline template
 const JOBS = process.env.DAILY_JOBS_DIR || join(TMP, "daily-jobs");
-const OUT = join(TMP, "rendered");
 
 const env = {
   ...process.env,
@@ -63,6 +62,7 @@ function run(cmd, args, cwd, timeoutMs = 55 * 60 * 1000) {
 function buildOne({ slug, doc }) {
   const jobDir = join(JOBS, slug);
   const video = join(jobDir, "video");
+  const mp4 = join(video, "rendered.mp4");
   if (!UPLOAD_ONLY) {
     mkdirSync(video, { recursive: true });
     cpSync(TEMPLATE, video, { recursive: true, filter: (s) => !/node_modules|\.hyperframes|\.mp4check|\.mp4$/.test(s) });
@@ -94,20 +94,22 @@ function buildOne({ slug, doc }) {
     run("node", ["tools/build-captions.mjs"], video);
     run("node", ["tools/make-bed.mjs"], video);
 
-    const mp4 = join(video, "rendered.mp4");
     // [VERIFY] render flags on CI; targeting 720p + shorter for free CPU. Local used GPU 1080p.
     run("npx", ["--yes", "hyperframes@0.10.2", "render", "--quality", "looks", "-o", mp4], video);
   }
 
   run("node", ["tools/youtube-meta.mjs"], video);
   const meta = JSON.parse(readFileSync(join(video, "tools", "youtube-meta.json"), "utf8"));
-  const mp4 = join(video, "rendered.mp4");
 
   // ---- public upload + custom thumbnail ----
   // Requires python youtube_upload.py + 3 GitHub Secrets. Wired here; runs on CI.
   // Thumbnail: render a 1280x720 still (thumbnails/*) then `python youtube_upload.py thumbnail <id> <img>`.
   const upload = join(REPO, "youtube_upload.py");
   if (!RENDER_ONLY && existsSync(upload)) {
+    if (!env.YOUTUBE_CLIENT_ID || !env.YOUTUBE_TOKEN) {
+      throw new Error("upload requested but YOUTUBE_CLIENT_ID/YOUTUBE_TOKEN are empty — add the 3 GitHub Secrets");
+    }
+    if (!existsSync(mp4)) throw new Error("rendered.mp4 missing for " + slug + " — run the render stage first");
     const tags = (meta.tags || []).join(",");
     run("python", [upload, "upload", mp4, meta.title || slug, meta.description || "", tags], REPO); // public default
   } else if (!RENDER_ONLY) {
@@ -142,7 +144,11 @@ function main() {
     const doc = JSON.parse(readFileSync(sp, "utf8"));
     results.push(buildOne({ slug, doc }));
   }
-  console.log("done:", results.length, "job(s). NOT verified on CI; upload needs 3 GitHub Secrets + runner toolchain.");
+  if (slugs.length === 0 || results.length === 0) {
+    console.error("no jobs processed — check the jobs dir / ONLY_SLUG filter");
+    process.exit(1);
+  }
+  console.log("done:", results.length, "job(s).");
 }
 
 main();
