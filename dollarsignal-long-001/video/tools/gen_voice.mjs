@@ -35,6 +35,12 @@ function probe(file) {
   );
 }
 
+// Install hyperframes once before the workers start: three concurrent `npx --yes`
+// calls on a cold cache race on the same temp install dir and abort with ESM
+// loader errors, silently dropping segments (seen on CI: s00 + s03).
+const warm = await run(CMD, ["--yes", "hyperframes@0.10.2", "--version"]);
+if (warm.code !== 0) console.warn("hyperframes warmup exited", warm.code, warm.out.slice(0, 400));
+
 const queue = script.segments.slice();
 const results = [];
 let active = 0;
@@ -47,7 +53,7 @@ async function worker() {
     writeFileSync(txt, seg.vo, "utf8");
     const r = await run(CMD, args(txt, raw));
     if (!existsSync(raw)) {
-      console.log("FAILED", seg.id, r.out.slice(-400));
+      console.log("FAILED", seg.id, "exit", r.code, r.out.slice(0, 600));
       continue;
     }
     const dur = probe(raw);
