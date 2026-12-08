@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # generate commits the advanced topic ledger back to the repo
 
 concurrency:
   group: daily-publish
@@ -27,6 +27,19 @@ jobs:
           node scripts/gen-scripts.mjs "$RUNNER_TEMP/daily-jobs"
           echo "jobs_dir=$RUNNER_TEMP/daily-jobs" >> "$GITHUB_OUTPUT"
           echo "slugs=$(cat "$RUNNER_TEMP/daily-jobs/manifest.json")" >> "$GITHUB_OUTPUT"
+      # The ledger lives in the repo, so topic progress survives the ephemeral
+      # runner temp dir. Commit it back; the next run reads it and advances.
+      - name: Persist topic ledger
+        run: |
+          if git diff --quiet -- scripts/topic-ledger.json; then
+            echo "topic ledger unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/topic-ledger.json
+          git commit -m "chore: advance topic ledger [skip ci]"
+          git push origin "HEAD:$GITHUB_REF_NAME"
       - uses: actions/upload-artifact@v4
         with:
           name: daily-jobs

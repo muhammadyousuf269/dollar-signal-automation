@@ -17,7 +17,7 @@
     "rmd_age": { "value": 73, "label": "RMD starting age" },
     "safe_harbor_pct": { "value": 90, "label": "Safe harbor: 90% of current-year tax" },
     "safe_harbor_prior_pct": { "value": 100, "label": "Safe harbor: 100% of prior-year tax" },
-    "safe_harbor_prior_high_agi": { "value": 110, "label": "Safe harbor: 110% if prior AGI over $150k" },
+    "safe_harbor_prior_high_agi": { "value": 110, "label": "Safe harbor: 110% if prior AGI over $150,000" },
     "safe_harbor_agi_threshold": { "value": 150000, "label": "High-AGI threshold for 110% safe harbor" },
     "charitable_charity_pct": { "value": 60, "label": "Charitable limit vs AGI (cash) 60%" },
     "wash_sale_days": { "value": 30, "label": "Wash-sale window days (before & after)" },

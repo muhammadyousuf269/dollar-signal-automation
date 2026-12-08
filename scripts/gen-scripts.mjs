@@ -14,7 +14,7 @@
 // must pass `selfCheck()`. Not yet tested end-to-end on CI.
 
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { join } from "node:path";
+import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const here = fileURLToPath(new URL(".", import.meta.url));
@@ -159,11 +159,24 @@ function buildShort(slug, title, topicFacts) {
 
 const allFacts = Object.values(F);
 
-// pick non-repeating topics from queue for today
-const usedKey = join(outRoot, "_used-topics.json");
+// pick non-repeating topics from queue for today.
+// The ledger is committed to the repo, NOT written to outRoot: on CI outRoot is
+// a fresh temp dir every run, so a ledger there reset to [] and the same first
+// topics were republished daily. Override with TOPIC_LEDGER if needed.
+const usedKey = process.env.TOPIC_LEDGER || join(here, "topic-ledger.json");
 let used = [];
-try { used = JSON.parse(readFileSync(usedKey, "utf8")); } catch (e) {}
-const pool = (queue.topics || []).filter((t) => !used.includes(t.slug));
+try {
+  const parsed = JSON.parse(readFileSync(usedKey, "utf8"));
+  used = Array.isArray(parsed) ? parsed.filter((s) => typeof s === "string") : [];
+} catch (e) {}
+let pool = (queue.topics || []).filter((t) => !used.includes(t.slug));
+if (pool.length === 0 && (queue.topics || []).length) {
+  // Every queued topic is used: start a new cycle instead of silently
+  // falling back to the hardcoded three that caused the repetition.
+  console.warn("topic pool exhausted; starting a new cycle");
+  used = [];
+  pool = [...(queue.topics || [])];
+}
 function pick(offset, n) { return pool.slice(offset, offset + n).map((t) => ({ ...t, facts: (t.factKeys || []).map((k) => (F[k] ? { key: k, ...F[k] } : null)).filter(Boolean) })); }
 
 const long1 = pick(0, 1)[0] || { slug: "2026-401k", title: "Max your 2026 401(k)", facts: [F["401k_employee_deferral"], F["catchup_50_plus"], F["super_catchup_60_63"], F["total_60_63"]] };
@@ -182,9 +195,10 @@ for (const j of jobs) {
   writeFileSync(join(dir, "script.json"), JSON.stringify(j.doc, null, 2));
   console.log("wrote", j.kind, join(dir, "script.json"));
 }
-used.push(...[long1.slug, long2.slug, short1.slug].filter(Boolean));
-mkdirSync(outRoot, { recursive: true });
-writeFileSync(usedKey, JSON.stringify(used, null, 2));
+const nextUsed = [...new Set([...used, ...[long1.slug, long2.slug, short1.slug].filter(Boolean)])];
+mkdirSync(dirname(usedKey), { recursive: true });
+writeFileSync(usedKey, JSON.stringify(nextUsed, null, 2));
+console.log("topic ledger:", usedKey, "->", nextUsed.length, "used");
 // Which jobs this run produced; the workflow uses it to fan out one CI job per video.
 writeFileSync(join(outRoot, "manifest.json"), JSON.stringify(jobs.map((j) => j.slug)));
 console.log("done; self-checks passed;", jobs.length, "jobs");

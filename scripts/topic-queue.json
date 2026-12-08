@@ -1,5 +1,5 @@
 {
-  "note": "Topic queue for daily automated jobs. slugs must be unique; factKeys reference keys in verified-facts.json. Generator marks used slugs in _used-topics.json.",
+  "note": "Topic queue for daily automated jobs. slugs must be unique; factKeys reference keys in verified-facts.json. Generator marks used slugs in scripts/topic-ledger.json (committed; advances across runs).",
   "topics": [
     { "slug": "2026-401k", "title": "Max your 2026 401(k)", "factKeys": ["401k_employee_deferral", "catchup_50_plus", "super_catchup_60_63", "total_60_63"] },
     { "slug": "2026-hsa", "title": "Use your 2026 HSA", "factKeys": ["hsa_family", "hsa_self", "hsa_age_55"] },
