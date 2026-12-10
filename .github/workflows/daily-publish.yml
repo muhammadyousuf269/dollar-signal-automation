@@ -2,7 +2,7 @@ name: Daily DollarSignal Publishing Pipeline
 
 on:
   schedule:
-    - cron: '0 2 * * *'   # daily; publishes 2 long-form + 1 short, fully automatic
+    - cron: '0 2 * * *'   # daily; publishes 3 long-form videos (6 min minimum)
   workflow_dispatch:
 
 permissions:

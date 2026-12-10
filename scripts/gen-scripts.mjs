@@ -7,6 +7,9 @@
 // self-check that rejects any dollar/percentage number not in the verified set.
 // No human step. No invented figures.
 //
+// Every daily job is long-form (kind "long", 6 minutes minimum), so no topic
+// is ever squeezed into a 3-scene short. daily-pipeline.mjs enforces the length.
+//
 // Output: <outDir>/<slug>/script.json  (+ kind/shape compatible with tools/build.mjs)
 //
 // NOTE: prose quality is template-based, not a trained model. A real LLM writer
@@ -141,22 +144,6 @@ function formatVal(t) {
   return "$" + String(t.value);
 }
 
-function buildShort(slug, title, topicFacts) {
-  const t = topicFacts[0] || F.hsa_family;
-  const doc = {
-    title,
-    kind: "short",
-    disclaimer: DISCLAIMER,
-    segments: [
-      mkSeg("s00", "open", { kicker: "DOLLARSIGNAL", headline: title, vo: title }),
-      mkSeg("s01", "move", { kicker: "KEY FACT", headline: t.label, stat: { value: String(t.value), suffix: "", label: t.label.toUpperCase() }, vo: `${t.label}.` }),
-      mkSeg("s02", "outro", { kicker: "FOLLOW", headline: "Verified 2026", vo: DISCLAIMER }),
-    ],
-  };
-  selfCheck(doc, slug);
-  return doc;
-}
-
 const allFacts = Object.values(F);
 
 // Pick non-repeating topics from the committed ledger. This script only READS
@@ -180,12 +167,12 @@ function pick(offset, n) { return pool.slice(offset, offset + n).map((t) => ({ .
 
 const long1 = pick(0, 1)[0] || { slug: "2026-401k", title: "Max your 2026 401(k)", facts: [F["401k_employee_deferral"], F["catchup_50_plus"], F["super_catchup_60_63"], F["total_60_63"]] };
 const long2 = pick(1, 1)[0] || { slug: "2026-hsa", title: "Use your 2026 HSA", facts: [F["hsa_family"], F["hsa_self"], F["hsa_age_55"]] };
-const short1 = pick(2, 1)[0] || { slug: "2026-fsa", title: "FSA rules", facts: [F["fsa_health"]] };
+const long3 = pick(2, 1)[0] || { slug: "2026-fsa", title: "Spend down your health FSA", facts: [F["fsa_health"], F["fsa_carryover"]] };
 
 const jobs = [
   { kind: "long", slug: `${today}-${long1.slug}`, doc: buildLong(`${today}-${long1.slug}`, long1.title, long1.facts.length ? long1.facts : [F["401k_employee_deferral"]]) },
   { kind: "long", slug: `${today}-${long2.slug}`, doc: buildLong(`${today}-${long2.slug}`, long2.title, long2.facts.length ? long2.facts : [F["hsa_family"]]) },
-  { kind: "short", slug: `${today}-${short1.slug}`, doc: buildShort(`${today}-${short1.slug}`, short1.title, short1.facts.length ? short1.facts : [F["fsa_health"]]) },
+  { kind: "long", slug: `${today}-${long3.slug}`, doc: buildLong(`${today}-${long3.slug}`, long3.title, long3.facts.length ? long3.facts : [F["fsa_health"]]) },
 ];
 
 for (const j of jobs) {
