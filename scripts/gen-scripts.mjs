@@ -14,7 +14,7 @@
 // must pass `selfCheck()`. Not yet tested end-to-end on CI.
 
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { join, dirname } from "node:path";
+import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const here = fileURLToPath(new URL(".", import.meta.url));
@@ -159,10 +159,9 @@ function buildShort(slug, title, topicFacts) {
 
 const allFacts = Object.values(F);
 
-// pick non-repeating topics from queue for today.
-// The ledger is committed to the repo, NOT written to outRoot: on CI outRoot is
-// a fresh temp dir every run, so a ledger there reset to [] and the same first
-// topics were republished daily. Override with TOPIC_LEDGER if needed.
+// Pick non-repeating topics from the committed ledger. This script only READS
+// the ledger: topics are added by scripts/advance-ledger.mjs after a video
+// publishes, so a failed render or upload never consumes its topic.
 const usedKey = process.env.TOPIC_LEDGER || join(here, "topic-ledger.json");
 let used = [];
 try {
@@ -195,10 +194,8 @@ for (const j of jobs) {
   writeFileSync(join(dir, "script.json"), JSON.stringify(j.doc, null, 2));
   console.log("wrote", j.kind, join(dir, "script.json"));
 }
-const nextUsed = [...new Set([...used, ...[long1.slug, long2.slug, short1.slug].filter(Boolean)])];
-mkdirSync(dirname(usedKey), { recursive: true });
-writeFileSync(usedKey, JSON.stringify(nextUsed, null, 2));
-console.log("topic ledger:", usedKey, "->", nextUsed.length, "used");
+// Do NOT write the ledger here. A topic counts as used only after its video
+// actually publishes (see scripts/advance-ledger.mjs + the upload job).
 // Which jobs this run produced; the workflow uses it to fan out one CI job per video.
 writeFileSync(join(outRoot, "manifest.json"), JSON.stringify(jobs.map((j) => j.slug)));
 console.log("done; self-checks passed;", jobs.length, "jobs");

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write   # generate commits the advanced topic ledger back to the repo
+  contents: write   # the upload job commits the topic ledger after a successful publish
 
 concurrency:
   group: daily-publish
@@ -27,19 +27,8 @@ jobs:
           node scripts/gen-scripts.mjs "$RUNNER_TEMP/daily-jobs"
           echo "jobs_dir=$RUNNER_TEMP/daily-jobs" >> "$GITHUB_OUTPUT"
           echo "slugs=$(cat "$RUNNER_TEMP/daily-jobs/manifest.json")" >> "$GITHUB_OUTPUT"
-      # The ledger lives in the repo, so topic progress survives the ephemeral
-      # runner temp dir. Commit it back; the next run reads it and advances.
-      - name: Persist topic ledger
-        run: |
-          if git diff --quiet -- scripts/topic-ledger.json; then
-            echo "topic ledger unchanged"
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scripts/topic-ledger.json
-          git commit -m "chore: advance topic ledger [skip ci]"
-          git push origin "HEAD:$GITHUB_REF_NAME"
+      # The ledger is NOT advanced here: a topic is consumed only after its
+      # video publishes (see the upload job below), so failures stay retriable.
       - uses: actions/upload-artifact@v4
         with:
           name: daily-jobs
@@ -108,6 +97,38 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
         run: node scripts/daily-pipeline.mjs
+      # Runs even when a publish failed: advance-ledger only reads the status
+      # files that say ok:true, so failed renders and uploads keep their topics.
+      - name: Advance topic ledger
+        if: always()
+        run: |
+          if [ ! -d "$RUNNER_TEMP/daily-jobs" ]; then
+            echo "no jobs dir; nothing to advance"
+            exit 0
+          fi
+          node scripts/advance-ledger.mjs "$RUNNER_TEMP/daily-jobs"
+          if git diff --quiet -- scripts/topic-ledger.json; then
+            echo "topic ledger unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # A local branch makes the rebase below work even when checkout is on a
+          # detached HEAD, which is how scheduled runs often start.
+          git checkout -B ledger-update
+          git add scripts/topic-ledger.json
+          git commit -m "chore: advance topic ledger after publish [skip ci]"
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "topic ledger pushed"
+              exit 0
+            fi
+            echo "push rejected on attempt $attempt; rebasing and retrying"
+            git fetch origin "$GITHUB_REF_NAME"
+            git rebase "origin/$GITHUB_REF_NAME"
+          done
+          echo "could not push the topic ledger after 3 tries"
+          exit 1
 
 # REQUIRED GITHUB SECRETS (you add them; repo Settings -> Secrets and variables -> Actions):
 #   YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_TOKEN   (refreshable OAuth)

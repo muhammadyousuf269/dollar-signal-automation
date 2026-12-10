@@ -85,19 +85,42 @@ const description = [
 // Section headings make noise as tags; the on-screen headlines are the keywords.
 const STRUCTURAL = new Set(["start here", "subscribe", "key takeaways", "what we cover", "the facts that matter", "verified 2026"]);
 
-const tags = [
-  ...new Set(
-    [
-      title.toLowerCase(),
-      ...segs
-        .map((s) => (s.headline || "").toLowerCase())
-        .filter((h) => h.length > 3 && !STRUCTURAL.has(h)),
-      "2026 tax planning",
-      "personal finance",
-      "dollarsignal",
-    ].filter(Boolean)
-  ),
-].slice(0, 15);
+// YouTube rejects a tag set with punctuation it does not accept or that is too
+// long ("invalid video keywords"). Keep each tag to plain words and cap the
+// total: the API counts the whole set, including the commas between tags.
+function cleanTag(value) {
+  return String(value)
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N} ]+/gu, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+const MAX_TAG_CHARS = 450;
+const MAX_TAGS = 15;
+const tagCandidates = [
+  title,
+  ...segs
+    .map((s) => s.headline || "")
+    .filter((h) => h.length > 3 && !STRUCTURAL.has(h.toLowerCase())),
+  "2026 tax planning",
+  "personal finance",
+  "dollarsignal",
+].filter(Boolean);
+
+const seenTags = new Set();
+const tags = [];
+let tagChars = 0;
+for (const raw of tagCandidates) {
+  const tag = cleanTag(raw);
+  if (tag.length < 3 || seenTags.has(tag)) continue;
+  const extra = tag.length + (tags.length ? 1 : 0);
+  if (tagChars + extra > MAX_TAG_CHARS) continue;
+  seenTags.add(tag);
+  tags.push(tag);
+  tagChars += extra;
+  if (tags.length >= MAX_TAGS) break;
+}
 
 const meta = { title, description, tags };
 
