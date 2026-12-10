@@ -13,7 +13,7 @@ on:
         type: string
 
 permissions:
-  contents: read
+  contents: write
   actions: read
 
 jobs:
@@ -43,3 +43,33 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
         run: node scripts/daily-pipeline.mjs
+      # Advance the topic ledger only for videos that published (ok:true in
+      # upload-status.json). A failed retry leaves its topic unused for next time.
+      - name: Advance topic ledger
+        if: always()
+        run: |
+          if [ ! -d "$RUNNER_TEMP/daily-jobs" ]; then
+            echo "no jobs dir; nothing to advance"
+            exit 0
+          fi
+          node scripts/advance-ledger.mjs "$RUNNER_TEMP/daily-jobs"
+          if git diff --quiet -- scripts/topic-ledger.json; then
+            echo "topic ledger unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B ledger-update
+          git add scripts/topic-ledger.json
+          git commit -m "chore: advance topic ledger after publish [skip ci]"
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "topic ledger pushed"
+              exit 0
+            fi
+            echo "push rejected on attempt $attempt; rebasing and retrying"
+            git fetch origin "$GITHUB_REF_NAME"
+            git rebase "origin/$GITHUB_REF_NAME"
+          done
+          echo "could not push the topic ledger after 3 tries"
+          exit 1
