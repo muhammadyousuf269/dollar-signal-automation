@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 2 * * *'   # daily; publishes 3 long-form videos (6 min minimum)
   workflow_dispatch:
+    inputs:
+      topics:
+        description: 'Publish only these queue slugs, comma separated (empty = the 3 daily videos)'
+        required: false
+        default: ''
 
 permissions:
   contents: write   # the upload job commits the topic ledger after a successful publish
@@ -23,6 +28,8 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       - id: gen
+        env:
+          TOPICS: ${{ github.event.inputs.topics }}
         run: |
           node scripts/gen-scripts.mjs "$RUNNER_TEMP/daily-jobs"
           echo "jobs_dir=$RUNNER_TEMP/daily-jobs" >> "$GITHUB_OUTPUT"
@@ -56,6 +63,12 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       - uses: FedericoCarboni/setup-ffmpeg@v3
+        id: ffmpeg
+        continue-on-error: true
+      # The action downloads a build and failed once with "fetch failed".
+      - name: Install ffmpeg (fallback)
+        if: steps.ffmpeg.outcome == 'failure'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: pip install kokoro-onnx soundfile espeakng-loader
       - run: npx --yes playwright@latest install --with-deps chromium
       - uses: actions/download-artifact@v4
@@ -76,6 +89,8 @@ jobs:
 
   upload:
     needs: render
+    # One failed render must not throw away the videos that did render.
+    if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

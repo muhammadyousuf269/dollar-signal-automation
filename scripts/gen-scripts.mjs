@@ -173,17 +173,27 @@ if (pool.length < 3) {
     .filter((t) => t && !pool.some((p) => p.slug === t.slug));
   while (pool.length < 3 && fill.length) pool.push(fill.shift());
 }
-function pick(offset, n) { return pool.slice(offset, offset + n).map((t) => ({ ...t, facts: (t.factKeys || []).map((k) => (F[k] ? { key: k, ...F[k] } : null)).filter(Boolean) })); }
+// TOPICS=<slug,slug> publishes only those queue topics (on-demand backfill).
+const onlyTopics = (process.env.TOPICS || "").split(",").map((s) => s.trim()).filter(Boolean);
+if (onlyTopics.length) pool = onlyTopics.map((s) => (queue.topics || []).find((t) => t.slug === s)).filter(Boolean);
+function withFacts(t) { return { ...t, facts: (t.factKeys || []).map((k) => (F[k] ? { key: k, ...F[k] } : null)).filter(Boolean) }; }
+function pick(offset, n) { return pool.slice(offset, offset + n).map(withFacts); }
 
 const long1 = pick(0, 1)[0] || { slug: "2026-401k", title: "Max your 2026 401(k)", facts: [F["401k_employee_deferral"], F["catchup_50_plus"], F["super_catchup_60_63"], F["total_60_63"]] };
 const long2 = pick(1, 1)[0] || { slug: "2026-hsa", title: "Use your 2026 HSA", facts: [F["hsa_family"], F["hsa_self"], F["hsa_age_55"]] };
 const long3 = pick(2, 1)[0] || { slug: "2026-fsa", title: "Spend down your health FSA", facts: [F["fsa_health"], F["fsa_carryover"]] };
 
-const jobs = [
-  { kind: "long", slug: `${today}-${long1.slug}`, doc: buildLong(`${today}-${long1.slug}`, long1.title, long1.facts.length ? long1.facts : [F["401k_employee_deferral"]]) },
-  { kind: "long", slug: `${today}-${long2.slug}`, doc: buildLong(`${today}-${long2.slug}`, long2.title, long2.facts.length ? long2.facts : [F["hsa_family"]]) },
-  { kind: "long", slug: `${today}-${long3.slug}`, doc: buildLong(`${today}-${long3.slug}`, long3.title, long3.facts.length ? long3.facts : [F["fsa_health"]]) },
-];
+const chosen = onlyTopics.length ? pool.map(withFacts) : [long1, long2, long3];
+if (!chosen.length) {
+  console.error("no topics to build; check the queue and the ledger");
+  process.exit(1);
+}
+
+const jobs = chosen.map((t) => ({
+  kind: "long",
+  slug: `${today}-${t.slug}`,
+  doc: buildLong(`${today}-${t.slug}`, t.title, t.facts.length ? t.facts : [F["401k_employee_deferral"]]),
+}));
 
 for (const j of jobs) {
   const dir = join(outRoot, j.slug);
