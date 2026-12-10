@@ -163,6 +163,16 @@ if (pool.length === 0 && (queue.topics || []).length) {
   used = [];
   pool = [...(queue.topics || [])];
 }
+// A day always needs 3 videos. When fewer unused topics are left, fill the
+// remaining slots with the topics published longest ago (the ledger is
+// append-only, so its order is least-recently-used). A topic never repeats in
+// the same day, and the hardcoded fallbacks below are now a last resort only.
+if (pool.length < 3) {
+  const fill = used
+    .map((slug) => (queue.topics || []).find((t) => t.slug === slug))
+    .filter((t) => t && !pool.some((p) => p.slug === t.slug));
+  while (pool.length < 3 && fill.length) pool.push(fill.shift());
+}
 function pick(offset, n) { return pool.slice(offset, offset + n).map((t) => ({ ...t, facts: (t.factKeys || []).map((k) => (F[k] ? { key: k, ...F[k] } : null)).filter(Boolean) })); }
 
 const long1 = pick(0, 1)[0] || { slug: "2026-401k", title: "Max your 2026 401(k)", facts: [F["401k_employee_deferral"], F["catchup_50_plus"], F["super_catchup_60_63"], F["total_60_63"]] };
