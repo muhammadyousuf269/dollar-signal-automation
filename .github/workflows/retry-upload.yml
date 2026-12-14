@@ -30,6 +30,12 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       - run: pip install google-auth google-auth-oauthlib google-api-python-client httplib2
+      - name: Check YouTube token
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+        run: python youtube_upload.py check
       - name: Download rendered artifact from prior run
         uses: actions/download-artifact@v4
         with:

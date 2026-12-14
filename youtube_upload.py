@@ -273,10 +273,39 @@ def get_channel_info():
         return {"success": False, "error": str(e)}
 
 
+def check_auth() -> int:
+    """Preflight: confirm the token works before any upload starts.
+
+    Exits 0 when the token can list the channel, so the CI upload job stops
+    once with one clear message instead of one traceback per video.
+    """
+    try:
+        youtube = get_authenticated_service()
+        result = youtube.channels().list(part="snippet", mine=True).execute()
+        if not result.get("items"):
+            print("::error::YouTube auth check failed: the token works but this account has no channel.")
+            return 1
+        print(f"auth OK: {result['items'][0]['snippet']['title']}")
+        return 0
+    except Exception as e:
+        lines = [l for l in str(e).splitlines() if l.strip()]
+        first = lines[0] if lines else str(e)
+        print("::error::YouTube auth check failed: " + first)
+        # get_authenticated_service already explains the fix; do not repeat it.
+        if "mint-token.py" not in first:
+            print(
+                "Fix: set the OAuth app to In production (Google Cloud console -> "
+                "OAuth consent screen -> Audience), then run `python scripts/mint-token.py` "
+                "and `gh secret set YOUTUBE_TOKEN < token.json`."
+            )
+        return 1
+
+
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Usage:")
         print("  python youtube_upload.py auth        - Authenticate with YouTube")
+        print("  python youtube_upload.py check       - Verify the token (no upload)")
         print("  python youtube_upload.py info        - Get channel info")
         print("  python youtube_upload.py upload <video_path> <title> <description> [tags]")
         print("  python youtube_upload.py thumbnail <video_id> <image_path>")
@@ -293,6 +322,9 @@ if __name__ == "__main__":
             print(json.dumps(info, indent=2))
         else:
             print(f"Warning: {info['error']}")
+
+    elif command == "check":
+        sys.exit(check_auth())
 
     elif command == "info":
         info = get_channel_info()
