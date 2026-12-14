@@ -54,7 +54,18 @@ def get_authenticated_service():
     # Refresh or get new credentials
     if not creds or not creds.valid:
         if creds and creds.expired and creds.refresh_token:
-            creds.refresh(Request())
+            try:
+                creds.refresh(Request())
+            except Exception as e:
+                # The usual cause: the OAuth app is in "Testing", so Google
+                # expires the refresh token 7 days after consent.
+                raise RuntimeError(
+                    "YouTube auth failed: the refresh token in YOUTUBE_TOKEN is expired "
+                    "or revoked (" + str(e) + "). Fix: set the OAuth app to \"In production\" "
+                    "in Google Cloud console -> OAuth consent screen, mint a new token with "
+                    "`python scripts/mint-token.py`, then run "
+                    "`gh secret set YOUTUBE_TOKEN < token.json`."
+                ) from e
         elif headless:
             raise RuntimeError(
                 "Headless/CI auth: no valid credentials. Provide YOUTUBE_TOKEN (full token.json "
