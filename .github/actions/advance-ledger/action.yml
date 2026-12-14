@@ -1,0 +1,44 @@
+name: Advance topic ledger
+description: >
+  Add the topic of every successfully published job to scripts/topic-ledger.json
+  and commit/push it. Safe even when a publish failed: it only reads
+  upload-status.json files that say ok:true, so failed videos keep their topics.
+
+inputs:
+  jobs-dir:
+    description: Directory holding one sub-folder per job, each with video/upload-status.json.
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - name: Advance topic ledger
+      shell: bash
+      run: |
+        if [ ! -d "${{ inputs.jobs-dir }}" ]; then
+          echo "no jobs dir; nothing to advance"
+          exit 0
+        fi
+        node scripts/advance-ledger.mjs "${{ inputs.jobs-dir }}"
+        if git diff --quiet -- scripts/topic-ledger.json; then
+          echo "topic ledger unchanged"
+          exit 0
+        fi
+        git config user.name "github-actions[bot]"
+        git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+        # A local branch makes the rebase below work even when checkout is on a
+        # detached HEAD, which is how scheduled runs often start.
+        git checkout -B ledger-update
+        git add scripts/topic-ledger.json
+        git commit -m "chore: advance topic ledger after publish [skip ci]"
+        for attempt in 1 2 3; do
+          if git push origin "HEAD:$GITHUB_REF_NAME"; then
+            echo "topic ledger pushed"
+            exit 0
+          fi
+          echo "push rejected on attempt $attempt; rebasing and retrying"
+          git fetch origin "$GITHUB_REF_NAME"
+          git rebase "origin/$GITHUB_REF_NAME"
+        done
+        echo "could not push the topic ledger after 3 tries"
+        exit 1
